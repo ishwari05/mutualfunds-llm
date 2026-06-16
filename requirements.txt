@@ -1,0 +1,17 @@
+torch
+numpy
+pandas
+matplotlib
+tqdm
+tokenizers
+transformers
+sentence-transformers
+chromadb
+faiss-cpu
+pypdf
+beautifulsoup4
+requests
+streamlit
+fastapi
+uvicorn
+pyyaml
