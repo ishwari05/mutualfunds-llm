@@ -1,0 +1,39 @@
+What are Alternative Investment Funds (AIF)
+What are Alternative Investment Funds (AIF)?
+Over the last few years,the investment options for HNI (High-Net-Worth Individual) and Ultra HNI investors have evolved a lot. HNIs / UHNIs (Ultra High-Net-Worth Individual)are generally on the lookout for new investment avenues beyond asset classes
+like fixed income, real estate, equities, mutual funds and commodities etc. for relatively higher returns.
+Alternative Investment Funds
+(AIFs), offersuch investors a variety of options tailored for specific needs, investment tenures
+or AIFs are unique investment vehicles that are privately pooled and invested in alternative asset classes such as venture capital, private equity, hedge funds, commodities, real estate, and derivatives
+and are distinctly different from other investment options like mutual funds, fixed deposits, or equities etc.
+may invest in equity shares of unlisted companies. while
+complex trading strategies to generate profits in diverse market conditions.
+Alternative strategies funds
+are regulated by the SEBI (Securities and Exchange Board of India). As per the SEBI (Alternative Investment Funds) Regulations, 2012, an AIF can be set up as a trust, a company, a limited liability
+partnership, or a corporate body. SEBI has many
+Category I: These funds invest in the early-stage unlisted companies in the form of equity or debt (venture capital). These alternative asset funds can also invest in infrastructure-based projects or social ventures.
+Category II: These types of funds invest in equity or debt of unlisted companies that are in mid or late stage of growth and are known as private equity or pre-IPO respectively.
+Category III:This category of fundsinvests in the shares of listed companies. These alternative strategy funds can be for any period – long only or a combination of long and short.
+Resident Indians, NRIs and foreign nationals can invest in AIF. Generally, alternative funds are for those who can afford higher investment amount, the minimum investment size for investors (excluding accredited investors as per SEBI’s eligibility
+criteria for such investors, refer to SEBI’s master circular on AIF dated 7th May 2024, Annexure 8, Clause 1) being Rs. 1 crore. Also, the growth of alternative investments may need long investment tenure. The maximum number of investors
+in an AIF scheme is capped at 1,000. Alternative investment funds are suitable for sophisticated investors with higher risk-takingcapacities.
+How will the Indian AIF be placed in coming years?
+The alternative asset funds industry in India has grown over the past 5 years.As per SEBI (Securities and Exchange Board) data, AIF commitments raised till 31st March 2024 was over Rs 11.3 lakh crores. (see the table below)
+Source: SEBI, as on 31st March 2024
+According to “The Wealth Report 2023” by Knight Frank, India will see a 58% rise in UHNIs over the next five years. GIFT City aims to open more investment avenues for Indian investors through AIFs and also attract foreign capital. With India
+emerging as one of the most favourable markets for global investors, the alternative funds industry has potential to reach greater heights in coming years.
+Your financial advisor will guide you on whether the alternative funds are suited for you and also answer any questions regarding how to invest in an Alternative investment fund.
+(https://www.sebi.gov.in)
+under ‘Intermediaries /Market Infrastructure Institutions’. For further information on KYC, RMFs and procedure to lodge a complaint in case of any grievance, you may refer the Knowledge Centre section available on the website of Mirae Asset Mutual Fund. Investors may lodge complaints on
+https://www.scores.gov.in
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.
+Our representative will get in touch with you shortly.
+for submitting your request
+If Inflation rate is selected then
+futureValue = Future value considering the inflation rate
+Calculate on current value.
+SIPAmount = parseInt(-((Rate of interest / 12) * (-futureValue + (interest amount on loan * 0))) / ((-1 + interest amount on loan) * (1 + (rate of interest / 12))));
+Annual Return = (Last NAV of the year - Last NAV of the previous year) / Last NAV of the previous year
+For more details, please visit the AMFI website
+Thank you sharing your details.
+We will email you the cobranding collateral shortly.

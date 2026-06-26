@@ -1,0 +1,21 @@
+How to Make the Most of Nifty Next 50 Investment | Mirae Asset
+Aim to get more out of large cap investments by investing in Nifty Next 50
+Equity, is an attractive investment avenue with high-risk appetite and a long-term investment horizon. The safety quotient of the equity universe draws investors to large cap companies and often away from higher returns promised by mid and
+small-caps. But what if investors can get a blend of both ‒ opportunity to generate higher returns along with relative safety (large caps)? The answer to this convergence is
+Nifty Next 50 consists of 50 large cap stocks that come after the top 50 i.e. Nifty 50, in the order of free float market capitalisation (cap) in Nifty 100. The index was introduced on December 24, 1996, with November 4, 1996 as the base date.
+It captures the performance of bluechip companies in the large cap universe along with a few mid-caps. Hence, the index enables investors to enjoy the twin benefits of relative safety and returns potential.
+It is always advisable to consult your financial advisor before investing.
+(https://www.sebi.gov.in)
+under ‘Intermediaries /Market Infrastructure Institutions’. For further information on KYC, RMFs and procedure to lodge a complaint in case of any grievance, you may refer the Knowledge Centre section available on the website of Mirae Asset Mutual Fund. Investors may lodge complaints on
+https://www.scores.gov.in
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.
+Our representative will get in touch with you shortly.
+for submitting your request
+If Inflation rate is selected then
+futureValue = Future value considering the inflation rate
+Calculate on current value.
+SIPAmount = parseInt(-((Rate of interest / 12) * (-futureValue + (interest amount on loan * 0))) / ((-1 + interest amount on loan) * (1 + (rate of interest / 12))));
+Annual Return = (Last NAV of the year - Last NAV of the previous year) / Last NAV of the previous year
+For more details, please visit the AMFI website
+Thank you sharing your details.
+We will email you the cobranding collateral shortly.

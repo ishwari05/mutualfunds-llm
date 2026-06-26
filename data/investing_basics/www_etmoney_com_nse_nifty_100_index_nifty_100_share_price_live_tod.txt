@@ -1,0 +1,49 @@
+--- METADATA ---
+Source: https://www.etmoney.com/stocks/index/nifty-100/27
+Website: www.etmoney.com
+Topic: investing_basics
+Word Count: 524
+Quality Score: 0.4961832061068702
+----------------
+
+NSE Nifty 100 Index- Nifty 100 Share Price Live Today
+The NIFTY 100 Index tracks the performance of the top 100 largest companies based on market capitalization across various sectors. This index offers a very well-diversified portfolio with major companies from various sectors, providing broad market coverage and reducing concentration risk for investors.
+Samvardhana Motherson International Ltd.
+Max Healthcare Institute Ltd.
+Tata Consumer Products Ltd.
+CG Power and Industrial Solutions Ltd.
+Dr. Reddy's Laboratories Ltd.
+Godrej Consumer Products Ltd.
+Last Updated: 25 Jun, 2026, 04:03 PM
+Frequently asked questions
+The Nifty 100 Index represents India’s top 100 listed companies based on average market capitalization. This index shows the overall performance of large-cap companies.
+The NIFTY 100 index value is calculated using the following formula:
+Index Value = (Current Market Cap / Base Market Capital) x 1000
+The current market cap represents the total market capitalization of the top 100 companies. Here, the market cap is determined using the free-float market capitalization method, where shares held by promoters, government, and trusts are excluded. It only considers shares held by the public.
+The base market cap represents the market cap of 100 companies at the base period, i.e., 1,000.
+Some of the factors that impact the performance of the Nifty 100 index include:
+The performance of the included companies.
+There are 100 companies under the Nifty 100 index.
+As of date 25 Jun 2026, the total market cap of NIFTY 100 Index is 2,68,47,277 Cr.
+To be a part of the NIFTY 100 index, the company must satisfy the following criteria:
+The company must be part of the Nifty 500 index.
+Companies should be listed for at least 1 month as of the cutoff date.
+The company should rank within the top 90 by full market capitalization.
+Full market capitalization should be at least 1.5 times that of the smallest company in the Nifty 100.
+The company is removed if its ranking by full market capitalization falls below 110 or if it is removed from the Nifty 500.
+You can invest in the Nifty 100 by:
+Investing in index mutual funds tracking the Nifty 100 index.
+Using Exchange-Traded Funds (ETFs) that replicate the Nifty 100 index.
+The Nifty 100 is a great option for long-term growth as it provides:
+Exposure to India's leading companies.
+Lower expense ratios than actively managed funds.
+As of date 25 Jun 2026, company Tata Motors Ltd. (4.98%) is the top gainer in the Nifty 100 index.
+As of date 25 Jun 2026, company Hindustan Zinc Ltd. (-4.41%) is the top loser in the Nifty 100 index.
+As of date 25 Jun 2026, the top 5 largest companies in the Nifty 100 index based on market capitalization are:
+Investment in securities market are subject to market risks. Read all the related documents carefully before investing.
+Banayantree Services Limited,
+Non-Individual SEBI Registered Investment Advisers, RIA No. INA100006898, Validity January 09, 2017 - Perpetual
+Express Building, 9-10, Bahadurshah Zafar Marg, New Delhi - 110002
+Plot No. 391, Udyog Vihar, Phase-III, Gurugram, Haryana, 122016
+Email Id of Principal Officer -
+NBCC Complex, Office Tower-1, 8th Floor, Plate B, East Kidwai Nagar, New Delhi - 110023

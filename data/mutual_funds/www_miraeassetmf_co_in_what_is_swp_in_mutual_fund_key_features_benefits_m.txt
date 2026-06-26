@@ -1,0 +1,68 @@
+--- METADATA ---
+Source: https://www.miraeassetmf.co.in/knowledge-center/what-is-swp
+Website: www.miraeassetmf.co.in
+Topic: mutual_funds
+Word Count: 1304
+Quality Score: 0.5851993865030676
+----------------
+
+What Is Swp in Mutual Fund | Key Features & Benefits | Mirae Asset
+What is SWP (Systematic Withdrawal Plan)
+If investors want regular cash flow from their investments the automatic choice for many are bank fixed deposits or postal deposits. However, declining interest rates on these schemes have made investors worry about their future income needs.
+Mutual funds have a solution for this, called SWP. What is SWP in mutual fund? SWP or systematic withdrawal plan is a mutual fund investment plan, through which investors can withdraw fixed amounts at regular intervals, for example - monthly/
+quarterly/ yearly from the investment they have made in any mutual fund scheme.
+The investors can choose a day of the month/quarter/year when withdrawal can be made and the amount credited to investors bank account by the AMC. To generate this cash flow, SWP Plan redeems units of mutual fund scheme at the chosen interval.
+Investors can continue with SWP as long as there are balance units in the scheme.
+We discussed what is SWP or
+Systematic Withdrawal Plan.
+Let us know how SWP plan works -
+SWP generates cash-flows (income) by redeeming units from the scheme at the specified interval. The number of units redeemed to generate this cash-flow depends on SWP amount and the scheme NAV on the withdrawal date.
+Example - Investor invests lump sum Rs 10.00 lakhs in a mutual fund scheme. The purchase NAV is Rs 20; therefore, 50,000 units are allotted. Let us assume investor started a monthly SWP of Rs 6,000 after one year from the investment date,
+just to avoid exit loads.
+In the 1st month of SWP, let us assume the scheme NAV was Rs 22. In order to generate Rs 6,000, the AMC redeems 272.728 units (Rs 6,000 / 22 NAV), therefore, the balance units will now be 49,727.272 (50,000 minus 272.728). In the 2nd month,
+assuming NAV was 22.50, the AMC redeems 266.667 units (Rs 6,000 / 22.50 NAV), therefore, the unit balance reduces to 49,460.605 (49,727.272 minus 266.667). In the 3rd month, assuming the NAV was 23.00, the AMC redeems 260.8696 units (Rs
+6,000 / 23.00 NAV) and now the unit balance reduces to 49,199.7354. This process continues every month till the end of the SWP period chosen by the investor.
+As seen in the above example, unit balance reduces over time in SWP plan, but if the scheme
+appreciates at a percentage higher than the withdrawal rate, the investment value
+appreciates. To take the above example, after the 3rd SWP payment, the fund value stands at Rs 11,31,593.91 (49,199.7354 units x Rs 23 NAV) against the investment value of Rs 10.00 Lakhs- An appreciation of Rs 131,593.91. However, if the
+scheme NAV falls instead of rising, then effect on your investment value will be opposite. This is because withdrawals in scenario where NAV is falling will require more number of units to be redeemed.
+In a SWP plan, investor has the flexibility to choose the amount, frequency and the date according to his/her needs. Also, the investor can stop the SWP at any point in time / or can add further investments or even withdraw amount
+over and above the fixed SWP withdrawals.
+SWP in mutual funds facilitates investors by providing a regular income from their investments. Therefore, this becomes highly convenient and useful for those who need regular cash flow for meeting regular expenses.
+As we can see in the example above, if the SWP withdrawal rate is lower than the fund return, the investor gets some capital appreciation too in the long term.
+For resident individual investors, there is no TDS on the SWP amount.
+For those looking for regular source of secondary income -
+The investor who knows what is SWP plan, they know very well that it can be a source of creating an additional income stream from their long term investments. It can help tide over the rising living cost. Therefore, investing for the
+long term in mutual funds and withdrawing regularly through SWP may be an easy way to create a regular source of secondary income.
+Those looking for capital protection -
+Investors who are risk averse, can invest in moderate or low risk profile
+and receive only the capital gains as SWP. For example - Suppose, the initial investment
+is made in an Arbitrage fund and the capital appreciation is received regularly by way of SWP; the initial investment will remain at almost zero risk.
+Those wanting to create their own pension -
+Investors who do not have any pension earnings can create their own pension by investing the retirement corpus in schemes suiting their risk profile and earn a regular income at a frequency chosen by them. Therefore, on retirement,
+the investor can start an SWP and create their own pension.
+Those who are in high tax bracket -
+Investors in high tax bracket find SWP useful as there is no TDS on the capital gains. Also, the capital gains from equity/equity oriented funds are taxed moderately. Gain from debt oriented funds is also moderate as indexation is
+allowed on the long term capital gains.
+Tax Efficiency through SWP
+When units are redeemed to draw the SWP amount, it attracts capital gain (in case the redemption NAV is higher than the purchase NAV) on the profits made from the sale of units. The capital gain can be defined as short term or long term as
+per following conditions -
+Equity /equity oriented funds -
+If redeemed within 12 months from the date of investment, these are treated as short term gain and taxed at 15%. Gains made after 12 months from the date of investment are treated as long term and tax-free upto Rs 1 Lakhs in a financial
+year. Long term capital gains over Rs 1 Lakh are taxed only at 10%.
+If redeemed within 36 months (treated as short term capital gain) from the date of investment, the gains are added to investor’s income and taxed at the rate applicable to him/her. Gains made after 3 years are treated as long term
+and taxed at 20% after allowing indexation benefits.
+Unlike traditional savings (like FDs, postal investments), there is no TDS on capital gains in
+for resident individual investors. Apart from TDS, interest income from
+FD and most post office small savings schemes are taxed as per the income tax rate of the investor.
+SWP in mutual funds is better than dividends of mutual funds as the AMC deducts TDS at 10% on the declared dividend. Also, the dividends received in the hands of the investors are taxable.
+In summary, if investor can analyse what is systematic withdrawal plan in mutual fund, they will find that SWP is a good strategy to have a regular income with some sort of regularity. A SWP can also be set up to withdraw only the capital
+appreciation portion. The good part is that the returns are tax efficient and there is no TDS on gains unlike traditional investment options.
+An Investor Education and Awareness Initiative by Mirae Asset Mutual Fund. All Mutual Fund investors have to go through a one-time KYC (Know Your Customer) including the process for change in address, Phone number, bank details, etc. Investors
+should deal only with registered Mutual Funds details of which can be verified on SEBI website
+(https://www.sebi.gov.in)
+under ‘Intermediaries /Market Infrastructure Institutions’.
+For further information on KYC, RMFs and procedure to lodge a complaint in case of any grievance, you may refer the Knowledge Centre section available on the website of Mirae Asset Mutual Fund. Investors may lodge complaints on
+https://www.scores.gov.in
+against registered intermediaries if they are unsatisfied with the responses. SCORES facilitate you to lodge your complaint online with SEBI and subsequently view its status.
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.

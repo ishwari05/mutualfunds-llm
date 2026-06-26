@@ -1,0 +1,23 @@
+Choti SIP Facility for certain* Schemes of Mirae Asset Mutual Fund
+Invest Smartly with Choti SIP.
+Secure your future with a flexible and easy-to-start SIP plan designed for everyone.
+With Choti SIP, we bring the power of investing to your fingertips.
+Begin your journey towards financial independence today!
+Investment habit building
+to view the eligible schemes & addendum which shall be effective from July 01, 2025
+Important points to note:
+Small Ticket SIP of Rs. 250/- shall be restricted to three SIP’s (only one each in upto three Asset Management Companies).
+Investments must be under the Growth option of the Scheme.
+The mode of payment/investment for Choti SIP shall be restricted to NACH and UPI auto pay only
+Minimum commitment of 60 instalments shall be required at the time of registration, however, early withdrawal of the instalments shall not be restricted.
+*Choti SIP (“Facility’’) in all the schemes of MAMF (except for Debt Schemes, Sectoral & Thematic Schemes, Small cap, Midcap & ELSS Schemes under Equity Scheme category)
+Our representative will get in touch with you shortly.
+for submitting your request
+If Inflation rate is selected then
+futureValue = Future value considering the inflation rate
+Calculate on current value.
+SIPAmount = parseInt(-((Rate of interest / 12) * (-futureValue + (interest amount on loan * 0))) / ((-1 + interest amount on loan) * (1 + (rate of interest / 12))));
+Annual Return = (Last NAV of the year - Last NAV of the previous year) / Last NAV of the previous year
+For more details, please visit the AMFI website
+Thank you sharing your details.
+We will email you the cobranding collateral shortly.

@@ -1,0 +1,26 @@
+Advantages of Midcap Funds | Benefits for the Investors | Mirae Asset
+Midcap funds seek long term growth opportunities for investors
+By investing in mid cap funds, investors may enjoy the following benefits as well:
+Investment spread across several mid cap stocks and sectors, which makes equity funds moderately risky than direct investment
+Open ended equity funds can be easily redeemed based on the prevailing net asset value of the units. Closed ended equity funds have a lock in period and can be redeemed through
+Tendency to favor only that which confirms one’s belief
+Investment in equity mutual funds may be started with as small an amount as Rs. 500
+Mid cap funds provide an able alternative for investors to derive benefit from mid-cap stocks over the long term. Investors should however note that since these tend to be riskier than the large caps, they should limit their exposure to this category.
+Further, investors would be better off investing in
+systematic investment plans
+(SIP) route over the long term. Not only does it inculcates discipline in investing, but also reduces the volatility associated with the markets, which is also called rupee cost averaging. Another fallacy that investors follow is to look at
+the recent performance of funds before investing. It is important that investors look at the long term performance of the scheme versus the benchmark and peers, and the portfolio trends of the scheme. Further, track and review your investments
+(https://www.sebi.gov.in)
+under ‘Intermediaries /Market Infrastructure Institutions’. For further information on KYC, RMFs and procedure to lodge a complaint in case of any grievance, you may refer the Knowledge Centre section available on the website of Mirae Asset Mutual Fund. Investors may lodge complaints on
+https://www.scores.gov.in
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.
+Our representative will get in touch with you shortly.
+for submitting your request
+If Inflation rate is selected then
+futureValue = Future value considering the inflation rate
+Calculate on current value.
+SIPAmount = parseInt(-((Rate of interest / 12) * (-futureValue + (interest amount on loan * 0))) / ((-1 + interest amount on loan) * (1 + (rate of interest / 12))));
+Annual Return = (Last NAV of the year - Last NAV of the previous year) / Last NAV of the previous year
+For more details, please visit the AMFI website
+Thank you sharing your details.
+We will email you the cobranding collateral shortly.

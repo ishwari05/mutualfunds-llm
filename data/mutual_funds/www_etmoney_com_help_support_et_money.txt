@@ -1,0 +1,50 @@
+--- METADATA ---
+Source: https://www.etmoney.com/help
+Website: www.etmoney.com
+Topic: mutual_funds
+Word Count: 344
+Quality Score: 0.5174418604651163
+----------------
+
+Help & Support - ET Money
+Know your Investor Personality
+By when can I expect my withdrawal amount to be credited?
+Why are my mutual fund units not allotted yet?
+Why is my UPI payment failing while investing in mutual funds?
+I want to add an additional bank account
+I want to change my existing Bank Account
+How do I modify my EasyPay limit?
+What is the applicable NAV for my investment?
+How do I setup my investment account?
+How can I track my existing portfolio?
+National Pension System(NPS)
+How do I select the Pension Fund Manager?
+What are different investment models for investing in NPS?
+What are the tax benefits under NPS?
+What are the benefits of Genius?
+How can I pay for Genius?
+Is there any charge of opening FD?
+What types of Fixed Deposits are offered?
+Are FDs safe to invest in?
+What purposes can I use ET Money Cash for?
+How can I withdraw money from ET Money Cash Offers?
+What documents are needed to start investing?
+Do I need a Demat Account to invest in Bonds?
+Can I exit my bond investment before maturity?
+What are Guaranteed Returns?
+What types of Guaranteed Returns does ET Money have?
+Are Guaranteed Returns actually Guaranteed?
+How is ET Money's top pick decided?
+How to choose a Term Insurance plan?
+What is Cashless facility in Health Insurance?
+What are smallcase portfolios?
+How are smallcase portfolios different from mutual funds?
+Who creates and manages these smallcases?
+How does ET Money track my expenses?
+Is internet required to update my spends?
+By when will my money get credited into my account?
+Is it possible to request a partial withdrawal from one's total investment?
+Is it possible to make more than one withdrawal request at a time?
+Please wait while we are redirecting you to Freshdesk
+After a Google Pay app update, some of our clients are facing issues while using GPay to make payments. Please use any other UPI app while the Google Pay team works on resolving the issue.
+You have no past tickets!

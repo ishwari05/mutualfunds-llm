@@ -15,3 +15,5 @@ streamlit
 fastapi
 uvicorn
 pyyaml
+pymupdf
+scikit-learn

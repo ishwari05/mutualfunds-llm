@@ -1,0 +1,55 @@
+--- METADATA ---
+Source: https://www.miraeassetmf.co.in/sif
+Website: www.miraeassetmf.co.in
+Topic: mutual_funds
+Word Count: 668
+Quality Score: 0.5148203592814371
+----------------
+
+Investments in Specialized Investment Fund involves relatively higher risk including potential loss of capital, liquidity risk and market volatility.
+Please read all investment strategy related documents carefully before making the investment decision.
+SEBI Registration Name : Mirae Asset Mutual Fund, SEBI Registration No. : MF/055/07/03
+Platinum SIF marks a strategic evolution in Mirae Asset's approach to product innovation, designed to create space for differentiated strategies within the Mutual Fund framework. Platinum SIF will serve as a platform for innovation delivered with clarity, aligned to investor needs and grounded in the principles of the mutual fund format.
+With Platinum SIF, Mirae Asset AMC would like to offer a cut above experience to the discerning investors through its differentiated product offerings.
+Diversified, professionally managed funds for growth, income, and stability.
+An Interval investment strategy investing in equity and debt securities, including limited short exposure in equity and debt through derivatives.
+This product is suitable for investors who are seeking*
+Regular Income and Long term capital appreciation
+Investment predominantly in equity and debt securities, including limited short exposure in equity and debt through derivatives
+Explore Diverse Categories of SIF
+Expand your investment toolkit with the diverse categories of Specialized Investment Funds (SIFs).
+Minimum Investment in equity and equity related instruments - 80%
+Maximum short exposure through unhedged derivative positions in equity and equity related instruments:25%
+Investment in debt instruments across duration, including unhedged short exposure through exchange traded debt derivative instruments
+Equity Ex-Top 100 Long-Short Fund
+Minimum Investment in equity and equity related instruments of stocks excluding top 100 stocks by market capitalization - 65%
+Maximum short exposure through unhedged derivative positions in equity and equity related instruments of other than large cap stocks:25%
+Active Asset Allocator Long-Short Fund
+Dynamic investment across following asset classes: Equity, debt derivatives, REITs/InVITs and commodity derivatives
+Maximum short exposure through unhedged derivative positions in equity and debt instruments: 25%
+Sectoral Debt Long-Short Fund
+Investment in debt instruments of at least two sectors, with maximum investment of 75% in a single sector.
+Maximum short exposure through unhedged derivative positions in debt instruments: 25%**
+Sector Rotation Long-Short Fund
+Minimum Investment in equity and equity related instruments of maximum 4 sectors - 80%
+Maximum short exposure through unhedged derivative positions in equity and equity related instruments:25%*
+Minimum Investment in equity and equity related instruments- 25%
+Minimum Investment in debt instruments: 25%
+Maximum short exposure through unhedged derivative positions in equity and debt instruments:25%
+*Short exposure shall apply at the sector level, covering all stocks within that sector held in the portfolio. For instance, if the fund takes a short position in the Auto sector, all Auto sector stocks in the portfolio must be held as short positions.
+**Short exposure shall be across the sector, applicable for all the instruments of that particular sector held in the portfolio. Example: If the fund is short on Auto sector, then all debt instruments of the Auto sector, held in portfolio, shall be held as short positions.
+Stack Up Against Other Investment Avenues
+Allowed for Hedging or taking Long positions only
+Hedging plus Short position up to 25% is allowed
+Hedging as well as taking Long & Short positions
+Gross exposure up to 200%
+At Investor level: Tax efficient as per the asset class
+At Fund Level: Nil as per Section 10 (23D)^
+At Investor level: Taxed at Investor level for each buy & sell of security
+At Fund Level: Cat III - Long Short Fund: Business Income @ Maximum Marginal Rate
+(Open/Interval/Close Ended)
+Moderate (subject to exit load/notice period)
+Low (typically closed-ended)
+₹99 or even lower (SIP and Lumpsum)
+*(across all investment strategies under a single SIF) excluding accredited investors (who have a specific Networth criteria)
+^Section 10(23D) of the Income Tax Act provides that any income earned by a Mutual Fund registered under the SEBI Act, 1992 or the Regulations made there under, shall not be included in computing its total income of a previous year. Consult your tax advisor for final impact of taxation in your desired investment options

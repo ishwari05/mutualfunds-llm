@@ -1,0 +1,43 @@
+All about Time Value of Money (TVM)
+What Is the Time Value of Money (TVM)?
+The Time Value of Money refers to the idea that a sum of money today holds more value than the same amount in the future. Why? Because money has the potential to grow over time through investments. In other words, a ₹1 in hand
+today is worth more than a ₹1 promised at a later date.
+Understanding Time Value of Money
+Investors prefer immediate cash over the same amount in the future because invested money grows over time. For instance, depositing money in a savings account earns interest. Over time, interest accumulates, enhancing the principal
+amount. This phenomenon, known as compounding interest, demonstrates the power of TVM.
+Time Value of Money Formula
+The fundamental TVM formula considers several components:
+The value of money at a future date. of the passive fund. Over long investment horizons, lower costs may result in considerably higher returns due to the compounding effect.
+The current value of money.
+The rate at which money grows.
+Number of Compounding Periods per Year (n):
+Determines how often interest is compounded.
+The TVM formula is expressed as:
+Remember these three components:
+ETFs versus Index Funds - Price
+Present value (current worth).
+Future value (anticipated worth).
+The rate used to discount future cash flows to their present value.
+Examples of Time Value of Money
+Suppose you invest ₹10,000 for one year at a 10% interest rate compounded annually.
+Let’s calculate the future value using the TVM formula:
+1. 10% (expressed as 0.10)
+3. Number of Compounding Periods per Year (n):
+1 (since it’s compounded annually)
+The future value of your investment after one year would be ₹11,000.
+The above example is for illustrative purpose only.
+Why is Time Value Money (TVM) Important?
+TVM guides us in choosing between immediate cash and future payments. It emphasizes that a delayed investment may be a lost opportunity.
+TVM highlights the compounding effect, where interest on interest accelerates wealth accumulation.
+TVM accounts for inflation, ensuring we consider the eroding purchasing power of money over time.
+Understanding TVM is vital for financial decision-making. It bridges the gap between present and future values, helping us make informed choices. Whether it’s capital budgeting, personal finance, or investment analysis, TVM
+TVM and Investment Analysis
+Investment decisions involve assessing the present value of expected future cash flows. TVM helps evaluate investment opportunities, considering risk, return, and time.
+Interest rates directly affect TVM calculations. Higher rates accelerate growth, while lower rates reduce it.
+In summary, understanding TVM empowers us to make informed financial choices with an aim to optimize investments.
+An Investor Education and Awareness Initiative by Mirae Asset Mutual Fund. All Mutual Fund investors have to go through a one-time KYC (Know Your Customer) including the process for change in address, Phone number, bank details, etc. Investors should deal only with registered Mutual Funds details of which can be verified on SEBI website
+(https://www.sebi.gov.in)
+under ‘Intermediaries /Market Infrastructure Institutions’. For further information on KYC, RMFs and procedure to lodge a complaint in case of any grievance, you may refer the Knowledge Centre section available on the website of Mirae Asset Mutual Fund. Investors may lodge complaints on
+https://www.scores.gov.in
+against registered intermediaries if they are unsatisfied with the responses. SCORES facilitate you to lodge your complaint online with SEBI and subsequently view its status.
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.

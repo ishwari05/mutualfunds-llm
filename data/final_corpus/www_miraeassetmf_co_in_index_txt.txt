@@ -1,0 +1,33 @@
+Invest a fixed amount easily, regularly and systematically.
+To check your KYC status, KYC Modification, New KYC
+View iNAV & Transact in ETF
+View real time NAV of our ETFs and Transact in ETF through Exchange
+Gateway to customised services to make your investment experience simpler and convenient at all times
+A Mutual Fund for Every Investor
+Whatever your investment need be, we have a fund for you. Choose for Long term or Short-Term from various equity oriented or debt oriented funds. We have a fund for every need.
+Mirae Asset Flexi Cap Fund
+(An open-ended dynamic equity scheme investing across large cap, mid cap, small cap stocks)
+Ideal Time Horizon: 3+ Years
+Mirae Asset Balanced Advantage Fund
+(An open ended dynamic asset allocation fund)
+Nifty 50 Hybrid Composite Debt 50:50 Index
+Mirae Asset Diversified Equity Allocator Passive FOF
+(An open ended fund of fund scheme predominantly investing in units of domestic equity ETFs)
+Ideal Time Horizon: 3+ years
+Set a Goal & Plan your Investments
+Current price should be between 1,000 to 1,00,00,00,000.
+Enter duration of investment (years)
+Duration should be between 1 to 99.
+Please Select Risk Appetite
+Learn more about Mutual Funds
+Whether you want to learn about investments and their benefits or add to your existing information, there is something for everyone.
+Our representative will get in touch with you shortly.
+for submitting your request
+If Inflation rate is selected then
+futureValue = Future value considering the inflation rate
+Calculate on current value.
+SIPAmount = parseInt(-((Rate of interest / 12) * (-futureValue + (interest amount on loan * 0))) / ((-1 + interest amount on loan) * (1 + (rate of interest / 12))));
+Annual Return = (Last NAV of the year - Last NAV of the previous year) / Last NAV of the previous year
+For more details, please visit the AMFI website
+Thank you sharing your details.
+We will email you the cobranding collateral shortly.

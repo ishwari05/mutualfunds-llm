@@ -1,0 +1,26 @@
+Instantly Check Mutual Fund Remuneration Disclosure Online | Mirae Asset
+Executive Remuneration Disclosure
+Please enter the mandatory fields as mentioned below to view the Executive Remuneration:
+Please enter all required fields
+a. I understand that the remuneration details (herein after referred to as 'data') provided are sensitive and personal and therefore is being furnished strictly for servicing my specific request for the same.
+b. I understand that, no part of this data should be reproduced, shared, published, distributed, displayed, performed, copied or stored for public or private use in any information retrieval system, or transmitted in any form by any mechanical, photographic or electronic process, including electronically or digitally on the Internet or World Wide Web, or over any network, or local area network.
+c. I understand that, no part of this data should be modified or changed or exploited in any way, or used to construct any kind of database, or mirrored at any other location.
+We regret that we do not have your email ID for us to send you the requisite information.
+Kindly provide your email address for requisite information to be shared with you
+By providing email id, you also agree get the same updated in under your folio.
+By associating this email id with your folio, you also agree to receive all the statutory information, investor communication, statement of accounts, etc.
+to this email id and you further agree to not receive any physical/ hard copies to your address.
+Thank you for visiting the section on Mirae Asset.
+The details shared by you do not match our database. Kindly fill in correct details to check 'Executive Remuneration'.
+Users are requested to note:
+I. FOLIO and PAN entered should match our records
+Our representative will get in touch with you shortly.
+for submitting your request
+If Inflation rate is selected then
+futureValue = Future value considering the inflation rate
+Calculate on current value.
+SIPAmount = parseInt(-((Rate of interest / 12) * (-futureValue + (interest amount on loan * 0))) / ((-1 + interest amount on loan) * (1 + (rate of interest / 12))));
+Annual Return = (Last NAV of the year - Last NAV of the previous year) / Last NAV of the previous year
+For more details, please visit the AMFI website
+Thank you sharing your details.
+We will email you the cobranding collateral shortly.

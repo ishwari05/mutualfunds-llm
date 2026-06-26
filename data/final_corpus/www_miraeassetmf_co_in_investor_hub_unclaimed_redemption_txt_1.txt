@@ -1,0 +1,25 @@
+Unclaimed Redemption - Dividend | Share Holder Information - Mirae Asset
+Enter your Folio Number & Your Name (as appearing in your Folio) or PAN to check for Unclaimed Redemption.
+We thank you for investing with Mirae Asset Mutual Fund.
+Kindly note, that there is an unclaimed amount lying under your folio.
+As per guidelines, any Redemption proceeds that is not en-cashed till the validity of the said Cheque/DD so issued for your Redemption amount, needs to be invested by the mutual fund in money market instruments for the benefit of the investors. In view of the same, the unclaimed proceeds have been transferred into the unclaimed scheme.
+We request you to kindly get in touch with any of our Investor Service Centre (ISC) along with the signed request for claiming the said unclaimed amount quoting your folio number. Alternatively, you can also post/courier your request at the below address:-
+Kind Attention-Investor Relations
+Unit No. 606, 6th Floor, Windsor Bldg.,
+Santacruz (East), Mumbai – 400098
+We also request you to inform us in case there is any change in your bank details from the one that was given at the time of Investment.
+If so, we request you to submit a signed request along with cancelled cheque leaves of your old and new bank account in order to update and validate the required fresh bank account details.
+Please do quote the IFSC code of your bank branch in order to avail speedy payout through the electronic mode.
+We thank you for your continued patronage and assure you of our best services.
+Kindly note, that there is no Unclaimed Redemption Amount for your said Investment.
+We thank you for using this service.
+Our representative will get in touch with you shortly.
+for submitting your request
+If Inflation rate is selected then
+futureValue = Future value considering the inflation rate
+Calculate on current value.
+SIPAmount = parseInt(-((Rate of interest / 12) * (-futureValue + (interest amount on loan * 0))) / ((-1 + interest amount on loan) * (1 + (rate of interest / 12))));
+Annual Return = (Last NAV of the year - Last NAV of the previous year) / Last NAV of the previous year
+For more details, please visit the AMFI website
+Thank you sharing your details.
+We will email you the cobranding collateral shortly.

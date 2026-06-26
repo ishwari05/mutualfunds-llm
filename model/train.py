@@ -15,7 +15,7 @@ from model.model import GPTConfig, MiniGPT
 # -------------------
 
 BATCH_SIZE = 16
-BLOCK_SIZE = 256
+BLOCK_SIZE = 512
 
 MAX_ITERS = 5000
 EVAL_INTERVAL = 250
@@ -75,11 +75,11 @@ def get_batch(split):
 
 config = GPTConfig(
     vocab_size=8000,
-    block_size=256,
-    n_embd=192,
+    block_size=512,
+    n_embd=128,
     n_head=4,
-    n_layer=4,
-    dropout=0.1,
+    n_layer=2,
+    dropout=0.3,
 )
 
 model = MiniGPT(config).to(DEVICE)
@@ -87,6 +87,7 @@ model = MiniGPT(config).to(DEVICE)
 optimizer = torch.optim.AdamW(
     model.parameters(),
     lr=LEARNING_RATE,
+    weight_decay=0.1,
 )
 
 print(f"\nTraining on: {DEVICE}")
@@ -122,10 +123,39 @@ def estimate_loss():
 
 
 # -------------------
+# LEARNING RATE SCHEDULE
+# -------------------
+import math
+
+WARMUP_ITERS = 200
+MIN_LR = 3e-5
+
+def get_lr(it):
+    # 1) Linear warmup
+    if it < WARMUP_ITERS:
+        return LEARNING_RATE * it / WARMUP_ITERS
+    # 2) If it > MAX_ITERS, return min learning rate
+    if it > MAX_ITERS:
+        return MIN_LR
+    # 3) Cosine decay
+    decay_ratio = (it - WARMUP_ITERS) / (MAX_ITERS - WARMUP_ITERS)
+    assert 0 <= decay_ratio <= 1
+    coeff = 0.5 * (1.0 + math.cos(math.pi * decay_ratio)) # coeff ranges 0..1
+    return MIN_LR + coeff * (LEARNING_RATE - MIN_LR)
+
+# -------------------
 # TRAIN LOOP
 # -------------------
 
+best_val_loss = float('inf')
+patience = 5
+patience_counter = 0
+
 for step in range(MAX_ITERS):
+    # Set learning rate
+    lr = get_lr(step)
+    for param_group in optimizer.param_groups:
+        param_group['lr'] = lr
 
     xb, yb = get_batch("train")
 
@@ -134,6 +164,9 @@ for step in range(MAX_ITERS):
     optimizer.zero_grad(set_to_none=True)
 
     loss.backward()
+    
+    # Gradient clipping
+    torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
 
     optimizer.step()
 
@@ -147,9 +180,18 @@ for step in range(MAX_ITERS):
             f"Val Loss {losses['val']:.4f}"
         )
 
-        torch.save(
-            model.state_dict(),
-            CHECKPOINT_DIR / "mutualfund_gpt.pt"
-        )
+        if losses['val'] < best_val_loss:
+            best_val_loss = losses['val']
+            patience_counter = 0
+            torch.save(
+                model.state_dict(),
+                CHECKPOINT_DIR / "mutualfund_gpt.pt"
+            )
+            print(f"--> Saved new best checkpoint (Val Loss: {best_val_loss:.4f})")
+        else:
+            patience_counter += 1
+            if patience_counter >= patience:
+                print(f"Early stopping triggered at step {step}!")
+                break
 
 print("\nTraining Complete")

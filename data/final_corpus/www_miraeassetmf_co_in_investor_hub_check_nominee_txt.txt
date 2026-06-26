@@ -1,0 +1,21 @@
+Instantly Check Mutual Fund Nominee Online | Mirae Asset
+Enter your Folio Number & Your Name (as appearing in your Folio) to check your Nominee Details
+SEBI Circular w.r.t Extension of timelines for Nomination for Mutual Fund Unit Holders
+We thank you for investing with Mirae Asset Mutual Fund.
+In case you wish to change your Nomination, we request you to kindly submit the duly completed and signed application form to any of our Investor Service Centre.
+Also note, that Nomination in respect of the units stands rescinded upon Change in Nomination and the AMC shall not be under any obligation to transfer the units in favour of the erstwhile Nominee(s).
+We thank you for your continued patronage and assure you of our best services.
+In case you wish to add your Nomination, we request you to kindly submit the duly completed and signed application form to any of our Investor Service Centre.
+Also note, that Nomination in respect of the units stands rescinded upon addition in Nomination and the AMC shall not be under any obligation to transfer the units in favour of the erstwhile Nominee(s).
+The details shared by you do not match our database. Kindly fill in correct details to check nominee in your folio
+We thank you for your continued patronage and assure you of our best services
+Our representative will get in touch with you shortly.
+for submitting your request
+If Inflation rate is selected then
+futureValue = Future value considering the inflation rate
+Calculate on current value.
+SIPAmount = parseInt(-((Rate of interest / 12) * (-futureValue + (interest amount on loan * 0))) / ((-1 + interest amount on loan) * (1 + (rate of interest / 12))));
+Annual Return = (Last NAV of the year - Last NAV of the previous year) / Last NAV of the previous year
+For more details, please visit the AMFI website
+Thank you sharing your details.
+We will email you the cobranding collateral shortly.

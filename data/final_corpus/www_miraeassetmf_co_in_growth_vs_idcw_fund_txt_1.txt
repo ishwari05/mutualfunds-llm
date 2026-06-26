@@ -1,0 +1,37 @@
+Mutual Funds are relatively popular among investors for investments aligned to financial goals. The requirement might be long term capital appreciation or regular income from those investments. Different options offered by mutual funds are Growth
+option, Payout of IDCW (Income Distribution Cum Capital Withdrawal) option, Re-investment option of IDCW option, Transfer of IDCW option etc. There can be multiple IDCW options e.g. monthly IDCW, quarterly IDCW, yearly IDCW etc. The IDCW option(s)
+will be scheme specific i.e. different schemes may offer different IDCW options. Investors should understand the difference between growth and IDCW options so that they can make informed investment decisions based on their financial goals
+In this article we will discuss the
+What is the growth option?
+In growth option, the mutual fund scheme reinvests the profits back into the fundwith an aim towards capital appreciation. The investments in the growth option may give good returns over time to the investors.
+The key characteristics of growth option includes:In the next section we will look at the different types of mutual fund returns.
+Reinvestment of profits: In the growth option, invests the profits are re-invested back into the scheme, thereby enjoying the benefits of compounding returns over time.
+Long-term capital appreciation: Growth option is ideal for investors with a long-term investment horizon of 5-10 years. The effect of compounding returns has the potential to grow into a large corpus over time.
+NAV: Since the profits are reinvested into the fund itself, the Net Asset Value (NAV) of growth option is always higher.
+IDCW or income distribution cum withdrawal option, earlier known as dividend plans, may distribute profits as dividends to mutual fund investors. The dividends could be paid out as profits made by stocks or by selling some of the underlying
+The characteristics of an IDCW option are:
+Regular Income: IDCW option may give periodic pay-outs to investors, making them suitable for those seeking regular income. It should be noted that in mutual funds schemes, dividends can be distributed when the fund has booked profits
+on the sale of securities. A scheme can declare dividends only from the gains it has made either through sale of securities or by way of interest or dividend income.
+Capital Appreciation: Capital appreciation in IDCW option is lower than corresponding Growth option since the NAV in IDCW option decreases by the amount of the dividend distributed each time.
+Tax implications: Income from dividends paid out by an IDCW fund is taxable as per the investor’s income tax slab rate, impacting the overall returns from the fund.
+Which one should you choose between
+direct growth vs IDCW fund?
+When we speak of direct growth option of a mutual fund scheme, we are actually referring to the option which does not involve the services of a mutual fund distributor, while buying the fund. These funds have a lower expense ratio than the
+The following factors can determine an investor’s choice between
+direct growth vs IDCW options.
+Growth option is suitable for investors aiming for long-term wealth creation as they can reap the benefits of compounding. In an IDCW fund, the compounding effect cannot be enjoyed as profits may be distributed to the investors at
+the discretion of the AMC. Invest in the IDCW only if you are looking for periodic income. However, remember that there is no guaranteed income by way of dividend payment in mutual funds.
+Upon redemption, the returns from growth option are subject to long-term capital gains (LTCG) tax or short-term capital gains tax (STCG) as applicable. In an equity fund, if the investment is held for more than one year then investors
+have to pay LTCG, while STCG applies for holdings less than a year.
+In IDCW funds on the other hand, income from dividend is taxed as per the investor’s income tax slab rate.
+Choosing between growth and IDCW funds depends on individual financial goals and needs. Investors looking for long term capital appreciation should consider the
+whereas if you are looking for periodic income from your investments
+. Investors should also consider the tax implications and their risk tolerance before making a decision.
+Source: AMFI Knowledge Centre, Union Budget 2023-24
+Consult your financial planner or mutual fund distributor to understand which option will be best suited to your individual needs.
+An Investor Education and Awareness Initiative by Mirae Asset Mutual Fund. All Mutual Fund investors have to go through a one-time KYC (Know Your Customer) including the process for change in address, Phone number, bank details, etc. Investors should deal only with registered Mutual Funds details of which can be verified on SEBI website
+(https://www.sebi.gov.in)
+under ‘Intermediaries /Market Infrastructure Institutions’. For further information on KYC, RMFs and procedure to lodge a complaint in case of any grievance, you may refer the Knowledge Centre section available on the website of Mirae Asset Mutual Fund. Investors may lodge complaints on
+https://www.scores.gov.in
+against registered intermediaries if they are unsatisfied with the responses. SCORES facilitate you to lodge your complaint online with SEBI and subsequently view its status.
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.

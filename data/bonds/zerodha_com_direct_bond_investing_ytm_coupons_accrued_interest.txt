@@ -1,0 +1,98 @@
+--- METADATA ---
+Source: https://zerodha.com/varsity/chapter/investing-in-bonds
+Website: zerodha.com
+Topic: bonds
+Word Count: 1971
+Quality Score: 0.77376966007103
+----------------
+
+Direct Bond Investing: YTM, Coupons & Accrued Interest
+I understand we concluded the previous chapter by hinting that we would discuss Index funds next. However, I’m taking a bit of a detour to introduce how one can invest in Bonds directly.
+Why am ‘I doing this now? Well, that is because we have just discussed debts funds and the associated terms, given the similarity between debt funds and bonds, I thought we could extend that discussion and talk about bonds as well.
+Remember, when you invest in any sort of debt mutual fund, you primarily invest in a mutual fund whose fund manager invests your funds in various bonds and bills. But you also have the option to directly invest in the bonds, just like the fund manager would. There are many platforms in the market that let you invest directly in bonds.
+15.2 - Studying bonds before investing in them
+For the sake of illustration, I pulled all the available bonds of REC, a PSU, from NSE’s website.
+You can see the bond’s ISIN. Each bond issue is a unique security. And it must have a unique identification number. ISIN is that number. NSE lists all REC bonds on its website. Check the snapshot below. The list contains ISIN of every unique issue by REC.
+Once you click on the plus sign on the left of any symbol, you will see more details about that bond.
+The following snapshot shows a summary of one such bond on NSE’s website.
+There are two things (highlighted) to note here; these give you vital information on the bonds.
+- Remember, REC is a PSU and PSUs carry an implicit Sovereign guarantee; hence, the credit risk in these PSU bonds is very low. The tax-free bit indicates that the interest income received from these bonds is 100% tax-exempt. The tax-free bit makes these bonds extremely attractive to investors. However, the “tax-free” status is applicable only to interest income. If you hold the bond till maturity, there will be no taxation on your interest earnings from this bond. However, if you manage to sell this bond before maturity at a price more than what you had purchased, then you get capital gains, which are taxable.
+- REC Limited’s bond is rated triple-A (AAA) by CRISIL; the rating is an indication of the creditworthiness of the borrower. AAA is the highest-ranking, so one need not worry about the creditworthiness of the borrower, i.e. REC in this case.
+Apart from these tags, there are other specs available to you. Some of these are easy and intuitive, while the others are not.
+Let us look at what else you can draw from this information on NSE’s website.
+After Taxfree, you can see “SEC”. It means “
+. A secured debt is a loan backed by security. The classic example is a Gold loan.
+In a gold loan, you pledge the gold and raise a loan against it. When you repay the loan, the pledge on gold goes away, and you get back the gold. In case you don’t repay the loan, the lender is free to take your gold and make good for his loss.
+Given this, if you look at it from the lender’s perspective, secured debt gives the lender more comfort than unsecured debt. So, the credit risk associated is also relatively low. That explains the AAA Stable rating of this bond.
+You can also see the Issue date and Maturity date. REC paper was issued in 2012 and is maturing in 2027, making it a 15-year bond.
+Next is the coupon rate, which I will explain along with the face value. This bond’s coupon rate is 7.38% and face value is Rs. 1,000.
+Understanding the face value of a bond is essential for three reasons -
+Gives you a sense of the premium or discount the bond is trading to its face value. In the case of REC, the VWAP of this bond is Rs.1083/-, which is at a premium to face value.
+The coupon is paid as a percentage of the face value. The coupon for this bond is 7.38%, which means that every bond you hold gives you Rs.73.8/- as interest income until it matures. Certain bonds may pay coupons/interest semiannually, but this one seems to pay them annually. Other bonds may pay interest quarterly or even monthly.
+Upon maturity, the redemption value depends on the bond’s face value. More on this later.
+Now that you know these details, everything mentioned in the snapshot should be clear, except for the YTM.
+The concept of ‘Yield to Maturity’ or YTM is one of the most important concepts to understand when dealing with bonds. While the bond’s coupon is essential, as an investor in bonds, you need to be more concerned about the YTM than the coupon itself.
+I think the concept of YTM is best understood if we look at it from transactions we are familiar with. Given this, let us build a hypothetical situation around this.
+Your friend informs you about a fantastic commercial property, capable of giving you a 20% rental yield on the investment.
+Rental yield = Total rent collected in the year / Amount invested in the property.
+You get all excited, because, from your research, the average commercial rental yield is about 15%, so the deal your friend proposed stands out. You ask your friend for more information.
+He tells that the fair price for the commercial property is 3 Crores. You do not bat an eyelid; you pay 3 Crore cash down and buy the property.
+From the next month, you start receiving a rent of Rs.500,000/- into your account.
+Twelve months pass by, and rental income is flowing smoothly.
+However, at the end of 12 months, you have a premonition that a virus will hit the world, people will start working from home, and therefore the commercial real estate will lose its sheen.
+You decide to sell the property and cash out. Assume the property market stayed flat; hence, you get to sell the property at cost, i.e. 3 Crore.
+The question is, how much did you make on this entire transaction? In other words, what was your Net Yield? For the sake of simplicity, forget about taxes and charges.
+This is a straightforward calculation -
+Rental per month = Rs.500,000/-
+Number of months rent collected = 12
+Total Rental income = 12 * 500,000 = Rs.60,00,000/-
+Net Yield = Net P&L / Buy price
+The net yield equals the rental yield.
+Everything remains the same, except that at the time of buying, instead of 3 Crore, you bought the property at 3.3 Crore. What is the net yield?
+P&L on Property = A loss of 30 Lakh
+Notice, everything remained the same, except for the buy price. However, this had a big impact on the net yield.
+Everything remains the same, except that at the time of buying, instead of 3 Crore, you bought the property at 2.9 Crore. What is the net yield?
+P&L on Property = +10 Lakh
+Notice, in all the three scenarios, the rental yield was fixed at 20% that didn’t change at all. But the net yield changed, based on the transaction prices.
+The rental yield and the net yield matches only when the buy and sell remains the same
+The net yield is lesser than the rental yield when the buy price is higher than the selling price
+The net yield is higher than the rental yield when the buy price is lower than the selling price.
+The point that I’m trying to make here is that net yield is very different from the rental yield.
+Now, let us snap back to the bonds world and make few comparisons -
+Buy price of the property = Buy price of the bond
+Sell price of the property = Sell price of the bond
+Net yield = Yield to maturity or YTM.
+Most bonds will have a YTM lower than the coupons. Why do you think the YTM is less than the coupon itself?
+Well, that is because you buy this bond at Rs.1083/-, receive coupon payment based on the face value, and upon maturity, this bond is redeemed at Rs.1000/- (scenario 2).
+So the effective return you experience here is 5.5%.
+The concept of accrued interest is straightforward to understand.
+We know the REC bond pays a coupon of 7.38% on Rs.1000/- face value. The Rupee value of the coupon is Rs.73.8/-.
+The coupon of Rs.73.8/- gets paid once a year or once in 365 days. We know the date of payment is the 19
+The last coupon was paid on 19
+December 2024, and the next coupon will be paid on 19
+December 2025. Between the previous coupon paid and the next coupon date, interest accrues daily.
+Daily accrued interest = Yearly coupon amount / 365
+Therefore, by holding this bond, the bondholder earns 0.202192 daily.
+July 2025; it is 209 days since the last coupon paid. Therefore, by holding this bond for 209 days, the owner of this bond is entitled to receive -
+So the settlement price of Rs.1083/- also includes the accrued interest. Therefore, you can break the settlement price into two components -
+Settlement Price = Price of the Bond + Accrued Interest
+So why does the settlement price include the accrued interest?
+Well, this is because when you buy the bond, you need to compensate the bond seller the interest he has earned for the duration he has held the bond. Hence, the settlement price includes accrued interest. Also note that when the next coupon is paid by REC, you as the current bondholder will receive the full coupon amount of Rs.73.8/- (thus compensating for the accrued interest that you paid to the seller).
+While we are at it, a bit of bond terminology for you.
+The settlement price is also called the ‘
+’ of the bond and the settlement price minus the accrued interest is called the ‘
+15.5 - Should you invest in Bonds?
+If you’ve read Varsity by now, you’d probably know me as a one hundred percentage equities guy. I’ve mentioned this in several places with due caution that 100% equity is not perhaps the right approach to build a long term portfolio. I always knew that I have to fix this and start to diversify my little savings. It’s just that I pushed my asset allocation plans further and further.
+Well, thanks to COVID, this happened -
+A 40% decline in the Index in less than a month. All gains wiped clean. For the first time since I started investing in the markets, I saw that the ten year SIPs go negative as well. I do not think this had happened in the 2008 market crash either. Look at this chart; I’ve got this from Value Research website -
+Perhaps this is strong enough reason for me to get started asset diversification. Maybe it is a good idea for you as well if you have not thought of asset allocation yet.
+On the asset side, you now have access to -
+Fixed Deposits from your bank
+I think with these assets; you can build any combination of the portfolio with different asset allocation patterns to achieve any portfolio goal.
+In the coming chapters, I will discuss portfolio compositions and how you can set up portfolios to match your goals, but before we do that, we will next discuss the Index fund.
+Key takeaways from this chapter
+In a tax-free bond, the coupons are tax-free
+PSU debt carries an implicit sovereign guarantee, and hence very low credit risk
+The coupon is paid as a percentage of the face value
+YTM of a bond is the effective yield the bondholder experiences
+The bond buyer pays accrued interest to the bond seller

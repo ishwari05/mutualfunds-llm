@@ -1,0 +1,39 @@
+ETF vs Mutual Funds : A Comprehensive Guide for Investors | Mirae Asset
+Difference between ETF and Mutual Funds?
+or ETF schemes track a benchmark index, example - Sensex or Nifty, etc. ETFs do not aim to beat benchmark index returns; rather they aim to replicate the performance of the benchmark index.
+There is always a debate before investing between
+. Most mutual fund schemes are actively managed by professional fund managers with an objective to outperform the scheme benchmark index return and
+generate alpha for investors.
+do not aim to do the above, they simply track the benchmark index and try replicate the benchmark returns. If you invest in an
+, chances are that you will get the benchmark return
+subject to the tracking error. Also, expense ratios of ETFs are much lower than mutual funds.
+The above two are very important points to consider in terms of
+ETF vs mutual fund debate.
+Difference between ETF and mutual funds?
+difference between ETF and mutual funds.
+Buy/Sell - While ETFs can be bought and sold on stock exchanges during the trading hours, mutual fund can be bought or sold by applying to the mutual fund company either online or by filling up the physical form.
+Price - When you are buying or selling the
+, the price you pay is the real time trading price on which the ETF is being traded, this price may or may not be the actual price, known as NAV. But in case
+of mutual funds, the buy sell price (NAV) is applied at the end of the day based on the NAVs declared.
+Lock-in period - For ETFs, there is no lock-in period. But in case of mutual funds, exit load may be applied.
+Cost - ETFs are low cost products as they are passively managed whereas mutual funds are generally actively managed, therefore, the cost (expense ratio) is comparatively high.
+Commission/ Brokerage - For ETFs, you pay the trading commission and demat account charges. In case of mutual funds, though there are no charges for demat and trading, a commission is paid to the mutual fund distributor
+(in case of growth option) from the expense ratio charged by the AMC.
+Demat account - Demat account is must to buy ETFs. But in case of mutual funds, having a demat or trading account is not necessary.
+Which is better ETF or mutual fund?
+difference between ETF and mutual funds
+which is better ETF or mutual funds
+TERs (Total Expense Ratio), the TERs of
+is much lower compared to mutual funds, therefore, they will have a cost advantage over mutual funds.
+If you have Demat and trading account you can invest in ETFs. If you do not have Demat account and do intend to open one, you can invest in mutual funds.
+In extreme market conditions, you may face issues selling the units of ETF mutual fund as they are less actively traded and also that the trade price may be significantly lower sometime from the actual price (NAV). If you
+invest in mutual funds, you will always be able to redeem units at applicable NAVs.
+For ETFs asset management companies do not provide systematic investment plan (SIP) facility. Therefore, if you are planning to invest through SIPs, then you will have to invest in mutual funds.
+Both ETFs and mutual funds are very similar products, but you must consider the above facts about
+and take an informed decision before investing in ETF or mutual funds.
+An Investor Education and Awareness Initiative by Mirae Asset Mutual Fund. All Mutual Fund investors have to go through a one-time KYC (Know Your Customer) including the process for change in address, Phone number, bank details, etc. Investors should deal only with registered Mutual Funds details of which can be verified on SEBI website
+(https://www.sebi.gov.in)
+under ‘Intermediaries /Market Infrastructure Institutions’. For further information on KYC, RMFs and procedure to lodge a complaint in case of any grievance, you may refer the Knowledge Centre section available on the website of Mirae Asset Mutual Fund. Investors may lodge complaints on
+https://www.scores.gov.in
+against registered intermediaries if they are unsatisfied with the responses. SCORES facilitate you to lodge your complaint online with SEBI and subsequently view its status.
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.

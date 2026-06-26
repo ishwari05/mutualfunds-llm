@@ -1,0 +1,83 @@
+FoF and Index Funds | Mirae Asset
+An Exchange Traded Fund (FoF) is a fund that trades on an exchange, just like a stock and replicate the portfolio and performance of a publically available Index. FoF offer low expense investment solution.
+Mirae Asset Diversified Equity Allocator Passive FOF
+(An open ended fund of fund scheme predominantly investing in units of domestic equity ETFs)
+Ideal Time Horizon: 3+ years
+Mirae Asset Nifty 100 ESG Sector Leaders Fund of Fund
+(Fund of Fund - Domestic (FOF) - An open ended fund of fund scheme predominantly investing in Mirae Asset Nifty 100 ESG Sector Leaders ETF)
+NIFTY100 ESG Sector Leaders Index (TRI index)
+Mirae Asset NYSE FANG PLUS ETF Fund of Fund
+(An Open-ended fund of fund scheme predominantly investing in Mirae Asset NYSE FANG+ ETF)
+NYSE FANG PLUS Index (INR)
+Ideal Time Horizon:3+ Years
+Mirae Asset S and P 500 Top 50 ETF Fund of Fund
+(An open ended fund of fund scheme predominantly investing in Mirae Asset S&P 500 Top 50 ETF)
+S&P 500 Top 50 TRI (Total Return Index) (INR)
+Ideal Time Horizon: 3years
+Mirae Asset Hang Seng TECH ETF Fund of Fund
+(An open ended fund of fund scheme predominantly investing in Mirae Asset Hang Seng TECH ETF)
+Hang Seng TECH TRI (Total Return Index) (INR)
+Mirae Asset Nifty India Manufacturing ETF Fund of Fund
+(An open-ended fund of fund scheme predominantly investing in Mirae Asset Nifty India Manufacturing ETF)
+Nifty India Manufacturing TRI (Total Return Index)
+Ideal Time Horizon: 3+years
+Mirae Asset Global Electric and Autonomous Vehicles Equity Passive FOF
+(An open-ended fund of fund scheme investing in overseas equity Exchange Traded Funds which are based on companies involved in development of Electric & Autonomous Vehicles and related technology, components and materials)
+Solactive Autonomous & Electric Vehicles Index (TRI) (INR)
+Mirae Asset Global X Artificial Intelligence and Technology ETF Fund of Fund
+(An open ended fund of fund scheme investing in units of Global X Artificial Intelligence & Technology ETF.)
+Indxx Artificial Intelligence & Big Data Indxx (TRI) (INR)
+Mirae Asset Nifty Smallcap 250 Momentum Quality 100 ETF Fund of Fund
+(An open-ended fund of fund scheme investing in units of Mirae Asset Nifty Smallcap 250 Momentum Quality 100 ETF)
+Nifty Smallcap 250 Momentum Quality 100 TRI (Total Return Index)
+Ideal Time Horizon: 3+ Years
+Mirae Asset Nifty MidSmallcap400 Momentum Quality 100 ETF Fund of Fund
+(An open-ended fund of fund scheme investing in units of Mirae Asset Nifty MidSmallcap400 Momentum Quality 100 ETF )
+Nifty MidSmallcap400 Momentum Quality 100 TRI (Total Return Index)
+Mirae Asset Nifty200 Alpha 30 ETF Fund of Fund
+(An open-ended fund of fund scheme investing in units of Mirae Asset Nifty200 Alpha 30 ETF)
+Nifty200 Alpha 30 TRI (Total Return Index)
+Ideal Time Horizon: 5+ Years
+Mirae Asset Gold ETF Fund of Fund
+(An open-ended Fund of Fund scheme investing in Mirae Asset Gold ETF)
+Domestic price of physical Gold
+Recommended Investment Horizon:3+ Years
+Mirae Asset Nifty India New Age Consumption ETF Fund of Fund
+(An open-ended fund of fund scheme investing in units of Mirae Asset Nifty New Age Consumption ETF)
+Nifty India New Age Consumption (TRI)
+Mirae Asset BSE Select IPO ETF Fund of Fund
+(An open-ended fund of fund scheme investing in units of Mirae Asset BSE Select IPO ETF)
+BSE Select IPO Total Return Index
+Mirae Asset BSE 200 Equal Weight ETF Fund of Fund
+(An open-ended fund of fund scheme investing in units of Mirae Asset BSE 200 Equal Weight ETF)
+BSE 200 Equal Weight Total Return Index
+Mirae Asset Income plus Arbitrage Active FoF
+(An open-ended fund of funds scheme investing in units of actively managed Debt oriented and arbitrage Mutual Fund schemes)
+Nifty Short Duration Debt Index (60%) + Nifty 50 Arbitrage Index (TRI) (40%)
+Ideal Time Horizon: 2+ Years
+Mirae Asset Gold Silver Passive FoF
+(An open-ended fund of fund scheme predominantly investing in units of Mirae Asset Gold ETF and Mirae Asset Silver ETF)
+Domestic Price of Gold (50%) + Domestic Price of Silver (50%)
+Mirae Asset Multi Factor Passive FOF
+(An open-ended fund of fund scheme predominantly investing in units of factor based domestic equity ETFs)
+Nifty 500 Total Return Index
+Mirae Asset BSE India Defence ETF Fund of Fund
+(An open-ended fund of fund scheme investing in units of Mirae Asset BSE India Defence ETF)
+BSE India Defence Total Return Index
+Ideal Time Horizon: 5+ years
+Mirae Asset Silver ETF FOF
+(An open-ended fund of fund scheme investing in units of Mirae Asset Silver ETF)
+Domestic Price of Physical Silver
+Mirae Asset Nifty Metal ETF FOF
+(An open-ended fund of fund scheme investing in units of Mirae Asset Nifty Metal ETF)
+Nifty Metal Total Return Index
+Our representative will get in touch with you shortly.
+for submitting your request
+If Inflation rate is selected then
+futureValue = Future value considering the inflation rate
+Calculate on current value.
+SIPAmount = parseInt(-((Rate of interest / 12) * (-futureValue + (interest amount on loan * 0))) / ((-1 + interest amount on loan) * (1 + (rate of interest / 12))));
+Annual Return = (Last NAV of the year - Last NAV of the previous year) / Last NAV of the previous year
+For more details, please visit the AMFI website
+Thank you sharing your details.
+We will email you the cobranding collateral shortly.

@@ -1,0 +1,53 @@
+--- METADATA ---
+Source: https://www.miraeassetmf.co.in/knowledge-center/otm-in-mutual-funds
+Website: www.miraeassetmf.co.in
+Topic: mutual_funds
+Word Count: 958
+Quality Score: 0.39885177453027143
+----------------
+
+Learn What Is Otm in Mutual Funds & Its Advantages | Mirae Asset
+is ‘One Time Mandate’ - It is a one-time registration process to be done by the mutual fund investor wherein the investor authorizes his/her banker to execute debits to his bank account up to a certain limit based on requests
+received from the mutual fund company. The Asset Management Company or registrar shall forward the debit request to the bank based on the transaction request made by the investor for a lump sum or SIP purchase in a mutual fund scheme. The
+debits happens through NACH, the full form of which is National Automated Clearing House.
+can be simple, quick and efficient, especially if it is done online by investors. When the investor has decided the fund to be invested in, the rest of the
+process is only a matter of a few clicks. In order to make it easier,
+How can the investor register OTM?
+We discussed OTM meaning. Let us understand how the investor can register OTM.
+An investor can give the details of only one bank account in one OTM- the bank name, account number, the account type along with the IFSC code has to be mentioned.
+In this section, an investor provides his/her name, PAN number, address, email and mobile number as well as the details of other account holders if they are in joint or either or survivor basis holding.
+Here, you need to mention the upper limit that you will allow to be transferred through OTM. Please note that your mutual fund transaction will go through only if the investment amount is within the upper limit.
+You need to provide the folio number or application number and the asset management company name.
+You must mention the period - From and to month/year. You can also tick the default period which is December 2099. You may also choose the option ‘until cancelled’.
+Once you have filled in the above details in OTM form, you have to sign the form along with the other holders, if any, in your bank account. Please note that the signature on the OTM form should match with the one registered
+Advantages of OTM in Mutual Fund
+The first and most obvious benefit of
+is that it makes mutual fund investments hassle free, by taking a one-time consent from investors and then automating their investments for the given time frame.
+The investor needs to register for the service once, post which the required money transfers are done automatically and regularly. If you have an OTM mandate, you need not necessarily use net banking.
+Investor’s funds are realized on the day of transaction, therefore, the chances of unit allotment on the same day is very high.
+This ensures that you as an investor continue the process of investing in SIP or lumpsum in a disciplined manner, without any hiccups.
+One can register for multiple SIPs under a single OTM, while making sure that the aggregate value of the registered SIP should not exceed the specified mandate limit.
+Frequently Asked Questions (FAQ) - OTM
+What is the benefit of OTM over ECS
+Reduction in registration time compared to ECS which is around 30 days. It facilitates future payments without any instrument (cheque or demand draft)
+Yes, an OTM can be registered by individual as well as corporate.
+Yes, it can be. The option is provided in the OTM form.
+Yes it can, if you provide incorrect details. It can also get rejected if your bank is not participating in NACH.
+How many SIPs can be registered with one OTM
+There is no limit for this except that the total amount of your various SIPs should not exceed the maximum limit amount for the OTM.
+Can multiple bank OTM registered for the same folio
+Yes, you can register multiple bank OTM in a single folio. You have to submit separate OTM forms for each of the banks.
+What will be the applicable NAV for the payment made through OTM
+Any transaction under OTM facility will be treated at par with similar transactions received through any other mode as per the SEBI Regulations on allotment of
+Do cancelled cheque required every time a SIP is started
+No, there is no need of cancelled cheque each time when SIP is registered as you have already submitted the cancelled cheque along with the mandate form.
+What are the type of transaction that can be done using the OTM
+Both, SIP and lump sum transaction can be initiated by using the OTM. You only need to keep the daily total transaction amount within the upper limit applied in the OTM.
+how you can register an OTM and its benefits. As a mutual fund investor, you must have an OTM with the AMC you are investing with as it provides
+a seamless experience in making payments to the mutual fund house for your lump sum and
+An Investor Education and Awareness Initiative by Mirae Asset Mutual Fund. All Mutual Fund investors have to go through a one-time KYC (Know Your Customer) including the process for change in address, Phone number, bank details, etc. Investors should deal only with registered Mutual Funds details of which can be verified on SEBI website
+(https://www.sebi.gov.in)
+under ‘Intermediaries /Market Infrastructure Institutions’. For further information on KYC, RMFs and procedure to lodge a complaint in case of any grievance, you may refer the Knowledge Centre section available on the website of Mirae Asset Mutual Fund. Investors may lodge complaints on
+https://www.scores.gov.in
+against registered intermediaries if they are unsatisfied with the responses. SCORES facilitate you to lodge your complaint online with SEBI and subsequently view its status.
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.

@@ -36,35 +36,72 @@ class WordChunker:
         return re.findall(r"\S+", text)
 
     def chunk_text(self, text: str, metadata: Dict) -> List[Dict]:
-        words = self.tokenize_words(text)
-
+        # Split into paragraphs
+        paragraphs = [p.strip() for p in text.split("\n\n") if p.strip()]
+        
         chunks = []
-        start = 0
+        current_chunk_words = []
+        current_chunk_text = ""
         chunk_id = 0
-        step = self.chunk_size - self.overlap
-
-        while start < len(words):
-            end = min(start + self.chunk_size, len(words))
-            chunk_words = words[start:end]
-
-            if len(chunk_words) < 50:
-                break
-
-            chunks.append(
-                {
-                    "chunk_id": chunk_id,
-                    "text": " ".join(chunk_words),
-                    "metadata": {
-                        **metadata,
-                        "start_word": start,
-                        "end_word": end,
-                        "word_count": len(chunk_words),
-                    },
+        
+        for p in paragraphs:
+            # Split paragraph into sentences roughly using punctuation
+            sentences = re.split(r'(?<=[.!?])\s+', p)
+            sentences = [s.strip() for s in sentences if s.strip()]
+            
+            for sentence in sentences:
+                sentence_words = sentence.split()
+                if not sentence_words:
+                    continue
+                    
+                # If adding this sentence exceeds chunk size, save current chunk and overlap
+                if len(current_chunk_words) + len(sentence_words) > self.chunk_size and current_chunk_words:
+                    chunks.append({
+                        "chunk_id": chunk_id,
+                        "text": current_chunk_text.strip(),
+                        "metadata": {
+                            **metadata,
+                            "word_count": len(current_chunk_words),
+                        }
+                    })
+                    chunk_id += 1
+                    
+                    # Create overlap by keeping the last few sentences
+                    overlap_words = []
+                    overlap_text = ""
+                    # We can iterate sentences in the current chunk backwards
+                    # We need to store sentences for the current chunk.
+                    # Let's split current_chunk_text into sentences
+                    prev_sentences = re.split(r'(?<=[.!?])\s+', current_chunk_text.strip())
+                    prev_sentences = [s.strip() for s in prev_sentences if s.strip()]
+                    
+                    for s in reversed(prev_sentences):
+                        s_words = s.split()
+                        if len(overlap_words) + len(s_words) > self.overlap:
+                            break
+                        # Insert at beginning since we are iterating backwards
+                        overlap_words = s_words + overlap_words
+                        overlap_text = s + " " + overlap_text
+                    
+                    current_chunk_words = overlap_words + sentence_words
+                    current_chunk_text = overlap_text + sentence + " "
+                else:
+                    current_chunk_words.extend(sentence_words)
+                    current_chunk_text += sentence + " "
+                    
+            # Add paragraph breaks
+            current_chunk_text += "\n\n"
+            
+        # Add the last chunk
+        if len(current_chunk_words) >= 30: # Only add if it has meaningful content
+            chunks.append({
+                "chunk_id": chunk_id,
+                "text": current_chunk_text.strip(),
+                "metadata": {
+                    **metadata,
+                    "word_count": len(current_chunk_words),
                 }
-            )
-
-            chunk_id += 1
-            start += step
+            })
 
         return chunks
 
@@ -106,7 +143,7 @@ def main() -> None:
     chunker = WordChunker(chunk_size=400, overlap=80)
 
     chunks = chunker.process_directory(
-        input_dir="data/cleaned",
+        input_dir="data/final_corpus",
         output_dir="data/chunks",
     )
 

@@ -1,0 +1,110 @@
+--- METADATA ---
+Source: https://www.dspim.com/knowledge-hub/learn/mutual-fund-advanced/what-are-dividend-reinvestmentdividend-transfer-dividend-payout-and-growth
+Website: www.dspim.com
+Topic: taxation
+Word Count: 1498
+Quality Score: 0.6185580774365821
+----------------
+
+Dividend Payout, Growth & Reinvestment Options in MFs
+Please choose an investor for this
+Please choose an investor for this transaction
+what are dividend reinvestmentdividend transfer dividend payout and growth
+Amended as on Apr 1, 2023:
+Please note that as per amendments in Finance Bill 2023, from April 1, 2023, profits made on
+are now taxed as short-term capital gains if these funds
+<=35% in equities. This means, debt mutual funds are now taxed as per the income tax rates as per an individual’s income.
+Also note that with effect from Apr 1, 2020,
+Dividend Distribution Tax
+were made taxable in the hands of
+. Dividend income is now considered as ‘income from other sources’ and investors need to pay tax on it as per their individual tax slabs.
+This article is currently in the process of getting updated, as it was originally written at a time when tax rules were different. Please treat this note as the latest updated tax information in the meanwhile.
+, you would have experienced the pleasure of receiving dividends from the company whose stock you have invested in. Receiving dividends feels good; you get additional cash to spend. However, smart investors who want to build wealth within a shorter period of time would prefer not receiving dividends; instead, they would want the dividends due to them to remain in the company and reflect in the share price (the price would be higher to the extent of dividends due to the investor).
+While companies do not offer this facility, fortunately, mutual funds do. In fact, mutual funds offer dividend retention in two forms:
+Dividend reinvestment/transfer
+However, if you do want dividends and need the money to meet expenses, you can select the ‘dividend payout’ option.
+Let’s understand these options in detail.
+About dividend payout (usually referred as dividend):
+In the ‘dividend payout’ option, dividends are declared and paid out to you. This option is suitable for investors who need regular income from their mutual funds. While you may receive income in the form of dividends regularly, you lose out on the opportunity to reinvest and grow your investments.
+In the growth option, no dividends are declared. The dividends remain invested in the fund; this is reflected in a rise in the
+of the fund. In this case, the number of units you hold remains the same. This strategy is suitable for investors who want to benefit from long-term appreciation of wealth particularly through equity
+as all profits that the fund makes are reinvested into the fund. However it is important to note that the long-term capital gains for
+is taxable at 10% for capital gains exceeding one lakh for a financial year, as proposed by Finance Bill, 2018
+About dividend reinvestment:
+In the ‘dividend reinvestment’ option, dividends are declared but not paid out to you. Instead they are reinvested at the NAV of the fund after dividend declaration. This results in you receiving more units in the fund and increases your
+Dividend reinvestment in case of equity funds:
+Conceptually, dividend reinvestment option is like growth option for all equity funds. However, be aware that while growth option units will enjoy long-term capital gains tax benefits after one year of
+, re-invested units must be held for one year from date of re-investment to qualify for
+long term capital gains tax
+benefits. Also, it should be noted that for investment in ELSS funds, reinvested units will be subject to three-year lock-in. Further, as proposed by Finance Bill, 2018, in case of equity funds, dividends declared shall attract dividend distribution tax at the rate of 11.648%.
+Dividend reinvestment in case of debt funds:
+, dividends declared attract dividend distribution tax at the rate of 29.12%; you receive credit of dividend after the mutual fund pays this tax. Also reinvested dividends need to be held on for 3 years to be eligible for long term capital gains tax benefits (benefit of
+and a lower tax rate of 20%). (FYI, the DDT rate has undergone a change due to introduction of 4% health and education cess instead of 3% education cess)
+Dividend reinvestment versus growth:
+It is extremely important to understand the difference between dividend reinvestment and growth. Let’s study the table below to get a better understanding:
+Number of units you hold before dividend declaration (original
+18 (NAV is usually higher than in case of the dividend reinvestment
+option since it represents retention of undeclared dividends)
+NAV after dividend (in case of dividend reinvestment plan)
+19.5 (After taking into account further rise in NAV due to
+additional retention of hypothetical dividends)
+Additional units received (in case of dividend reinvestment plan)
+11.11 (100 units x 1.5 (dividend per unit) = 150 (dividend
+receivable))/ 13.5 (NAV after dividend)
+Number of units held after dividend declaration (in case of dividend
+111.11 (100 original units + 11.11 dividend reinvestment units)
+The NAV numbers are merely hypothetical
+When you redeem/sell your
+and earn a capital gain, your choice of dividend reinvestment or growth will affect the amount of tax payable on the gain. It will vary between equity-oriented funds (where the
+is more than 65% of the fund’s
+) and non equity oriented funds (where the equity investment is not more than 65% of the fund’s portfolio).
+In case of equity-oriented funds:
+Dividend declared and reinvested
+Dividends are tax-free in the hand of the investor
+Short term capital gains (if you redeem/sell your mutual fund units within a year)
+Long term capital gains (if you redeem/sell your mutual fund units after a year)
+10%* for gains exceeding INR one lakhs p.a without indexation
+*Plus applicable surcharge and health and education cess
+In case of non equity-oriented funds:
+Dividends are tax-free in the hands of the investor; however, the mutual fund pays dividend distribution tax at the rate of DDT at 29.12%.
+Short term capital gains (if you redeem/sell your mutual fund units within 3 years)
+At the tax rate applicable to your total income
+Long term capital gains (if you redeem/sell your mutual fund units after 3 years)
+^plus applicable surcharge and health and education cess.
+Tax levied on any income results in lower wealth accumulation to that extent.For those investors who don’t need the liquidity of dividends, the facility of dividend reinvestment or growth becomes useful for quicker wealth accumulation.
+Dividend transfer is a type of scheme that can give investors the benefits of both debt and equity investments.
+The source scheme is usually a debt fund and the target scheme is usually an equity fund; the dividend declared in the source scheme is invested in the target scheme. This scheme is suitable for investors who would prefer a lower risk option to of their investments or principle, while getting some benefits of growth from equity investments as well.
+Here is a quick snapshot of all the options:
+Are dividends received in your bank account?
+The NAV is adjusted downwards to the extent of dividend paid out
+The NAV is higher than that of the dividend option since it reflects the undeclared dividends
+Is there any change in the number of units you hold?
+Yes; you receive additional units based on the dividend reinvested
+The tax structure/benefits are as per the current Income Tax Act, 1961 and may change in the future
+1.In the ‘dividend payout’ option, dividends declared are paid out to you.
+In the ‘dividend reinvestment’ option, dividends declared are reinvested in the scheme; they are not paid out to you.
+In the ‘dividend transfer’ option, dividends declared in the source scheme are invested in the target scheme.
+In the growth option, no dividends are declared.
+Tax payable will depend on -
+Your choice of dividend payout, reinvestment or growth
+Whether you have selected an equity fund or a debt fund.
+Whether you hold your investment for the short term or long term
+Tax paid reduces wealth accumulation; if you do not need liquidity of dividends, you can reduce your taxes by selecting either dividend reinvestment/transfer or growth.
+All Mutual Fund investors have to go through a one-time KYC (Know Your Customer) process. Investors should deal only with Registered Mutual Funds (‘RMF’). For more info on KYC, RMF & procedure to lodge/redress complaints, visit
+. This is an investor education & awareness initiative by DSP Mutual Fund.
+Have Questions? Let Us Help You!
+Resend OTP available after
+Thank you for reaching out!
+We have received your query and will get back to you shortly.
+Gain access to our latest articles on the world of investments.
+Monthly update on all the information related to our funds.
+Monthly insights on the economy and markets.
+To help you our services, we would be
+grateful if yo could tell us why:
+Your emails are not relevant to me
+Your emails are too frequent
+I don't remember signing up for this
+I no longer want to receive these emails
+The emails are spam and should be reported
+Provide your reason here...
+has been removed from our mailing list. you will no longer hear

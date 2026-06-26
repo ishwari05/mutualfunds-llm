@@ -1,0 +1,49 @@
+--- METADATA ---
+Source: https://www.etmoney.com/stocks/index/nifty-50/31
+Website: www.etmoney.com
+Topic: investing_basics
+Word Count: 603
+Quality Score: 0.4512437810945274
+----------------
+
+Nifty 50 Stock/Share Price Live Today on NSE
+The NIFTY 50 is the most popular index that inventors look into. It represents the top 50 large-cap companies listed on the National Stock Exchange of India (NSE) and reflects the overall health of the Indian equity market. While investing in NIFTY 50 can offer stability and liquidity, it is still subject to significant market swings, where stock prices can experience sharp rises or declines due to various market factors. Check out the list of all NIFTY50 stocks.
+Max Healthcare Institute Ltd.
+Tata Consumer Products Ltd.
+Dr. Reddy's Laboratories Ltd.
+Tata Motors Passenger Vehicles Ltd.
+Last Updated: 25 Jun, 2026, 04:03 PM
+Frequently asked questions
+The NIFTY index is a stock market benchmark that represents the performance of the top 50 stocks based on their market capitalization. These are the largest and most liquid companies listed on the National Stock Exchange (NSE) of India.
+The NIFTY 50 index value is calculated using the following formula:
+Index Value = (Current Market Cap / Base Market Capital) x 1000
+Here, the current market cap is the total market cap of the top 50 stocks, calculated using the free-float market capitalization method. Free float shares are those available for trading, excluding those held by promoters, the government, and trusts.
+The base market capitalization, set at 1,000, represents the weighted market cap of all 50 index companies during the base period.
+The performance of the NIFTY 50 index is mainly driven by the top 50 companies included in this index. However, it is also impacted by other factors such as:
+There are 50 companies under the Nifty 50 index.
+As of date 25 Jun 2026, the total market cap of NIFTY 50 Index is 1,93,46,507 Cr.
+NIFTY 50 stocks are selected based on the following criteria:
+Companies should have a minimum listing history period of 1 year.
+Stocks must be open to trade in the F&O segment.
+The stock should have higher liquidity.
+A stock must have an average impact cost of 0.50% or less over the last six months for 90% of the observations, based on a trade size of Rs. 100 million.
+You can invest in NIFTY 50 in the following ways:
+By investing individually in all NIFTY 50 stocks.
+Investing in index funds.
+Using ETFs that track the NIFTY 50 index.
+As of date 25 Jun 2026, Company InterGlobe Aviation Ltd. (4.66%) is the top gainer in the Nifty 50 index.
+As of date 25 Jun 2026, the top 5 largest companies in the Nifty 50 index based on market capitalization are:
+Each of the 50 stocks in NIFTY 50 does not have an equal weightage in the NIFTY 50 index. Companies with a higher free-float market cap naturally have higher weightage. For example, Reliance Industries has a higher weight in the index compared to HDFC Bank. Below is the weightage of the top 10 stocks in the NIFTY 50:
+Reliance Industries Ltd. - 10.36%
+Housing Development Finance Corporation - 6.82%
+Tata Consultancy Services Ltd. - 4.85%
+Kotak Mahindra Bank Ltd. - 3.93%
+Hindustan Unilever Ltd. - 3.10%
+Together, these top 10 stocks make up approximately 59% of the NIFTY 50 index.
+Investment in securities market are subject to market risks. Read all the related documents carefully before investing.
+Banayantree Services Limited,
+Non-Individual SEBI Registered Investment Advisers, RIA No. INA100006898, Validity January 09, 2017 - Perpetual
+Express Building, 9-10, Bahadurshah Zafar Marg, New Delhi - 110002
+Plot No. 391, Udyog Vihar, Phase-III, Gurugram, Haryana, 122016
+Email Id of Principal Officer -
+NBCC Complex, Office Tower-1, 8th Floor, Plate B, East Kidwai Nagar, New Delhi - 110023

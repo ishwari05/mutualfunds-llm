@@ -1,0 +1,431 @@
+--- METADATA ---
+Source: https://www.dspim.com/stock-exchange-transactions
+Website: www.dspim.com
+Topic: bonds
+Word Count: 4113
+Quality Score: 0.475042548018478
+----------------
+
+Stock Exchange Transactions: Understanding Funds and Growth
+Please choose an investor for this
+Please choose an investor for this transaction
+stock exchange transactions
+DSP Equity & Bond Fund - Regular Plan - IDCW
+DSP Equity & Bond Fund - Regular Plan - IDCW Reinvest
+DSP Equity & Bond Fund - Regular Plan - Growth
+DSP Equity & Bond Fund - Direct Plan - Growth
+DSP Equity & Bond Fund - Direct Plan - IDCW
+DSP Equity & Bond Fund - Direct Plan - IDCW Reinvest
+DSP Bond Fund - Regular Plan - IDCW
+DSP Bond Fund - Regular Plan - IDCW Reinvest
+DSP Bond Fund - Regular Plan - Monthly IDCW
+DSP Bond Fund - Regular Plan - Monthly IDCW Reinvest
+DSP Bond Fund - Regular Plan - Growth
+DSP Bond Fund - Direct Plan - Growth
+DSP Bond Fund - Direct Plan - Monthly IDCW
+DSP Bond Fund - Direct Plan - IDCW
+DSP Bond Fund - Direct Plan - Monthly IDCW Reinvest
+DSP Bond Fund - Direct Plan - IDCW Reinvest
+DSP Flexi Cap Fund - Regular Plan - IDCW
+DSP Flexi Cap Fund - Regular Plan - IDCW Reinvest
+DSP Flexi Cap Fund - Regular Plan - Growth
+DSP Credit Risk Fund - Regular Plan - IDCW
+DSP Credit Risk Fund - Regular Plan - IDCW Reinvest
+DSP Credit Risk Fund - Regular Plan - Growth
+DSP Credit Risk Fund - Direct Plan - Growth
+DSP Credit Risk Fund - Direct Plan - IDCW
+DSP Credit Risk Fund - Direct Plan - IDCW Reinvest
+DSP Credit Risk Fund - Direct Plan - Monthly IDCW
+DSP Credit Risk Fund - Direct Plan - Monthly IDCW Reinvest
+DSP Credit Risk Fund - Direct Plan - Quarterly IDCW
+DSP Credit Risk Fund - Direct Plan - Quarterly IDCW Reinvest
+DSP Focus Fund - Regular Plan - IDCW Reinvest
+DSP Focus Fund - Regular Plan - Growth
+DSP Focus Fund - Regular Plan - IDCW
+DSP Focus Fund - Direct Plan - Growth
+DSP Focus Fund - Direct Plan - IDCW
+DSP Focus Fund - Direct Plan - IDCW Reinvest
+DSP Gilt Fund - Regular Plan - IDCW
+DSP Gilt Fund - Regular Plan - IDCW Reinvest
+DSP Gilt Fund - Regular Plan - Growth
+DSP Gilt Fund - Regular Plan - Monthly IDCW
+DSP Gilt Fund - Regular Plan - Monthly IDCW Reinvest
+DSP Gilt Fund - Direct Plan - Monthly IDCW
+DSP Gilt Fund - Direct Plan - Growth
+DSP Gilt Fund - Direct Plan - IDCW
+DSP Gilt Fund - Direct Plan - Monthly IDCW Reinvest
+DSP Gilt Fund - Direct Plan - IDCW Reinvest
+DSP India T.I.G.E.R. Fund - Regular Plan - IDCW
+DSP India T.I.G.E.R. Fund - Regular Plan - IDCW Reinvest
+DSP India T.I.G.E.R. Fund - Regular Plan - Growth
+DSP Small Cap Fund - Regular Plan - IDCW Reinvest
+DSP Small Cap Fund - Regular Plan- IDCW
+DSP Small Cap Fund - Regular Plan- Growth
+DSP Ultra Short Fund - Regular Plan - Growth
+DSP Ultra Short Fund - Regular Plan - Monthly IDCW Reinvest
+DSP Ultra Short Fund - Regular Plan - Monthly IDCW
+DSP Ultra Short Fund - Direct Plan - Growth
+DSP Ultra Short Fund - Direct Plan - Monthly IDCW
+DSP Ultra Short Fund - Direct Plan - Monthly IDCW Reinvest
+DSP Ultra Short Fund - Direct Plan - IDCW
+DSP Ultra Short Fund - Direct Plan - IDCW Reinvest
+DSP Natural Resources and New Energy Fund - Regular Plan - IDCW
+DSP Natural Resources and New Energy Fund - Regular Plan - IDCW Reinvest
+DSP Natural Resources and New Energy Fund - Regular Plan - Growth
+DSP Equity Opportunities Fund - Regular Plan - IDCW
+DSP Equity Opportunities Fund - Regular Plan - IDCW Reinvest
+DSP Equity Opportunities Fund - Regular Plan - Growth
+DSP Regular Savings Fund - Regular Plan - Growth
+DSP Regular Savings Fund - Regular Plan - Monthly IDCW
+DSP Regular Savings Fund - Regular Plan - Monthly - IDCW Reinvest
+DSP Regular Savings Fund - Regular Plan - Quarterly IDCW
+DSP Regular Savings Fund - Regular Plan - Quarterly IDCW Reinvest
+DSP Regular Savings Fund - Direct Plan - Growth
+DSP Regular Savings Fund - Direct Plan - Monthly IDCW
+DSP Regular Savings Fund - Direct Plan - Quarterly IDCW
+DSP Regular Savings Fund - Direct Plan - Monthly IDCW Reinvest
+DSP Regular Savings Fund - Direct Plan - Quarterly IDCW Reinvest
+DSP Short Term Fund - Regular Plan - IDCW
+DSP Short Term Fund - Regular Plan - IDCW Reinvest
+DSP Short Term Fund - Regular Plan - Growth
+DSP Short Term Fund - Monthly IDCW
+DSP Short Term Fund - Monthly IDCW Reinvest
+DSP Short Term Fund - Direct Plan - Growth
+DSP Short Term Fund - Direct Plan - IDCW
+DSP Short Term Fund - Direct Plan - Monthly IDCW
+DSP Short Term Fund - Direct Plan - Monthly IDCW Reinvest
+DSP Short Term Fund - Direct Plan - IDCW Reinvest
+DSP Midcap Fund - Regular Plan - IDCW
+DSP Midcap Fund - Regular Plan - IDCW Reinvest
+DSP Midcap Fund - Regular Plan - Growth
+DSP ELSS Tax Saver Fund - Regular Plan - IDCW
+DSP ELSS Tax Saver Fund - Regular Plan - Growth
+DSP ELSS Tax Saver Fund - Direct Plan - Growth
+DSP ELSS Tax Saver Fund - Direct Plan - IDCW
+DSP Top 100 Equity Fund - Regular Plan - IDCW
+DSP Top 100 Equity Fund - Regular Plan - IDCW Reinvest
+DSP Top 100 Equity Fund - Regular Plan - Growth
+DSP Savings Fund - Regular Plan - IDCW
+DSP Savings Fund - Regular Plan - IDCW Reinvest
+DSP Savings Fund - Regular Plan - Growth
+DSP Savings Fund - Regular Plan - Monthly IDCW
+DSP Savings Fund - Regular Plan - Monthly IDCW Reinvest
+DSP Savings Fund - Direct Plan - Monthly IDCW
+DSP Savings Fund - Direct Plan - Growth
+DSP Savings Fund - Direct Plan - IDCW
+DSP Savings Fund - Direct Plan - Monthly IDCW Reinvest
+DSP Savings Fund - Direct Plan - IDCW Reinvest
+DSP World Energy Fund - Regular Plan - IDCW
+DSP World Energy Fund - Regular Plan - IDCW Reinvest
+DSP World Energy Fund - Regular Plan - Growth
+DSP World Energy Fund - Direct Plan - Growth
+DSP World Energy Fund - Direct Plan - IDCW
+DSP World Energy Fund - Direct Plan - IDCW Reinvest
+DSP World Gold Fund of Fund - Regular Plan - IDCW
+DSP World Gold Fund of Fund - Regular Plan - IDCW Reinvest
+DSP World Gold Fund of Fund - Regular Plan - Growth
+DSP World Gold Fund of Fund - Direct Plan - Growth
+DSP World Gold Fund of Fund - Direct Plan - IDCW
+DSP World Gold Fund of Fund - Direct Plan - IDCW Reinvest
+DSP World Mining Fund - Regular Plan - IDCW
+DSP World Mining Fund - Regular Plan - IDCW Reinvest
+DSP World Mining Fund - Regular Plan - Growth
+DSP World Mining Fund - Direct Plan - Growth
+DSP World Mining Fund - Direct Plan - IDCW
+DSP World Mining Fund - Direct Plan - IDCW Reinvest
+DSP World Agriculture Fund - Regular Plan - Growth
+DSP World Agriculture Fund - IDCW
+DSP World Agriculture Fund - Regular Plan - IDCW Reinvest
+DSP World Agriculture Fund - Direct Plan - Growth
+DSP World Agriculture Fund - Direct Plan - IDCW
+DSP World Agriculture Fund - Direct Plan - IDCW Reinvest
+DSP Flexi Cap Fund - Direct Plan - Growth
+DSP Flexi Cap Fund - Direct Plan - IDCW
+DSP Flexi Cap Fund - Direct Plan - IDCW Reinvest**
+DSP Equity Opportunities Fund - Direct Plan - Growth
+DSP Equity Opportunities Fund - Direct Plan - IDCW
+DSP Equity Opportunities Fund - Direct Plan - IDCW Reinvest
+DSP Credit Risk Fund - Regular Plan - Monthly IDCW Reinvest
+DSP Credit Risk Fund - Regular Plan - Monthly IDCW
+DSP Credit Risk Fund - Regular Plan - Quarterly IDCW Reinvest
+DSP Credit Risk Fund - Regular Plan - Quarterly IDCW
+DSP US Flexible Equity Fund - Regular Plan - Growth
+DSP US Flexible Equity Fund - Regular Plan - IDCW
+DSP Us Flexible Equity Fund - Direct Plan - Growth
+DSP Us Flexible Equity Fund - Direct Plan - IDCW
+DSP Us Flexible Equity Fund - Direct Plan - IDCW Reinvest
+DSP US Flexible Equity Fund - Direct Plan - IDCW Reinvest
+DSP Liquidity Fund - Regular Plan - Growth
+DSP Strategic Bond Fund - Regular Plan - Growth
+DSP Strategic Bond Fund - Regular Plan - Monthly IDCW
+DSP Strategic Bond Fund - Regular Plan - Monthly IDCW Reinvest
+DSP Strategic Bond Fund - Regular Plan - IDCW
+DSP Strategic Bond Fund - Regular Plan - IDCW Reinvest
+DSP Ultra Short Fund - Regular Plan - IDCW
+DSP Ultra Short Fund - Regular Plan - IDCW Reinvest
+DSP Top 100 Equity Fund - Direct Plan - Growth
+DSP Top 100 Equity Fund - Direct Plan - IDCW
+DSP Top 100 Equity Fund - Direct Plan - IDCW Reinvest
+DSP India T.I.G.E.R. Fund - Direct Plan - Growth
+DSP India T.I.G.E.R. Fund - Direct Plan - IDCW
+DSP India T.I.G.E.R. Fund - Direct Plan - IDCW Reinvest
+DSP Midcap Fund - Direct Plan - Growth
+DSP Midcap Fund - Direct Plan - IDCW
+DSP Midcap Fund - Direct Plan - IDCW Reinvest
+DSP Natural Resources And New Energy Fund - Direct Plan - Growth
+DSP Natural Resources And New Energy Fund - Direct Plan - IDCW
+DSP Natural Resources And New Energy Fund - Direct Plan - IDCW Reinvest
+DSP Small Cap Fund - Direct Plan - Growth
+DSP Small Cap Fund - Direct Plan - IDCW
+DSP Small Cap Fund - Direct Plan - IDCW Reinvest
+DSP Strategic Bond Fund - Direct Plan - Growth
+DSP Strategic Bond Fund - Direct Plan - Monthly IDCW
+DSP Strategic Bond Fund - Direct Plan - IDCW
+DSP Strategic Bond Fund - Direct Plan - Monthly IDCW Reinvest
+DSP Strategic Bond Fund - Direct Plan - IDCW Reinvest
+DSP Liquidity Fund - Direct Plan - Growth
+DSP Banking & PSU Debt Fund Regular Plan - Growth
+DSP Banking & PSU Debt Fund Regular Plan - Monthly IDCW
+DSP Banking & PSU Debt Fund Regular Plan - Quarterly IDCW
+DSP Banking & PSU Debt Fund Regular Plan - Quarterly IDCW Reinvest
+DSP Banking & PSU Debt Fund Regular Plan - IDCW
+DSP Banking & PSU Debt Fund Regular Plan - IDCW Reinvest
+DSP Banking & PSU Debt Fund Direct Plan - Growth
+DSP Banking & PSU Debt Fund Direct Plan - Monthly IDCW
+DSP Banking & PSU Debt Fund Direct Plan - Monthly IDCW Reinvest
+DSP Banking & PSU Debt Fund Direct Plan - Quarterly IDCW
+DSP Banking & PSU Debt Fund Direct Plan - Quarterly IDCW Reinvest
+DSP Banking & PSU Debt Fund Direct Plan - IDCW
+DSP Banking & PSU Debt Fund Direct Plan - IDCW Reinvest
+DSP Dynamic Asset Allocation Fund Regular Plan - Growth
+DSP Dynamic Asset Allocation Fund Regular Plan - Monthly IDCW
+DSP Dynamic Asset Allocation Fund Regular Plan - Monthly IDCW Reinvest
+DSP Dynamic Asset Allocation Fund Direct Plan - Growth
+DSP Dynamic Asset Allocation Fund Direct Plan - Monthly IDCW
+DSP Dynamic Asset Allocation Fund Direct Plan - Monthly IDCW Reinvest
+DSP Income Plus Arbitrage Fund of Fund - Regular Plan - Growth
+DSP Income Plus Arbitrage Fund of Fund - Regular Plan - IDCW
+DSP Income Plus Arbitrage Fund of Fund - Regular Plan - IDCW Reinvest
+DSP Income Plus Arbitrage Fund of Fund - Direct Plan - Growth
+DSP Income Plus Arbitrage Fund of Fund - Direct Plan - IDCW
+DSP Income Plus Arbitrage Fund of Fund - Direct Plan - IDCW Reinvest
+DSP 10Y G-Sec Fund - Direct Plan - IDCW
+DSP 10Y G-Sec Fund - Direct Plan - IDCW Reinvest
+DSP 10Y G-Sec Fund - Regular Plan - Growth
+DSP 10Y G-Sec Fund - Direct Plan - Monthly IDCW
+DSP 10Y G-Sec Fund - Regular Plan - IDCW
+DSP 10Y G-Sec Fund - Direct Plan - Monthly IDCW Reinvest
+DSP 10Y G-Sec Fund - Regular Plan - IDCW Reinvest
+DSP 10Y G-Sec Fund - Direct Plan - Quarterly IDCW
+DSP 10Y G-Sec Fund - Direct Plan - Regular Plan - Monthly IDCW
+DSP 10Y G-Sec Fund - Direct Plan - Quarterly IDCW Reinvest
+DSP 10Y G-Sec Fund - Regular Plan - Monthly IDCW Reinvest
+DSP 10Y G-Sec Fund - Regular Plan - Quarterly IDCW
+DSP 10Y G-Sec Fund - Regular Plan - Quarterly IDCW Reinvest
+DSP 10Y G-Sec Fund - Direct Plan - Growth
+DSP Low Duration Fund - Regular Plan - Growth
+DSP Low Duration Fund - Regular Plan - Monthly IDCW
+DSP Low Duration Fund - Regular Plan - Monthly IDCW Reinvest
+DSP Low Duration Fund - Regular Plan - Quarterly IDCW
+DSP Low Duration Fund - Regular Plan - Quarterly IDCW Reinvest
+DSP Low Duration Fund - Direct Plan - Growth
+DSP Low Duration Fund - Direct Plan - Monthly IDCW
+DSP Low Duration Fund - Direct Plan - Monthly IDCW Reinvest
+DSP Low Duration Fund - Direct Plan - Quarterly IDCW
+DSP Low Duration Fund - Direct Plan - Quarterly IDCW Reinvest
+DSP Equity Savings Fund - Regular Plan - Growth
+DSP Equity Savings Fund - Regular Plan - IDCW
+DSP Equity Savings Fund - Regular Plan - IDCW Reinvest
+DSP Equity Savings Fund - Regular Plan - Monthly IDCW
+DSP Equity Savings Fund - Regular Plan - Monthly IDCW Reinvest
+DSP Equity Savings Fund - Regular Plan - Quarterly IDCW
+DSP Equity Savings Fund - Regular Plan - Quarterly IDCW Reinvest
+DSP Equity Savings Fund - Direct Plan - Growth
+DSP Equity Savings Fund - Direct Plan - IDCW
+DSP Equity Savings Fund - Direct Plan - IDCW Reinvest
+DSP Equity Savings Fund - Direct Plan - Monthly IDCW
+DSP Equity Savings Fund - Direct Plan - Monthly IDCW Reinvest
+DSP Equity Savings Fund - Direct Plan - Quarterly IDCW
+DSP Equity Savings Fund - Direct Plan - Quarterly IDCW Reinvest
+DSP Nifty 50 Equal Weight Index Fund - Regular Plan - Growth
+DSP Nifty 50 Equal Weight Index Fund - Regular Plan - IDCW
+DSP Nifty 50 Equal Weight Index Fund - Regular Plan - IDCW Reinvestment
+DSP Nifty 50 Equal Weight Index Fund - Direct Plan - Growth
+DSP Nifty 50 Equal Weight Index Fund - Direct Plan - IDCW
+DSP Nifty 50 Equal Weight Index Fund - Direct Plan - IDCW Reinvestment
+DSP Arbitrage Fund - Reg - Growth
+DSP Arbitrage Fund - Reg - IDCW
+DSP Arbitrage Fund - Reg - IDCW Reinvest
+DSP Arbitrage Fund - Reg - Monthly IDCW
+DSP Arbitrage Fund - Reg - Monthly IDCW Reinvest
+DSP Arbitrage Fund - Dir - Growth
+DSP Arbitrage Fund - Dir - IDCW
+DSP Arbitrage Fund - Dir - IDCW Reinvest
+DSP Arbitrage Fund - Dir - Monthly IDCW
+DSP Arbitrage Fund - Dir - Monthly IDCW Reinvest
+DSP Nifty Midcap 150 Quality 50 ETF (Only Daily IDCW Reinvest Option Available)
+DSP Corporate Bond Fund - Regular - Growth
+DSP Corporate Bond Fund - Regular - IDCW
+DSP Corporate Bond Fund - Regular - IDCW Reinvest
+DSP Corporate Bond Fund - Regular - Monthly IDCW
+DSP Corporate Bond Fund - Regular - Monthly IDCW Reinvest
+DSP Corporate Bond Fund - Regular - Quarterly IDCW
+DSP Corporate Bond Fund - Regular - Quarterly IDCW Reinvest
+DSP Corporate Bond Fund - Direct - Growth
+DSP Corporate Bond Fund - Direct - IDCW
+DSP Corporate Bond Fund - Direct - IDCW Reinvest
+DSP Corporate Bond Fund - Direct - Monthly IDCW
+DSP Corporate Bond Fund - Direct - Monthly IDCW Reinvest
+DSP Corporate Bond Fund - Direct - Quarterly IDCW
+DSP Corporate Bond Fund - Direct - Quarterly IDCW Reinvest
+DSP Healthcare Fund - Regular - Growth
+DSP Healthcare Fund - Regular - IDCW
+DSP Healthcare Fund - Regular - IDCW Reinvest
+DSP Healthcare Fund - Direct - Growth
+DSP Healthcare Fund - Direct - IDCW
+DSP Healthcare Fund - Direct - IDCW Reinvest
+DSP Overnight Fund - Regular - Growth
+DSP Overnight Fund - Direct - Growth
+DSP Nifty 50 Index Fund - Regular - Growth
+DSP Nifty 50 Index Fund - Regular - IDCW
+DSP Nifty 50 Index Fund - Regular - IDCW Reinvest
+DSP Nifty 50 Index Fund - Direct - Growth
+DSP Nifty 50 Index Fund - Direct - IDCW
+DSP Nifty 50 Index Fund - Direct - IDCW Reinvest
+DSP Nifty Next 50 Index Fund - Regular - Growth
+DSP Nifty Next 50 Index Fund - Regular - IDCW
+DSP Nifty Next 50 Index Fund - Regular - IDCW Reinvest
+DSP Nifty Next 50 Index Fund - Direct - Growth
+DSP Nifty Next 50 Index Fund - Direct - IDCW
+DSP Nifty Next 50 Index Fund - Direct - IDCW Reinvest
+DSP Quant Fund - Reg - Growth
+DSP Quant Fund - Reg - IDCW
+DSP Quant Fund - Reg - IDCW Reinvest
+DSP Quant Fund - Dir - Growth
+DSP Quant Fund - Dir - IDCW
+DSP Quant Fund - Dir - IDCW Reinvest
+DSP Value Fund - Reg - Growth
+DSP Value Fund - Reg - IDCW
+DSP Value Fund - Regular - IDCW Reinvest
+DSP Value Fund - Direct - Growth
+DSP Value Fund - Direct - IDCW
+DSP Value Fund - Direct - IDCW Reinvest
+DSP Floater Fund - Regular - Growth
+DSP Floater Fund - Regular - IDCW
+DSP Floater Fund - Regular - IDCW Reinvest
+DSP Floater Fund - Direct - Growth
+DSP Floater Fund - Direct - IDCW
+DSP Floater Fund - Direct - IDCW Reinvest
+DSP Nifty 50 Equal Weight ETF (currently no plans and options are available in this Scheme)
+DSP Nifty 50 ETF (currently no plans and options are available in this Scheme)
+DSP Nifty Midcap 150 Quality 50 ETF (currently no plans and options are available in this Scheme)
+DSP Global Innovation Fund of Fund - Regular - Growth
+DSP Global Innovation Fund of Fund - Regular - IDCW
+DSP Global Innovation Fund of Fund - Regular - IDCW Reinvest
+DSP Global Innovation Fund of Fund - Direct - Growth
+DSP Global Innovation Fund of Fund - Direct - IDCW
+DSP Global Innovation Fund of Fund - Direct - IDCW Reinvest
+DSP Nifty SDL Plus G-Sec Jun 2028 30:70 Index Fund - Regular - Growth
+DSP Nifty SDL Plus G-Sec Jun 2028 30:70 Index Fund - Regular - IDCW
+DSP Nifty SDL Plus G-Sec Jun 2028 30:70 Index Fund - Direct - Growth
+DSP Nifty SDL Plus G-Sec Jun 2028 30:70 Index Fund - Direct - IDCW
+DSP Nifty Midcap 150 Quality 50 Index Fund - Direct - IDCW Reinvest
+DSP Nifty Midcap 150 Quality 50 Index Fund - Direct - IDCW
+DSP Nifty Midcap 150 Quality 50 Index Fund - Direct - Growth
+DSP Nifty Midcap 150 Quality 50 Index Fund - Regular - IDCW Reinvest
+DSP Nifty Midcap 150 Quality 50 Index Fund - Regular - IDCW
+DSP Nifty Midcap 150 Quality 50 Index Fund - Regular - Growth
+DSP CRISIL SDL Plus G-Sec Apr 2033 50:50 Index - Direct - IDCW Reinvest
+DSP CRISIL SDL Plus G-Sec Apr 2033 50:50 Index - Direct - IDCW Payout
+DSP CRISIL SDL Plus G-Sec Apr 2033 50:50 Index - Direct - Growth
+DSP CRISIL SDL Plus G-Sec Apr 2033 50:50 Index - Regular - IDCW Reinvest
+DSP CRISIL SDL Plus G-Sec Apr 2033 50:50 Index - Regular - IDCW Payout
+DSP CRISIL SDL Plus G-Sec Apr 2033 50:50 Index - Regular - Growth
+DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund - Direct - IDCW Reinvest
+DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund - Direct - IDCW
+DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund - Direct - Growth
+DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund - Regular - IDCW Reinvest
+DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund - Regular - IDCW
+DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund - Regular - Growth
+DSP Nifty Private Bank ETF
+DSP Multi Asset Allocation Fund - Direct - IDCW Reinvest
+DSP Multi Asset Allocation Fund - Direct - IDCW
+DSP Multi Asset Allocation Fund - Direct - Growth
+DSP Multi Asset Allocation Fund - Regular - IDCW Reinvest
+DSP Multi Asset Allocation Fund - Regular - IDCW
+DSP Multi Asset Allocation Fund - Regular - Growth
+DSP Gold ETF Fund of Fund - Direct - IDCW Reinvest
+DSP Gold ETF Fund of Fund - Direct - IDCW
+DSP Gold ETF Fund of Fund - Direct - Growth
+DSP Gold ETF Fund of Fund - Regular - IDCW Reinvest
+DSP Gold ETF Fund of Fund - Regular - IDCW
+DSP Gold ETF Fund of Fund - Regular - Growth
+DSP Banking & Financial Services Fund - Direct - IDCW Reinvest
+DSP Banking & Financial Services Fund - Direct - IDCW
+DSP Banking & Financial Services Fund - Direct - Growth
+DSP Banking & Financial Services Fund - Regular - IDCW Reinvest
+DSP Banking & Financial Services Fund - Regular - IDCW
+DSP Banking & Financial Services Fund - Regular - Growth
+DSP Nifty Smallcap250 Quality 50 Index Fund - Direct - IDCW Reinvest
+DSP Nifty Smallcap250 Quality 50 Index Fund - Direct - IDCW
+DSP Nifty Smallcap250 Quality 50 Index Fund - Direct - Growth
+DSP Nifty Smallcap250 Quality 50 Index Fund - Regular - IDCW Reinvest
+DSP Nifty Smallcap250 Quality 50 Index Fund - Regular - IDCW
+DSP Nifty Smallcap250 Quality 50 Index Fund - Regular - Growth
+DSP Multicap Fund - Direct - IDCW Reinvest
+DSP Multicap Fund - Direct - IDCW
+DSP Multicap Fund - Direct - Growth
+DSP Multicap Fund - Regular - IDCW Reinvest
+DSP Multicap Fund - Regular - IDCW
+DSP Multicap Fund - Regular - Growth
+DSP US Treasury Fund of Fund - Direct - IDCW Reinvest
+DSP US Treasury Fund of Fund - Direct - IDCW
+DSP US Treasury Fund of Fund - Direct - Growth
+DSP US Treasury Fund of Fund - Regular - IDCW Reinvest
+DSP US Treasury Fund of Fund - Regular - IDCW
+DSP US Treasury Fund of Fund - Regular - Growth
+DSP Nifty Bank Index Fund - Direct - Growth
+DSP Nifty Bank Index Fund - Regular - Growth
+DSP Nifty Top 10 Equal Weight ETF
+DSP Nifty Top 10 Equal Weight Index Fund - Regular - Growth
+DSP Nifty Top 10 Equal Weight Index Fund - Direct - Growth
+DSP Business Cycle Fund - Regular - Growth
+DSP Business Cycle Fund - Regular - IDCW
+DSP Business Cycle Fund - Regular - IDCW Reinvest
+DSP Business Cycle Fund - Direct - Growth
+DSP Business Cycle Fund - Direct - IDCW
+DSP Business Cycle Fund - Direct - IDCW Reinvest
+DSP Silver ETF Fund of Fund - Regular - Growth
+DSP Silver ETF Fund of Fund - Regular - IDCW
+DSP Silver ETF Fund of Fund - Regular - IDCW Reinvest
+DSP Silver ETF Fund of Fund - Direct - Growth
+DSP Silver ETF Fund of Fund - Direct - IDCW
+DSP Silver ETF Fund of Fund - Direct - IDCW Reinvest
+DSP Nifty IT Index Fund - Regular - Growth
+DSP Nifty IT Index Fund - Regular - IDCW
+DSP Nifty IT Index Fund - Regular - IDCW - Reinvest
+DSP Nifty IT Index Fund - Direct - Growth
+DSP Nifty IT Index Fund - Direct - IDCW
+DSP Nifty IT Index Fund - Direct - IDCW - Reinvest
+DSP Nifty Healthcare Index Fund - Regular - Growth
+DSP Nifty Healthcare Index Fund - Regular - IDCW
+DSP Nifty Healthcare Index Fund - Regular - IDCW - Reinvest
+DSP Nifty Healthcare Index Fund - Direct - Growth
+DSP Nifty Healthcare Index Fund - Direct - IDCW
+DSP Nifty Healthcare Index Fund - Direct - IDCW - Reinvest
+Have Questions? Let Us Help You!
+Resend OTP available after
+Thank you for reaching out!
+We have received your query and will get back to you shortly.
+Gain access to our latest articles on the world of investments.
+Monthly update on all the information related to our funds.
+Monthly insights on the economy and markets.
+To help you our services, we would be
+grateful if yo could tell us why:
+Your emails are not relevant to me
+Your emails are too frequent
+I don't remember signing up for this
+I no longer want to receive these emails
+The emails are spam and should be reported
+Provide your reason here...
+has been removed from our mailing list. you will no longer hear

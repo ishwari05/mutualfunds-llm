@@ -1,0 +1,58 @@
+Exchange Traded Funds - Portfolio Structure | DSP ETFs
+ETFs are a type of investment fund that trades on stock exchanges, similar to individual stocks.
+DSP Nifty Smallcap 250 ETF
+DSP Nifty500 Flexicap Quality 30 ETF
+DSP BSE Sensex Next 30 ETF
+DSP Nifty Top 10 Equal Weight ETF
+Potential Risk Class Matrix
+DSP Nifty Private Bank ETF
+DSP Nifty Midcap 150 Quality 50 ETF
+DSP Nifty 50 Equal Weight ETF
+DSP NIFTY 1D Rate Liquid ETF
+To proceed, we need to first verify your KYC
+PAN & Date of birth verified. Please wait while we fetch your details
+As an additional authentication, we need to verify your contact details.
+Enter the details to proceed with Instant Redemption:
+Folio details against your PAN verified successfully...
+Please enter following info. Upon verification, we will send you an OTP for authentication to proceed with resetting of password.
+Password should be minimum 8 characters in length & contain atleast 1 alphabet in upper-case, 1 alphabet in lower-case, 1 number and 1 special character.
+Complete Your KYC in 5 mins!
+Investing for the first time in Mutual Funds? Let's get you started
+First-time investors need to complete a one-time KYC process to start investing.
+To begin, please enter your details in the form below.
+To ensure that the details you entered are correct, please validate your email address and mobile number
+Do you want to receive important information and update over Whatsapp?
+You will now be directed to our KYC partner, BOHARR, to submit your documents for verification..
+We are reinitiating your Ekyc flow
+You will now be directed to our KYC partner, BOHARR, to submit your documents for verification
+Verify your contact details
+If you choose to update any contact info during account creation, the update will be made only after successful account creation (i.e. completion of Step 3).
+I have read and agree to the
+Not able to access above email or mobile?
+Verify your contact as per KYC records
+Contact details of folio no.
+Verify your email or mobile to continue
+Email ID verified successfully
+Resend OTP available after
+Please note that the OTP is valid only for 10 minutes.
+Mobile no verified successfully
+Contact Details As Per Your KYC Records
+Not able to access even the above email or mobile?
+to know the process of updating your contact details in KYC records.
+Take a moment to verify your contact details. All the transaction & account related alerts will be sent to below email ID and/or mobile number.
+OTP sending failed. Please try again later.
+Enter ISD code without "+" for international mobile number.
+Give me a tour of the new account
+Your online investment account is now ready for use.
+Your PAN is username of the account. You can opt to set a username of your choice too.
+You can opt for your email ID or mobile no. as username too.
+Thanks for your interest in investing with DSP Mutual Fund. To proceed further, we need to verify atleast 1 of your below mentioned contact details.
+Please enter the OTP sent on your mobile number 98XXXXX665 & email id
+You already have 4 folios with us. Verify details of any one to proceed.
+Have Questions? Let Us Help You!
+By verifying OTP, I agree to receive a call from DSPAM for
+By submitting, I agree to receive a call from DSPAM for
+For Immediate Service Assistance
+Mon - Fri 9 AM - 6 PM & Sat 9 AM - 1 PM (IST)
+Thank you for reaching out!
+We have received your query and will get back to you shortly.

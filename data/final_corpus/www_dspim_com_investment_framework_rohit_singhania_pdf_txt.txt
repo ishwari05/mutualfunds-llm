@@ -1,0 +1,440 @@
+Investment Philosophy
+Rohit Singhania
+Co-Head - Equities, DSP Investment Managers
+Manages:
+DSP Tax Saver Fund
+DSP Equity Opportunities Fund
+DSP Natural Resources and New Energy Fund
+DSP India T.I.G.E.R. Fund (The Infrastructure Growth and Economic Reforms Fund)
+This framework is applicable only for DSP Equity Opportunities Fund & DSP Tax Saver Fund
+I believe in buying business for less than what they are worth.
+I want to buy companies, with capable managements, good growth and good
+balance sheets - when they are available at sufficient margin of safety. I am not
+averse to investing in cyclical businesses close to the troughs in their business cycle
+or companies where a turnaround in business is expected due to imminent triggers.
+Approximately 70% of scheme’s portfolio, consists of companies available at
+valuations providing sufficient margin of safety and hence offering superior risk-
+reward in my opinion. These are A.) companies at lower valuations vs. their own
+histories and that of their peers, owing to factors that are temporary in nature and
+B.) businesses close to cyclical lows and available at distressed valuations.
+To avoid value traps, most of the companies in scheme’s portfolio, typically have
+ROE >= 12%, expected earnings growth of >= 10%, Operating Cash Flows/EBITDA >=
+0.5x and Net Debt to Equity of = = 12%
+CFO/EBITDA
+Last 3 Year Average CFO/
+EBITDA >= 0.50x
+Net Debt/Equity
+= Trailing 3
+Year Average ROE)
+Expected Earnings Growth
+>=10% (over the next two years)
+Financial companies
+(2 or more of the listed
+criteria should be
+satisfied)
+Expected Earnings Growth
+>=10% (over the next two years)
+Return on Assets (ROA)
+Last 3 Year Average ROA >= 1.2%
+/ ROE >= 12%
+Expected ROE and ROA
+Improvement
+Expected ROE and ROA
+Improvement (estimated FY2
+ROE > Trailing 3 Year Average
+ROE)
+Approximately 30% or less, of scheme’s portfolio, are invested in stocks with
+strong growth and profitability metrics and might not meet the margin of safety
+criterion. These would be companies with visible near-term catalysts for further
+improvement in growth and/or return-risk profile. These stock will typically not end
+up with a positive active weight.
+Page 7 of 16
+Factor Tilt
+I try to maintain a “Value” tilt in scheme’s portfolio. The Value factor is based on
+traditional valuations multiples (Price to Book/Price to Earnings/Price to Sales) and
+also the valuation of the stock compared to its own history. The tilt is particularly
+significant for my large active bets. The overall portfolio may display a lower tilt
+because at times I buy expensive stocks in the Benchmark that are showing growth
+momentum owing to some industry tailwinds or near-term catalysts. The idea is
+to lose less due to these moves and not have a large negative active weight here
+temporarily.
+Value factor tilt was positive most of the time (Based on BARRA Risk Model)
+Source: Internal, Factset. Above charts do not indicate any past/future returns of the schemes. Past performance
+Page 8 of 16
+-0.10
+-0.05
+--
+0.05
+0.10
+0.15
+0.20
+Value Factor Active Exposure Score
+DSP Equity Opportunities Fund
+DSP Tax Saver Fund
+Page 9 of 16
+15
+17
+19
+21
+23
+25
+27
+29
+Jun-16
+Aug-16
+Oct-16
+Dec-16
+Feb-17
+Apr-17
+Jun-17
+Aug-17
+Oct-17
+Dec-17
+Feb-18
+Apr-18
+Jun-18
+Aug-18
+Oct-18
+Dec-18
+Feb-19
+Apr-19
+Jun-19
+Aug-19
+Oct-19
+Dec-19
+Feb-20
+Apr-20
+Jun-20
+Aug-20
+Oct-20
+Dec-20
+Feb-21
+Apr-21
+Forward Price to Earnings Multiple
+DSP Tax Saver Fund
+NIFTY 500 Index
+DSP Equity Opportunities Fund
+1.5
+1.7
+1.9
+2.1
+2.3
+2.5
+2.7
+2.9
+3.1
+3.3
+Jun-16
+Aug-16
+Oct-16
+Dec-16
+Feb-17
+Apr-17
+Jun-17
+Aug-17
+Oct-17
+Dec-17
+Feb-18
+Apr-18
+Jun-18
+Aug-18
+Oct-18
+Dec-18
+Feb-19
+Apr-19
+Jun-19
+Aug-19
+Oct-19
+Dec-19
+Feb-20
+Apr-20
+Jun-20
+Aug-20
+Oct-20
+Dec-20
+Feb-21
+Apr-21
+Price to Book Multiple
+DSP Tax Saver Fund
+NIFTY 500 Index
+DSP Equity Opportunities Fund
+may or may not sustain in future.
+Source: Internal, Factset. Above charts do not indicate any past/future returns of the schemes. Past performance
+may or may not sustain in future.
+Why Value Tilt?
+Stocks trading at higher multiples are prone to large de-rating in case of any
+disappointments. Stocks where the embedded expectations are low are open to
+positive triggers. Last decade has been one of the worst periods in history for
+traditional Value funds.
+But even in this phase of extreme underperformance a simple combination of
+Price to Book, Price to Sales and Price to Earnings has performed well in India with
+average performance similar to the Index. Following is the data compiled by our
+Risk and Quantitative Analysis Team.
+Period
+Sep-2005 to Feb-2021
+S&P BSE 200
+Index
+PB Factor
+PS Factor
+PE Factor
+Total Return (CAGR)
+13.80%
+12.40%
+14.10%
+13.90%
+Source: Internal. Past performance may or may not sustain in future and should not be used as a basis
+for comparison with other investments.
+Note that some of stocks with low multiples were bad businesses and frauds and
+were easily avoidable. If we put other filters, then the returns from these vanilla
+factors do go up. Contrary to popular belief even traditional value has given
+satisfactory returns in India in one of the most challenging periods for the factor.
+Sizing
+If I am highly convinced about an idea, I will deviate significantly from the Benchmark,
+both in case of sector and stock specific exposures but at times of uncertainty
+the active share could be lower. In that sense my approach is more “relative to
+Benchmark” vs. “absolute return”.
+Sizing of position in portfolio depends on:
+1.
+Conviction in the Idea
+If a good business which satisfies most of the parameters I mentioned above,
+is led by a quality management and is available at a reasonable valuation then
+I take a large position. My conviction is high even in cases where a company
+is facing challenges, but with plausible positive triggers and is available at
+a valuation which offers significant upside potential and limited downside
+risks. These could be companies available at a discount to their own historical
+valuations or that of their peers for reasons I think are temporary in nature.
+Conviction primarily is a function of margin of safety and risk reward.
+Source: Internal, Factset
+Page 10 of 16
+2.
+View on the Macro Cycle
+I could be overweight in cyclical businesses (fundamentals of the business
+tied to the fundamentals of the economy) especially in times when economic
+growth is strong. Eg: Autos, Industrials, Financials, etc.
+In case of weak economic growth, I would want to be underweight cyclicals and
+overweight in non-cyclical businesses. Eg: Staples, IT, Pharma, etc.
+3.
+Liquidity
+I typically have lower weights in less liquid positions
+In sectors where I don’t have a strong view (either positive or negative) I don’t
+want to deviate too much from Benchmark weights. My approach is to find
+relative ideas in such cases.
+IV. Exit Process
+I do not subscribe to ‘hold for ever approach’ to investing.
+I believe businesses are increasingly becoming more complex, volatile and
+ambiguous. The turnover in world equity indexes have increased over the last few
+decades. Disruption enabled by technology and at a global scale is rapidly eroding
+moats. Easy and widespread availability of data leads to overextended valuation in
+consensus ideas which leaves no room for error and a thin margin of safety.
+Primary reasons to sell are:
+1.
+My original thesis has been violated: My approach is to track how my investment
+thesis has played out versus expectations. If the incoming data invalidates the
+original thesis, then I do not hesitate to exit or down size the position.
+2.
+Lack of valuation comfort: If a stock has rallied so much that I believe it’s already
+factoring in all the positives then I try to reduce or even exit that position
+and move to another name that offers a better risk reward. I look at the base
+rates, how have businesses in similar position performed historically, to judge
+whether the built-in expectations are aggressive or conservative.
+3.
+Allocation to a better idea: This is one of the best reasons to sell.
+4.
+To raise cash.
+Page 11 of 16
+V. My Claim on Alpha
+I expect to generate alpha because:
+1.
+I am willing to let go off businesses trading at extreme valuations that offer no
+margin of safety and in turn avoid long periods of stagnation, gradual de- rating
+or value destruction due to negative triggers.
+2.
+I am willing at the same time to invest in businesses where the sentiment and
+consensus is so bearish that the business is available at a price which offers
+very favourable risk reward and any positive development could lead to large
+rerating.
+Both these approaches carry the risk of temporary underperformance, particularly
+in extended bull markets. This is the pain I choose as the unavoidable cost of alpha
+in my approach.
+VI. What can an investor expect?
+In periods when I have a strong conviction in an idea the active share for a sector/
+stock will be high. But in a period where the opportunities are few I would reduce
+deviations from Benchmark. The expensive names in scheme’s portfolio are usually
+Benchmark stocks where I don’t have a positive active weight. High active weights
+are usually in names that are coming off cyclical lows or laggards in a sector on
+improving business trajectory.
+I expect the alpha to come in bursts when I have opportunities to invest in ideas
+with large margin of safety. At other times my aim is to meet the Benchmark returns
+with lower risk. There may be periods where there is sharp momentum or “quality”
+rally which may result in the portfolio underperforming the benchmark.
+I try to have a positive value tilt in scheme’s portfolio.
+Page 12 of 16
+VII. Appendix
+Portfolio performance and sources of alpha
+Portfolio Parameters
+Equity
+Opportunities Fund
+Tax Saver
+Fund
+Nifty 500 Index
+Portfolio ROE
+13.2%
+13.8%
+15.0%
+Portfolio PE
+22.6
+20.6
+25.9
+Portfolio PB
+2.9
+2.9
+3.2
+Historical 3 Yr. EPS Growth
+33.3%
+32.7%
+18.2%
+Source: Internal, Factset, As on 30th April, 2021
+Performance
+Fiscal Year Returns
+2021
+2020
+2019
+2018
+2017
+2016
+2015
+DSP Equity
+Opportunities Fund
+75.0% -24.6%
+5.5%
+10.9%
+31.5%
+-2.7%
+47.5%
+Alpha V/S Benchmark
+-10.9%
+2.9%
+-1.0%
+-3.7%
+1.7%
+1.6%
+2.6%
+DSP Tax Saver Fund
+77.5% -23.8%
+8.4%
+8.8%
+30.7%
+-2.7%
+50.3%
+Alpha V/S Benchmark
+0.0%
+2.8%
+-1.3%
+-4.0%
+5.1%
+3.9%
+15.4%
+Source: Internal, Based on NAV. Period considered- FY 2015 to FY 2021. For DSP Equity Opportunities Fund
+- Regular plan - Growth option and for DSP Tax Saver Fund - Regular plan - Growth option considered. Past
+performance may or may not sustain in future and should not be used as a basis for comparison with
+other investments. For Latest performance of other schemes managed by the same fund manager and
+latest performance in SEBI prescribed format for DSP Equity opportunities Fund click here and for Tax
+saver Fund click here.
+Benchmark of DSP Equity Opportunities Fund- Nifty Large Midcap 250 Index TRI
+and Benchmark of DSP Tax Saver Fund- NIFTY 500 Index TRI
+Page 13 of 16
+Fund Managers Details-
+DSP Tax Saver Fund- Rohit Singhania is managing the scheme since July 2015.
+Charanjit Singh is managing the scheme since January 2021.
+DSP India T.I.G.E.R. Fund (The Infrastructure Growth and Economic Reforms
+Fund)- Rohit Singhania is managing the scheme since June 2010. Charanjit Singh
+is managing the scheme since January 2021. Jay Kothari$ is managing the scheme
+since March 2018.
+DSP Equity Opportunities Fund - Rohit Singhania is managing the scheme since June
+2015. Charanjit Singh is managing the scheme since January 2021. Jay Kothari$ is
+managing the scheme since March 2018.
+DSP Natural Resources and New Energy Fund- Rohit Singhania is managing the
+scheme since July 2012. Aayush Ganeriwala is managing the scheme since January
+2021. Jay Kothari$ is managing the scheme since March 2013.
+$Dedicated Fund Manager for overseas investments
+Page 14 of 16
+DSP Tax Saver Fund
+An open ended equity
+linked saving scheme
+with a statutory lock in of
+3 years and tax benefit
+This Open Ended Equity Linked Saving Scheme is suitable for investors who are seeking*
+• Long-term capital growth with a three-year lock-in
+• Investment in equity and equity-related securities to form a diversified portfolio
+* Investors should consult their financial advisers if in doubt about whether the Scheme is
+suitable for them.
+DSP Equity
+Opportunities
+Fund
+Large & Mid Cap Fund-
+An open ended equity
+scheme investing in both
+large cap and mid cap
+stocks
+This Open Ended Scheme is suitable for investors who are seeking*
+• Long-term capital growth
+• Investment in equity and equity-related securities predominantly of large and midcap
+companies
+* Investors should consult their financial advisers if in doubt about whether the Scheme is
+suitable for them.
+DSP Natural
+Resources
+and New Energy
+Fund
+An open ended equity
+scheme investing in
+Natural Resources
+and Alternative Energy
+sector
+This Open Ended Equity Scheme is suitable for investors who are seeking*
+• Long-term capital growth
+• Investment in equity and equity-related securities of natural resources companies in
+sectors like mining, energy, etc. and companies involved in alternative energy and
+energy technology and also, investment in units of overseas funds which invest in such
+companies overseas
+* Investors should consult their financial advisers if in doubt about whether the Scheme is
+suitable for them.
+DSP India T.I.G.E.R.
+Fund
+(The Infrastructure
+Growth and Economic
+Reforms fund)
+An open ended equity
+scheme following
+economic reforms and/or
+Infrastructure
+development theme
+This Scheme is suitable for investors who are seeking*
+• Long-term capital growth
+• Investment in equity and equity-related securities of corporates, which could benefit from
+structural changes brought about by continuing liberalization in economic policies by the
+Government and/or from continuing Investments in infrastructure, both by the public and
+private sector
+* Investors should consult their financial advisers if in doubt about whether the Scheme is
+suitable for them.
+Product labeling of the Schemes:
+Page 15 of 16
+Disclaimer: In this document DSP Investment Managers Private Limited (the AMC) has used information that is publicly available, including information developed in-house.
+Information gathered and used in this document is believed to be from reliable sources. The AMC however does not warrant the accuracy, reasonableness and / or completeness of
+any information. The data/statistics are given to explain general market trends in the securities market, it should not be construed as any research report/research recommendation.
+We have included statements / opinions / recommendations in this document, which contain words, or phrases such as “will”, “expect”, “should”, “believe” and similar expressions
+or variations of such expressions that are “forward looking statements”. Actual results may differ materially from those suggested by the forward looking statements due to risk or
+uncertainties associated with our expectations with respect to, but not limited to, exposure to market risks, general economic and political conditions in India and other countries
+globally, which have an impact on our services and / or investments, the monetary and interest policies of India, inflation, deflation, unanticipated turbulence in interest rates,
+foreign exchange rates, equity prices or other rates or prices etc. The sector(s)/stock(s)/issuer(s) mentioned in this document presentation do not constitute any research
+report/recommendation of the same and the schemes may or may not have any future position in these sector(s)/stock(s)/issuer(s). The portfolio of the schemes is subject to
+changes within the provisions of the Scheme Information document of the schemes. There is no assurance of any returns/capital protection/capital guarantee to the investors
+in aforesaid schemes of DSP Mutual Fund. Past performance may or may not sustain in future and should not be used as a basis for comparison with other investments. This
+document indicates the investment strategy/approach/framework currently followed by the schemes and the same may change in future depending on market conditions and other
+factors. All figures and other data given in this document are as on May 31, 2021 (unless otherwise specified) and the same may or may not be relevant in future and the same should not
+be considered as solicitation/ recommendation/guarantee of future investments by the DSP Mutual Fund or the AMC or its affiliates. Investors are advised to consult their own legal,
+tax and financial advisors to determine possible tax, legal and other financial implication or consequence of subscribing to the units of schemes of DSP Mutual Fund. For complete
+details on investment objective, investment strategy, asset allocation, scheme specific risk factors please refer the scheme information document and key information
+memorandum of the scheme, which are available at AMC and registrar offices and investor service centres/AMC website www.dspim.com. For Index Disclaimer click Here
+This document is last updated as on June 2021.
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.

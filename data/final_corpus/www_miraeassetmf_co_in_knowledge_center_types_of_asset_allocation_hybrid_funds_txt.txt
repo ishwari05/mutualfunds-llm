@@ -1,0 +1,35 @@
+Types of Asset Allocation & Their Improtance Explained | Mirae Asset
+Types of Asset Allocation / Hybrid Funds
+These funds have a static asset allocation strategy with the flexibility to keep its asset allocation within prescribed ranges mandated by SEBI. SEBI requires these funds to invest 65 – 80% of their
+assets in equity or equity related securities and rest in money market or debt securities. Aggressive hybrid funds follow a rigorous rebalancing process to keep their asset allocations within the prescribed limits. It follows a process
+to buy low and sell high and rebalance its asset allocation. As per our tax laws,
+which invest 65% or more of their assets in equity and equity related securities
+essentially aims to generate returns by investing in equity, debt and arbitrage opportunities. This last component sets them apart
+from other hybrid funds. Essentially, the fund manager looks to exploit the pricing inefficiencies in the cash and derivatives segments of the equity market. Thus, the fund's overall equity exposure is partially hedged, reducing its
+volatility as compared to an aggressive hybrid fund, where the equity exposure is fully unhedged.
+Dynamic Asset Allocation Funds
+also known as balanced advantage funds, dynamically manage their equity and debt allocations. SEBI has no asset allocation
+limits for these funds; theoretically, they can invest 0 – 100% in equity or debt. Different fund managers use different valuation metrics for dynamic asset allocation, the most common being P/E and P/B ratios. The taxation for these
+funds can be impacted if the allocation to equity and equity related instruments is less than 65%.
+Let us take an example to show market value (at the end of 2019) of Rs 1 lakh investment made in 1998 for different asset allocations with annual asset allocation rebalancing to the target asset mix. You can see that the maximum wealth creation
+has taken place in 70% equity and 30% debt asset mix.
+Source: Advisorkhoj, 31st December 2019 (Nifty 50 as the proxy for equity and Nifty 10 year G-Sec Index as the proxy for debt.)
+This analysis has several important lessons for investors:-
+The asset mixes in the above analysis gave double digit returns over the 20 year period. This shows that you can beat inflation with asset allocation.
+While risk and return are related, you need not take excessive risk to get the best results in terms of wealth creation.
+it is possible to balance risk and return to get superior absolute returns.
+The most optimal asset mix has been around 70% (equity). Hence from a long term perspective investors can look at Aggressive Hybrid Funds as suitable investment options.
+(https://www.sebi.gov.in)
+under ‘Intermediaries /Market Infrastructure Institutions’. For further information on KYC, RMFs and procedure to lodge a complaint in case of any grievance, you may refer the Knowledge Centre section available on the website of Mirae Asset Mutual Fund. Investors may lodge complaints on
+https://www.scores.gov.in
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.
+Our representative will get in touch with you shortly.
+for submitting your request
+If Inflation rate is selected then
+futureValue = Future value considering the inflation rate
+Calculate on current value.
+SIPAmount = parseInt(-((Rate of interest / 12) * (-futureValue + (interest amount on loan * 0))) / ((-1 + interest amount on loan) * (1 + (rate of interest / 12))));
+Annual Return = (Last NAV of the year - Last NAV of the previous year) / Last NAV of the previous year
+For more details, please visit the AMFI website
+Thank you sharing your details.
+We will email you the cobranding collateral shortly.

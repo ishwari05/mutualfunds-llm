@@ -1,0 +1,297 @@
+Mutual Fund Returns - What Are Types and Return Rate
+The return from mutual funds is expressed as a percentage and calculated using various components like dividend, capital growth, value of underlying assets etc. An online Mutual Fund return calculator makes it very easy to
+calculate Mutual Fund returns. (Note: Returns for 1 year and below are absolute returns, returns above 1 year are CAGR - Compounded Annualized Growth Returns)
+ELSS Mutual Funds - What is ELSS Funds & How to Invest in India?
+Equity Linked Saving Schemes or ELSS mutual funds are tax saving mutual funds. As per the Old Regime of taxation, ELSS funds enjoy tax benefits of up to Rs 1.50 lakhs in a financial year, under Section 80C of the Income Tax
+The rates are applicable for the financial year 2023-24 as per Finance Act, 2023
+Financial Services Sector - It’s not just Banks
+Financial Services Financial Services is one of the most important sectors of an economy. Financial Services sector comprises of both Banks and Non-Banking Lending Institutions; Insurance and Asset Management Companies are
+also part of Financial Services Sector. A strong and well regulated Financial Services Sector can be critical for the growth of an economy.
+Equity Linked Savings Scheme (ELSS) is an equity oriented diversified mutual fund scheme which not only helps investors build their wealth, but also saves taxes at the same time.
+Equity as an asset class has the potential for wealth creation in the long term
+We make investments with the expectation of future cash flows either as capital appreciation or income. Assets are economic resources which generate these cash-flows.
+Investors have realized that equity mutual funds are one of the good investment options which aim for long term wealth creation.
+Types of Equity Mutual Funds
+Equity funds invest in shares of companies and other related securities. While all equity and equity related securities are subject to market risks, different types of equity securities have different risk profiles.
+Factors to consider when investing in Equity Mutual Funds
+Mutual funds are increasingly becoming the preferred options for Indian households to invest their savings to beat inflation and create wealth. As per AMFI, total equity funds (including ELSS) AUM in March 2000 was around Rs
+Focused Fund: Seeks power of conviction and concentration
+The basic tenet of investment is not to put all eggs in one basket - aim for diversification. While it is essential to reduce the overall risk of portfolio by spreading investment in different securities, but just adding more
+number of stocks to equity portfolio usually diminishes the incremental benefit of diversification beyond a point.
+Midcap funds seek long term growth opportunities for investors
+By investing in mid cap funds, investors may enjoy the following benefits as well
+Invest in ELSS. Aim to prosper
+ELSS or Equity Linked Saving Scheme is an open ended equity mutual fund that offers the dual-advantage of potential wealth creation and tax saving. These funds have a statutory lock-in
+What are balanced advantage funds?
+Balanced advantage meaning a type of hybrid mutual funds which invest in equity and fixed income asset classes. The asset allocation (i.e. mix of equity and fixed income in the portfolio) of balanced advantage funds changes
+dynamically according to market conditions.
+What is an effective balanced advantage fund?
+Emotions and instincts often guide investment decisions, but they can be harmful for your financial interests. For example, age old investing wisdom is buying low and selling high. However, instead of “buying low and selling
+high” investors usually buy when market is high, thinking it will go higher.
+Module 1: Reasoning with Emotions For Asset Allocation
+We humans like to believe that we are rational beings. But market swing is a daily reminder, that in groups, we are everything but that.
+Types of Asset Allocation / Hybrid Funds
+These funds have a static asset allocation strategy with the flexibility to keep its asset allocation within prescribed ranges mandated by SEBI. SEBI requires these funds to invest 65 - 80% of their assets in equity or equity
+related securities and rest in money market or debt securities.
+Equity Saving Fund: Striking a balance between Equity, Debt and Arbitrage.
+Equity savings fund essentially generate returns by investing in equity, debt and arbitrage opportunities. This last component sets them apart from other hybrid funds. Essentially, the fund manager looks to exploit the pricing
+inefficiencies in the cash and derivatives segments of the equity market.
+Fixed Maturity Plans (FMP) in Mutual Funds
+Fixed maturity plans are closed-ended Debt Mutual Fund schemes that invest in a variety of debt instruments such as commercial papers, certificates of deposit, non-convertible debentures, G-Secs, and SDLs (State Development
+Rising Interest Rate and Debt Funds
+In the last two years, we have deep rate cuts and entire focus was on reviving growth. Pandemic ended with rise of new concerns. Amid weak global signals, rising bond yields, persistent high inflation, uncertainty around the
+Russia-Ukraine war and rate hikes by the US Fed - market is under pressure.
+Inflation, Policy Expectation and Debt Market Opportunities
+The latest Wholesale Price Index (WPI) inflation came at 14.55% for March 2022. This is up from 13.11% measured in February 2022. In the similar period, the Consumer Price Index (CPI) inflation for March 2022 was around 6.95%,
+which is a 17-month high. The domestic fuel prices were up by 34.5% year on year basis in March. These numbers are increasingly indicating that inflation in international energy prices is beginning to show
+What are Money Market Funds?
+What is money market? Money market is part of financial markets which deals with very short-term fixed income instruments. Money market instruments have maturity of less than 1 year.
+Low Duration Funds may shine despite low interest rates
+Low Duration Funds are debt Mutual Fund Schemes which as per the SEBI categorisation circular should invest in Debt & Money Market instruments such that the Macaulay duration of the portfolio is between 6 months- 12 months.
+Debt Mutual Funds: An all-weather investment vehicle
+The recent rise in domestic and global bond yields hasspooked investorsof debt funds - anincreasein yields leads to a fall in the value of traded bonds. thereby denting fund returns. However. as with any other asset class.
+debt instruments have their ups and downs; they closely track the interest rate movement.
+Fixed income securities make interest payments at regular intervals and principal payment on maturity.
+What is Ultra Short Duration Fund?
+Ultra short duration funds are fixed income mutual fund schemes which invest debt and money market securities such that the Macaulay Duration of the scheme portfolio is 3 months to 6 months. These funds are suitable for short
+term investments since they are less volatile and aim to produce more stable income compared to funds with longer duration profiles. Many investors get confused between liquid funds and ultra-short duration funds.
+Different investors have different investment needs depending on their financial situations, risk appetites and investment objectives.
+Factors to consider before investing in Debt Mutual Funds
+Fixed Income or Debt funds offer a greater variety of products across the risk / return spectrum. It is, therefore, important for investors to select the right product according to their specific investment needs, risk appetite
+Why invest in Debt Mutual Funds?
+Debt funds are fixed income mutual fund schemes which invest in debt and money market instruments like CPs, CDs, Corporate Bond, T-Bills, G-Secs etc.
+By investing a fixed amount every month (or any other interval) from your regular savings, you can invest over a long period of time and benefit from the power of compounding.
+Debt Mutual Funds - Myth versus Reality
+The risk of fixed income instruments is usually lesser than equity because issuer of fixed income instruments is contractually obliged to pay a certain rate of interest and principal on maturity of the instrument.
+If you read about fixed income investments in fund factsheets, scheme information documents, fund manager interviews, blogs, etc you will come across some technical terms which you may not understand.
+Make place for debt funds in your portfolio
+The equity market's stellar performance has beckoned many investors to take huge exposure to the asset class. Though equity is one of the best wealth creators in the long term, it is prudent to include a less risky asset class
+such as debt to balance the investment portfolio.
+Debt Mutual Fund - A stable and steady investment choice
+Bank fixed deposits and Government small savings schemes have been the traditional investment choice of average Indian households. As per Reserve Bank of India’s Quarterly Estimates of Household Financial Assets and Liabilities,
+Rs 4,753 billion was invested in bank FDs in FY 2018 (latest year for which data is available from RBI).
+Aim to enjoy three benefits in one investment opportunity
+The Covid-19 pandemic has had a large bearing on the global as well as domestic financial markets. Even the hitherto steady fixed income space is shaken.
+Why you should invest in Silver ETFs?
+Silver ETF is a financial instrument which tracks the price of pure silver. These instruments invest in physical silver or silver related instruments.
+Gold ETF in India were launched for the first time around 15 years back. Since then, the popularity of Gold ETF fund have steadily increased even though most retail investors still prefer to invest in physical gold.
+Gold and Silver ETF Fund of Funds is a fund of funds (FOFs) mutual fund scheme, which invests in Gold and Silver Exchange Traded Funds.
+Gold ETF is an ideal way to invest in Gold
+Gold ETF is much safer and cost efficient way of investing in Gold. In this article we will discuss about investing in Gold ETF or Gold exchange traded fund.
+While awareness about Exchange Traded Funds (ETFs) is quite low in India, these funds are gaining traction amongst investors over the last few years. In the last 5 years, the mutual fund industry assets under management (AUM)
+in ETFs have grown at a CAGR of more than 100%. In the developed markets, ETFs and index funds are hugely popular with investors.
+Fund of Funds (FoF) is a mutual fund which invests in the units of other mutual funds including but not limited to index funds and ETFs.
+The Case for ESG Integration in Emerging Markets
+Despite a traditionally higher risk profile, Emerging Market (EM) equities have proven resilient and shown relative strength following 2020’s 1st quarter volatility.
+Aim to get more out of large cap investments by investing in Nifty Next 50
+Equity, as an asset class, is an attractive investment avenue for investors with high-risk appetite and a long-term investment horizon. Within the equity universe, the safety quotient draws investors to large cap companies
+and often away from higher returns promised by small and mid-caps.
+Without Giving Up Fun Today
+One of the strangest financial myths people inherit is that enjoying your twenties and planning
+retirement sit at opposite ends of the spectrum.
+THE WOMAN WHO BUILT HER OWN SUNRISE
+Every morning at 5:30, before the city stirred and before anyone needed her, Janaki stood on her balcony with a cup of chai. The sky at that hour was a soft grey - the kind that holds both silence and promise. People who met
+her later in the day only saw the confident woman she had become. They didn’t see the storms she had walked through, the nights she lay awake wondering how she would rebuild her life, or the moment she decided she would
+never again let uncertainty control her future.
+How Preparation Turns Risk Into OPPORTUNITY IN INVESTING
+Their story offers one of the most uplifting examples of how thoughtful risk-taking can lead to extraordinary outcomes. And it mirrors the journey investors take more closely than most realize.
+IAP Newsletter July to December 2025
+Media Led IAP-We are partnering with leading media brands to conduct high-impact, media-led Investor Awareness events. Such as Chennai and Indore
+Retirement Planning in Your Twenties: THE ONE LONG-TERM MOVE GEN Z SHOULDN’T IGNORE
+If you’re in your twenties today, retirement probably feels like a distant planet. You’re still figuring out your career, your city, your relationships, and your identity. You’re navigating a world where job roles evolve faster
+than college courses can keep up, where rent eats half your salary, and where “stability” feels like a vintage concept. So why would anyone in this phase think about retirement?
+SOFT RETIREMENT The Shift from Fixed Age to Flexible Living
+That’s the idea behind what many call “soft retirement.” It isn’t quitting at forty or giving up ambition. It’s building financial strength early so you can dial down intensity later, by choice, not by compulsion.
+The Retirement Number - A CLEAR, CONFIDENT PATH TO YOUR FUTURE LIFE
+Retirement planning is no different. When you know where you’re headed, every step becomes purposeful, every decision becomes clearer, and every investment becomes a building block toward a life you truly look forward to.
+A Story About Letting Go, Starting Fresh and Investing with Clarity
+The night before Holi, the entire neighbourhood gathered around a rising bonfire. Children carried twigs, elders murmured prayers and the flames curled upward like they were swallowing the past.
+A Life Told Through Goal - THE STORY OF LONG TERM INVESTING
+Think of life as a story. It starts with hope, moves through choices and ends in a place shaped by those choices. Money works the same way.
+Financial Independence Retire Early
+It’s a thought that encourages you to save and invest aggressively which eventually helps you achieve financial independence and the option to Retire Early
+DIVERSIFICATION - A LESSON FROM MARKETS
+Diversification often becomes a theoretical concept - spreading investments across sectors, asset classes, or geographies, while investors chase “best performing” labels.
+INDIA’S WORLD CUP TRIUMPH & THE PORTFOLIO PLAYBOOK
+India’s top-order batsmen didn’t merely survive the pressure, they shaped the innings. One opener threaded the ball through gaps with precision, another unleashed clean strokes when the opportunity arose and the wicketkeeper-batsman
+anchored with calm authority. It was controlled aggression, smart shot selection and momentum built brick by brick.
+Unlocking Financial Planning and Aiming Towards Success: Essential Calculators for Smart Investing
+Whether you're planning for retirement, managing investments, or simply trying to understand your financial standing, having the right tools at your disposal is crucial. In this blog, we introduce you to a range of calculators
+that may help you navigate your financial journey with confidence and precision.
+Sinking Fund - Meaning, Formula, Examples and How to Calculate
+Sinking Fund is a fund set aside to potentially meet future obligations like large expenses, loan repayments etc. Regular deposits are made to the sinking fund, so that sufficient funds are available when said obligations arise
+and the company or individual do not have to take loans to meet such obligations.
+What are Alternative Investment Funds (AIF)?
+Over the last few years,the investment options for HNI (High-Net-Worth Individual) and Ultra HNI investors have evolved a lot. HNIs / UHNIs (Ultra High-Net-Worth Individual)are generally on the lookout for new investment avenues
+beyond asset classes like fixed income, real estate, equities, mutual funds and commodities etc. for relatively higher returns. Alternative Investment Funds (AIFs), offersuch investors a variety of options tailored for
+specific needs, investment tenures and risk appetites.
+Mutual Funds are relatively popular among investors for investments aligned to financial goals. The requirement might be long term capital appreciation or regular income from those investments. Different options offered by
+mutual funds are Growth option, Payout of IDCW (Income Distribution Cum Capital Withdrawal) option, Re-investment option of IDCW option, Transfer of IDCW option etc. There can be multiple IDCW options e.g. monthly IDCW,
+quarterly IDCW, yearly IDCW etc. The IDCW option(s) will be scheme specific i.e. different schemes may offer different IDCW options. Investors should understand the difference between growth and IDCW options so that they
+can make informed investment decisions based on their financial goals and needs.
+All about Time Value of Money (TVM)
+The Time Value of Money refers to the idea that a sum of money today holds more value than the same amount in the future. Why? Because money has the potential to grow over time through investments. In other words, a ₹1 in hand
+today is worth more than a ₹1 promised at a later date.
+Understanding Long-Term Capital Gains Tax (LTCG) in India
+Long-Term Capital Gains Tax (LTCG) is a tax levied on the profits earned from selling capital assets that have been held for more than one year. These gains fall under the broader category of “Capital Gains” and are subject
+to specific tax provisions.
+Index funds versus mutual funds
+Mutual funds in an investment vehicle which invest in a portfolio of securities. These securities may be stocks, bonds, money market instruments, gold, silver and real estate investment trusts (REITs) etc.
+Passive funds are rapidly gained popularity all over the world in the last 2 decades, especially in developed markets like the US. Passive equity fund assets under management (AUM) has already overtaken active equity fund AUM
+A new fund offer or NFO of mutual funds is a first-time subscription offer for a new scheme launched by an asset management company
+Liquid funds meaning debt mutual fund schemes which invest in debt or money market instruments that mature within 91 days.
+What is AUM in mutual fund?
+AUM meaning assets under management, which implies the cumulative sum of the market value of total securities held in a mutual fund scheme.
+Difference between ETF and Mutual Funds?
+ETF mutual fund or ETF schemes track a benchmark index, example - Sensex or Nifty, etc. ETFs do not aim to beat benchmark index returns; rather they aim to replicate the performance of the benchmark index.
+What is AMC in mutual fund?
+AMCs are SEBI registered entities which manages the assets of mutual funds. In order to understand the working of an AMC, let us first discuss how mutual funds work.
+History of investments in India
+The Government of India constituted the National Savings Organization (now the National Savings Institute) in 1948. This started the history of investment in India. The Post Office Savings Bank is listed in the Constitution
+What are Target Maturity Funds?
+Target maturity funds are passive debt mutual fund schemes, tracking an underlying bond index.
+What is open ended mutual fund
+Mutual funds are financial instruments which pool money from a large number of investors and invest them in different securities
+How can you avail instant liquidity by pledging your Mutual Fund units
+Today, we have an interesting topic to talk about. Most of us would have faced a situation where there is an unexpected, unplanned & urgent need of funds. In such confusing times, our go-to source of money is our investments
+made for long-term goals.
+Why loan against Mutual Funds is a convenient option for investors
+Most of us would have encountered a time when there was an urgent need for funds for an unplanned or unaccounted expense. This could be as sudden as a medical emergency or house repair that needs urgent attention.
+State Development Loans and what kind of Mutual Funds invest in SDLs
+When it comes to debt mutual funds, lot of investors think of the underlying securities as being Government bonds (G-Secs), Corporate bonds (NCDs) or money market instruments (e.g. TPTs, CPs, CDs etc). Different debt and money
+market instruments have different risk and yield profiles.
+OTM full form is ‘One Time Mandate’ - It is a one-time registration process to be done by the mutual fund investor wherein the investor authorizes his/her banker to execute debits to his bank account up to a certain limit based
+on requests received from the mutual fund company.
+What is IDCW in Mutual Funds?
+‘IDCW’ is abbreviation of ‘Income Distribution cum Capital Withdrawal’. Mutual fund investors have come across this new term IDCW when SEBI changed the term “Dividend Option” in mutual funds to “IDCW” in April 2021.
+SIP and Mutual Funds sound similar, but they are not the same. Most investors get confused with these terminologies and try finding the difference between SIP and mutual fund.
+Mutual funds are market linked instruments, which invest in equity or equity related securities, debt and money market instruments. The Net Asset Value (NAV) of a mutual fund scheme depends on the market price of the underlying
+securities in its portfolio.
+Importance of financial planning
+Financial planning is the process of defining different financial goals, quantifying these goals factoring in inflation and having an investment plan to meet these goals. Financial planning also prepares you for unexpected
+risks e.g. untimely death, serious illnesses, sudden loss of employment etc.
+How to redeem Mutual Funds online
+Mutual Fund redemption is a process wherein an investor sells his/her mutual fund units back to the mutual fund company (AMC). It means they are withdrawing units (known as redemption in mutual fund parlance) to obtain returns/
+principal from the mutual fund scheme
+AMFI Booklet - Savings ka naya tarika
+The concept of a Mutual Fund works on pooling resources with one common objective in mind. In other words, a Mutual Fund is made up of money that is pooled together by a large number of investors. Their money is given to a
+professional (referred as fund manager) to invest in a basket of stocks and/or other financial instruments such as bonds/commodities.
+Systematic Withdrawal Plan - A good alterative to meet regular pay out needs
+Financial planning is not only about saving and investing. In fact, ensuring cash flow to meet planned expenses is avital component of financial planning. On this account, mutual funds with dividend option have been one of
+the preferred go-to investment vehicles.
+Asset Allocation Strategies
+Asset allocation is a strategy to balance risk and returns by investing in different asset classes. Historical price movements of different asset classes like equity, fixed income or debt and gold show low or negative correlation
+among these asset classes.
+Price to Earnings Ratio or Price to Earnings Multiple is the ratio of share price of a stock to its earnings per share (EPS). PE ratio is one of the most popular valuation metric of stocks.
+Traditional Fixed Income instruments
+Bank fixed deposits and Government small savings schemes have been the traditional investment choice of average Indian households.
+If investors want regular cash flow from their investments the automatic choice for many are bank fixed deposits or postal deposits. However, declining interest rates on these schemes have made investors worry about their future
+income needs. Mutual funds have a solution for this, called SWP.
+Why is Asset Allocation important
+Greed & Fear Optimism Excitement Thrill EUPHORIA DESPONDENCY Anxiety Denial Fear Optimism Desperation Panic Depression Hope Relief Point of Maximum Fear & Potential Point of Maximum Greed & Risk Risk and returns
+are directly related but risk is a double edged sword.
+Mutual funds offer two broad types of options - Growth and Dividend. There are several misconceptions about these options among lay investors.
+Importance of investor behaviour in market correction, Greed and Fear cycle
+There is an old saying in Wall Street, “Financial markets are driven by two powerful emotions - Greed and Fear”.
+Information bias is the tendency to seek and evaluate information, even if it may not be irrelevant from the perspective of the investor’s needs.
+Loss aversion is a trait of investor behaviour wherein investors prefer to avoid a loss than to make an equivalent profit.
+Recency bias is a psychological phenomenon where we give more importance to recent events compared to what happened a while back.
+Investors have their own opinions or pre-conceived notions. Seeking information or opinions that supports their ideas or pre-conceived notions and ignoring information that is contrary to their pre-conceived notions is confirmation
+Hindsight bias is a psychological trait which leads to investors overestimating their predictive abilities.
+The primary objective of any investment is to get returns. Returns can be in the form of income or capital appreciation or both. The two most popular measures for MF returns are compound annual growth rate (CAGR) and XIRR in
+Different types of mutual funds
+There are different types of mutual funds in India depending on their structure, nature of investment, tax benefits, category of the scheme and investor goals etc.
+How to use mutual funds for children’s education planning?
+The cost of higher education in India has been growing in double digits (in percentage terms) over the last 20 years. The cost of 4 year engineering education (B.Tech/B.E) in the top Government institutes is around Rs 9 - 10
+lakhs. In some of the top private institutes, cost of engineering education can be as high as Rs 15 - 20 lakhs. The cost of medical education is similar, if not a little higher. In the next 10 years, applying an inflation
+rate of 10%, the cost of engineering or medical education may be in Rs 25 - 45 lakhs. MBA from one of the top institutes will cost you around Rs 20 lakhs. 10 years from now, you should be prepared to fork out Rs 50 lakhs
+How does goal based investment work
+Good investment advisors are increasingly endeavouring that their investors do not make random investments in mutual funds and instead map these with their various financial goals.
+How to invest in SIP in India
+Mutual Fund SIP is a simple tool that helps you to invest regularly in mutual fund schemes of your choice. You can start a SIP with a frequency of your choice: daily, weekly, monthly or quarterly. However, you must check with
+the AMC in whose scheme you want to start a SIP as all AMCs may not offer all the frequencies mentioned herein.
+How to open SIP account online
+When it comes to investment, Systematic Investment Plan (SIP) has become a buzz word and investment in mutual funds through SIP has become extremely popular among mutual fund investors. To invest in mutual fund SIPs, there
+are two way - either you take help of a mutual fund distributor or do it yourself online. However, a large number of investors may still be confused about how to open SIP account online.
+Diversification is one of the most important aspects, if not the most important aspect of financial planning and portfolio management. We will see how you may use mutual funds to diversify your investment portfolio.
+Over the past two weeks, investors who follow markets on the web or social media may have come across the term, “Inverted Yield Curve”. In this article we will discuss, what yield curve inversion is and what are implications
+Benefits of Investing in Mutual Funds
+Mutual fund is a financial instrument which pools the money of different people and invests them in different financial securities like stocks, bonds etc. Each investor in a mutual fund scheme owns units of the fund, which
+represents a portion of the holdings of the scheme.
+SIP is a method of investing a fixed amount, regularly - monthly or quarterly in a mutual fund scheme. SIP allows you to buy the units of your selected scheme on a date chosen by you. An investor can invest a pre-determined
+fixed amount in a chosen scheme every month or quarter, depending on his convenience through post-dated cheques or through ECS (auto-debit) facility.heme owns units of the fund, which represents a portion of the holdings
+Information on KYC, Registered Intermediaries and Grievance Redressal.
+KYC is an acronym for “Know Your Customer”. In order to invest in any mutual fund, an investor needs to be KYC compliant. The Securities and Exchange Board of India (SEBI) has prescribed certain requirements under the Prevention
+of Money Laundering Act 2002 for Financial Institutions and Financial Intermediaries including Mutual Funds to know their Customers.
+Why should Millennials look at ELSS?
+Millennials are a very important demographic segment in India, constituting nearly half of our workforce. Growing up in post liberalization lifestyle and spending habits of millennials are different compared to previous generations.
+Why should salaried class look at ELSS?
+There are several provisions in the Income Tax Act wherein salaried individuals can save taxes, but Section 80C of the Income Tax 1961 Act provides the biggest tax saving opportunity.
+INVESTING AT MARKET PEAKS
+Don’t get deterred by peaks, equity investing is a long term game. The Indian stock market represented by the S&P BSE Sensex had a fairly good last quarter of 2019, crossing the 40,000 points by the year end and closing
+above 41,000 points in January.
+How to use mutual funds for retirement planning
+Retirement planning is one of the most ignored topics among the working population because most people feel that retirement is far away and nearer term priorities seem important. Once they get near the retirement date, many
+people realize that they have not saved enough for their retirement and fear losing their financial independence. Retirement is the culmination of the decades of hard work you put in your career. This should be the golden
+period of your life and you should be free from financial worries.
+How to use mutual funds in goal planning
+Most Indian investors do not have a structured approach to savings and investments. Most people do not have saving target; the amount of money they save depends on their spending habits. Likewise, most people invest in an ad-hoc
+way. When they have accumulated a sufficiently large amount of savings, they invest it in bank FDs, Post Office small savings schemes, stocks, bonds, mutual funds etc without any specific goal in mind.
+Save Tax And Seek To Create Wealth
+Indians have historically favoured traditional fixed income instruments for their investments (normal as well as tax savings). This, however, does not marry well in terms of prudent financial planning, especially since the
+country has one of the largest young population in the world. Indeed, the median age of India’s population is far below those of the most comparable economies as well as the world, which means most Indians have a long vesting
+3 S of Financial Planning
+3 S of financial planning are Systematic Investment Plan (SIP), Systematic Transfer Plan (STP) and Systematic Withdrawal Plan (SWP). SIP is a periodical investment of fixed amount in a particular MF Scheme.
+Get smart with Variable Transfer Plan
+Most investors look at investment whenever they have lump sum amount of money in their hands, however in case of investments in equity, this may go awry especially at times when markets are trending at record highs like currently.
+Not just numbers, analyses your behavior too for fruitful investing
+Investing is not only a science, involving numeric analysis, but also an art, involving one's behavior, emotions and attitude. Benjamin Graham, the father of value investing, rightly said: “the investor's chief problem - even
+his worst enemy - is likely to be himself.
+Plan for your golden years with Mutual Funds
+India is a young nation enjoying the gift of demographic dividend with its youth entering the workforce in large numbers. Young investors should have a high risk-taking appetite, but the asset allocation mix of our country
+is not in sync with the risk profile as bulk of household savings is put in banks’ fixed deposits.
+Top up your wealth with SIP Top-up
+Systematic Investment Plans (SIPs) offered by mutual funds need no introduction. They are quite popular among retail investors - a convenient way to invest regularly. But often, inertia sets in and SIPs do not mirror the rise
+in income. The industry's new feature Top-up takes care of just that.
+Use goal-based investing to achieve your lifetime goals
+Most of us make investments with a single-minded focus on maximizing returns. This often leads to investment mistakes like trying to time the market. Fear and greed become the driving forces so that when markets turn volatile,
+investors tend to pull out their money or they typically increase their investments when the markets are already over-heated. This results in ill-planned and directionless investing.
+Exchange Traded Fund: Power of Passive Investment
+ETFs are types of Mutual Funds that aim to track the performance of a specific index such as NIFTY 50, NIFTY Next 50, NIFTY Bank etc. These ETFs can be based on indices tracking various
+How to Invest in volatile market?
+The last one month may have been scary for many investors especially those who are facing a full blown bear market for the first time. In the last one month, Nifty 50 has fallen 32% and is trading below 8000.
+Remain Invested In SIPs For Deliverance From Market Volatility, Shouldn’t You?
+Systematic Investment Plans, or SIPs as they are popularly called, have caught the fancy of investors in recent years. Average monthly net flow into the investment vehicle has ballooned from Rs 3,122 crore as of April 2016,
+when the Association of Mutual Funds in India began disclosing the data, to Rs 8,513 crore as of February 2020.
+Asset Allocation: The Key To Help In Your Financial Success
+If you have an opportunity to make your own team in IPL, what will you do? Take all the best batsman or make a team of all types of bowlers or make a good mix of batman’s, bowlers and fielders. To win a match it is important
+to have good mix of players with different skill sets.
+When you compare the performance of two investments or check returns of your portfolio, you should not only consider the returns generated by the investments but also the amount of risk taken to earn these returns.
+Equity Funds vs Debt Funds
+Mutual funds offer a wide range of investment solutions for different investment needs, tenures and risk appetites. Different investors have different financial goals and risk appetites depending upon their stages of life and
+Active Duration Management Vs Duration Roll Down
+In fixed income investing, usually two broad types of strategies are employed ‒ hold to maturity or accrual and duration management.
+How to invest in Mutual Funds
+Mutual funds have become one of the most popular investment choices for retail investors in India. At the end of May 2020 total assets under management (AUM) of the mutual fund industry stood at Rs 24 lakh Crores.
+How to choose mutual funds?
+Mutual funds offer investment solution for a variety of investment needs for investors in all age groups.
+Open Ended vs Close Ended
+Mutual funds in India are differentiated as two types, based on their investment structure - i.e. whether they are open-ended funds or closed-ended funds. The difference between open ended vs close ended funds is a function
+of investment flexibility and the ease with which they can or cannot be bought or sold.
+How inflation affects You
+The rise in the prices of goods and services and, subsequently, the fall in the purchasing power of each rupee is called inflation. As inflation rises, every rupee will buy a lower quantity of goods.
+Guide to be a good investor
+An investment in knowledge pays the best interest. - Benjamin Franklin Rightly said, it is very important to know why and where are we investing.
+Exit load in mutual funds
+Mutual Fund exit load is a fee charged by the mutual fund houses if investors exit a scheme partially or fully within a certain period from the date of investment, as specified in the Scheme Information Document.
+Macaulay Duration is among the key factors that helps in measure the risk of the fund, Just like the risk in equities can be measured through standard deviation, the risk in bonds can be measured through Macaulay duration.
+Macaulay Duration is the weighted average term until the present value of the bond's cash flows equals the amount paid for the bond. In simpler words, Macaulay duration is the time an investor would take to get
+back all his invested money in the bond by way of periodic interest as well as principal repayments.
+Set a Goal & Plan your Investments
+Current price should be between 1,000 to 1,00,00,00,000.
+Duration of Investment (Yrs)
+Duration should be between 1 to 99.
+Please Select Risk Appetite
+Systematic Investment Plan
+The materials are a part of Investor Education and Awareness initiative of Mirae Asset Mutual Fund.
+For information on one-time KYC (Know Your Customer) process, Registered Mutual Funds and procedure to lodge a complaint in case of any grievance.

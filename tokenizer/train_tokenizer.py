@@ -15,7 +15,7 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 
-DATA_DIR = Path("data/cleaned")
+DATA_DIR = Path("data/final_corpus")
 OUTPUT_DIR = Path("tokenizer")
 TOKENIZER_PATH = OUTPUT_DIR / "mutualfund_tokenizer.json"
 

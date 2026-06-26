@@ -1,0 +1,22 @@
+Checkout Mirae Asset's SMS Services Offered | Mirae Asset
+Please find below the list of SMS services offered by us.
+- To know NAV of all schemes in your folio
+- To know last 3 transactions of your folio
+Physical Copy of Annual Report
+-Investor can request to receive physical copy of the Annual Report
+Email Copy of Annual Report
+For quick access to Mirae Asset Mutual Fund SMS services in the future! Save the number
+This facility can be availed by existing KYC verified investors, resident individuals (including guardians on behalf of minors).
+This facility is currently available to individual investors whose mode of holding is either Single or Either or Survivor.
+and submit it at any of our Investor
+We do not levy any charges for this service. Your mobile phone service provider may charge you for SMS you send at the tariff fixed by them.
+Our representative will get in touch with you shortly.
+for submitting your request
+If Inflation rate is selected then
+futureValue = Future value considering the inflation rate
+Calculate on current value.
+SIPAmount = parseInt(-((Rate of interest / 12) * (-futureValue + (interest amount on loan * 0))) / ((-1 + interest amount on loan) * (1 + (rate of interest / 12))));
+Annual Return = (Last NAV of the year - Last NAV of the previous year) / Last NAV of the previous year
+For more details, please visit the AMFI website
+Thank you sharing your details.
+We will email you the cobranding collateral shortly.

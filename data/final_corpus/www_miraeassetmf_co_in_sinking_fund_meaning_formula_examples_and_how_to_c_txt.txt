@@ -1,0 +1,39 @@
+Sinking Fund - Meaning, Formula, Examples and How to Calculate | Mirae Asset Mutual Fund
+Sinking Fund - Meaning, Formula, Examples and How to Calculate
+Sinking Fund is a fund set aside to potentially meet future obligations like large expenses, loan repayments etc. Regular deposits are made to the sinking fund, so that sufficient funds are available when said obligations arise and the company
+or individual do not have to take loans to meet such obligations.
+Difference between sinking fund and savings / current accounts
+The main difference between sinking fund and savings / current accounts is that, sinking funds are setup for a specific purpose, while most of the time savings / current accounts serve general purpose liquidity needs. You can draw from savings
+/ current accounts to meet your current expenses, while sinking fund is for future obligations or expenses.
+When you are setting up a sinking fund, you need to know, how much you have save on a regular basis to meet your future obligation. The formula for how much you need to save is as follows:-
+S = (P * i)/
+S = Amount you need to save every year
+P = Future requirement or loan outstanding
+Here are some examples, where sinking funds can be used to serve different needs:-
+A company which has issued a bond, will setup a sinking fund to pay the maturity amount to the investor when the bond matures. According to Company’s Act 2013, “the company shall create a debenture redemption
+reserve account out of the profits of the company available for payment of dividend and the amount credited to such account shall not be utilized by the company except for the redemption of debentures” (source: Company’s Act 2013,
+Section 71, Point 4). The debenture redemption reserve is essentially a sinking fund.
+Replacement of machinery:
+Companies set up sinking funds for the purpose of replacing machinery and equipment, when they come to end of their useful life. With a sinking fund, the company can invest in capex from their own reserves
+instead of taking a loan and incurring interest expenses.
+Housing societies repairs and maintenance:
+Housing societies from time to time, have to incur large expenses for repairs and maintenance e.g. painting, water proofing, replacing equipments like pumps, electrical panels etc. For
+this purpose they setup a sinking fund, in which members regularly contribute.
+Individual investors or families can also setup sinking funds for different purposes:-
+- If you have an existing home loan or vehicle loan and want to prepay it before the end of the term, you can set up a sinking fund aiming to accumulate sufficient funds for prepayment. For example, you plan to prepay
+your loan in full after 10 years. You calculate that your loan outstanding after 10 years is Rs 20 lakhs, then amount you have to save every year will be:-
+S = (20*5%) / = Rs 2.72 lakhs
+Vehicle replacement or purchase:
+If you are planning to buy a new vehicle / replace your existing vehicle, you can set up a sinking fund to pay for the cost of the new vehicle, instead of taking a loan. Even if you are unable to pay
+for the entire purchase consideration with your sinking fund corpus, you can minimize your loan requirement.
+Funding higher education -
+You can setup a sinking fund to pay for the higher education of your children. Since you do not have to pay for the entire amount upfront, you can continue to earn interest on your sinking fund balance while
+paying tuition and other fees / expenses for your child.
+There are several benefits of having a sinking fund to meet your future obligations. You can plan well in advance, be better prepared, avoid taking a loan and be free from mental stress to arrange for a large payout. Consult with your financial
+planner or advisor if you want to know more about sinking funds.
+An Investor Education and Awareness Initiative by Mirae Asset Mutual Fund. All Mutual Fund investors have to go through a one-time KYC (Know Your Customer) including the process for change in address, Phone number, bank details, etc. Investors should deal only with registered Mutual Funds details of which can be verified on SEBI website
+(https://www.sebi.gov.in)
+under ‘Intermediaries /Market Infrastructure Institutions’. For further information on KYC, RMFs and procedure to lodge a complaint in case of any grievance, you may refer the Knowledge Centre section available on the website of Mirae Asset Mutual Fund. Investors may lodge complaints on
+https://www.scores.gov.in
+against registered intermediaries if they are unsatisfied with the responses. SCORES facilitate you to lodge your complaint online with SEBI and subsequently view its status.
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.

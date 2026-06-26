@@ -1,0 +1,69 @@
+THE WOMAN WHO BUILT HER OWN SUNRISE | Mirae Asset Mutual Fund
+and the Quiet Power of Investing
+Every morning at 5:30, before the city stirred and before
+anyone needed her, Janaki stood on her balcony with a cup of
+chai. The sky at that hour was a soft grey – the kind that holds
+both silence and promise. People who met her later
+in the day only saw the confident woman she had become.
+They didn’t see the storms she had walked through, the
+nights she lay awake wondering how she would rebuild her
+life, or the moment she decided she would never again let
+uncertainty control her future.
+DOWNLOAD THE FULL ARTICLE
+She was 32 when life cracked open beneath her feet.
+She remembered sitting on the floor of her tiny apartment,
+surrounded by bills and half-packed boxes, feeling like the world
+had shrunk around her. But somewhere between the tears and the
+silence, a thought rose inside her
+That night, she made a quiet promise — not to become rich, not to prove anything to anyone, but to build a life that
+couldn’t be shaken so easily. She didn’t grow up around financial conversations. Money was something adults
+whispered about, not something women were encouraged to understand. But she started anyway.
+Asked questions without shame, made mistakes and learned from them. Slowly,
+the fog lifted. She realised investing wasn’t gambling or magic or something
+reserved for the wealthy. It was simply a way to give her future a fighting chance.
+Her first SIP was ₹1,000.
+A small amount, but to her, it felt
+like planting a seed in soil she had
+never touched before. She didn’t
+She didn’t wait to know everything. She just began. And that beginning changed everything.
+She stayed consistent even when markets dipped. She diversified so no single setback could break her.
+She thought long-term instead of emotionally. She rebalanced the way she rebalanced her life. She
+protected her goals the way she protected her peace. Investing became less about money and more
+Years passed. Janaki found a
+She moved into a brighter
+She built an emergency fund that made her feel
+safe. Her investments grew quietly, steadily, like
+a tree she watered without fanfare. But the real
+transformation wasn’t in her bank account. It
+was in her posture. Her voice. Her decisions. Her
+ability to say “no” without guilt and “yes”
+without fear. She no longer lived life waiting for
+stability. She created it.
+On a Women’s Day panel years later, someone asked her what empowerment meant to her.
+Janaki didn’t talk about titles or achievements or breaking glass ceilings. She simply said,
+Janaki’s journey isn’t a lesson. It’s a truth. You don’t need a perfect plan – you need a first step.
+Money isn’t a burden – it’s a boundary, a safety net, a voice. Investing isn’t about wealth – it’s about
+freedom. Consistency beats brilliance. Your financial life shapes your emotional life. And every
+woman is allowed to build a future that feels safe, abundant, and entirely hers.
+Every woman has a sunrise
+waiting on the other side
+And sometimes, the most powerful thing she can do:
+Is take control of her money, her choices, and her future. Just like Janaki did. Because when
+a woman learns to invest, she doesn’t just grow her wealth. She grows her wings.
+An Investor Education & Awareness Initiative by Mirae Asset Mutual Fund.
+All Mutual Fund investors have to go through a one-time KYC (Know Your Customer) including the process for change in address, Phone number, bank details, etc. Investors should deal
+information on KYC, RMFs and procedure to lodge a complaint in case of any grievance, you may refer the Knowledge Centre section available on the website of Mirae Asset Mutual
+Fund. Investors may lodge complaints on
+https://www.scores.gov.in
+complaint online with SEBI and subsequently view its status.
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.
+Our representative will get in touch with you shortly.
+for submitting your request
+If Inflation rate is selected then
+futureValue = Future value considering the inflation rate
+Calculate on current value.
+SIPAmount = parseInt(-((Rate of interest / 12) * (-futureValue + (interest amount on loan * 0))) / ((-1 + interest amount on loan) * (1 + (rate of interest / 12))));
+Annual Return = (Last NAV of the year - Last NAV of the previous year) / Last NAV of the previous year
+For more details, please visit the AMFI website
+Thank you sharing your details.
+We will email you the cobranding collateral shortly.

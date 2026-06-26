@@ -1,0 +1,38 @@
+--- METADATA ---
+Source: https://www.miraeassetmf.co.in/knowledge-center/what-is-liquid-fund
+Website: www.miraeassetmf.co.in
+Topic: mutual_funds
+Word Count: 669
+Quality Score: 0.4667414050822123
+----------------
+
+debt mutual fund schemes which invest in debt or money market instruments that mature within 91 days. Liquid funds are money market mutual fund schemes in which you can park your surplus funds for
+few weeks to few months. The yields of
+are usually higher than your savings bank account interest rates.
+Liquid funds offer high liquidity, i.e., they can be redeemed on T+1 basis and also offers capital safety, depending on the credit quality of the underlying instruments of the scheme. If you are looking for a short term investment
+of few days or weeks, liquid funds can be your go to investment choice.
+What are underlying instruments of liquid funds?
+. Let us now understand, where liquid funds invest. As per SEBI mandate, liquid funds must invest in debt or money market instruments that mature within 91 days. Liquid mutual funds usually
+invest in money market instruments like Treasury Bills (T-Bills), Tri Party Repos (TREPs), Commercial Papers (CPs) and Certificates of Deposit (CDs), etc.
+How much return you can expect from liquid funds?
+Since liquid funds invest in instruments maturing within 91 days, its return are lower than that of debt funds investing in instruments of longer maturities e.g. short term funds, low duration funds and ultra-short term funds
+etc. However, the return of liquid fund returns are usually higher than overnight funds which invest in overnight securities. In normal circumstances, liquid fund returns are likely to be higher than your savings bank account
+interest rate. This is why liquid funds are used for parking your surpluses lying in the bank account which earns lesser returns.
+How to invest in liquid funds?
+Investors who have understood
+, should become mutual fund KYC compliant to invest in liquid funds. You can invest either through a mutual fund distributor (MFD) or directly from the AMC website. If
+you invest through a MFD, you will be opting for regular plans. But if you are an informed investor, you can also visit the AMC website and invest in direct plans as the expense ratio of direct plans are lower than that
+Liquid fund redemption payments are credited to your bank account within one business day. It is known as T+1 day, where T is the day of transaction. Some AMCs also offer instant redemption of liquid funds through their mobile
+apps, whereby you can get the redemption proceeds credited to your bank account within a few minutes of placing the request.
+Who should invest in liquid funds?
+Liquid funds are most ideal if you have idle cash and are looking for short-term investments which can generate higher returns than a savings bank or current account.
+Liquid funds can be used to transfer money into equity funds if you are investing through a systematic transfer plan (STP). STP from liquid funds offer you two benefits - a) It earns returns on the money parked in the liquid
+fund 2) It also helps average down the cost of investment in equity funds, thus reducing the risk related to investments in equity funds.
+what is liquid mutual fund
+make most of it either by parking your surpluses or use it for staring a systematic transfer plan.
+An Investor Education and Awareness Initiative by Mirae Asset Mutual Fund. All Mutual Fund investors have to go through a one-time KYC (Know Your Customer) including the process for change in address, Phone number, bank details, etc. Investors should deal only with registered Mutual Funds details of which can be verified on SEBI website
+(https://www.sebi.gov.in)
+under ‘Intermediaries /Market Infrastructure Institutions’. For further information on KYC, RMFs and procedure to lodge a complaint in case of any grievance, you may refer the Knowledge Centre section available on the website of Mirae Asset Mutual Fund. Investors may lodge complaints on
+https://www.scores.gov.in
+against registered intermediaries if they are unsatisfied with the responses. SCORES facilitate you to lodge your complaint online with SEBI and subsequently view its status.
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.

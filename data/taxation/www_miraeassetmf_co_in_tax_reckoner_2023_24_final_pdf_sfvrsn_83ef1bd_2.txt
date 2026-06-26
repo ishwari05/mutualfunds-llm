@@ -1,0 +1,452 @@
+--- METADATA ---
+Source: https://www.miraeassetmf.co.in/docs/default-source/default-document-library/tax-reckoner-2023-24-final.pdf?sfvrsn=83ef1bd_2
+Website: www.miraeassetmf.co.in
+Topic: taxation
+Word Count: 2171
+Quality Score: 0.5646706586826348
+----------------
+
+1.
+Income Tax Rates
+Option A (Old Regime)
+For Individuals, Hindu Undivided Family, Association of
+Persons, Body of Individuals and Artificial juridical persons
+(a) (b)
+Up to Rs. 2,50,000
+NIL
+(d) (e)
+Rs. 2,50,001 to Rs. 5,00,000
+5%
+(d)
+Rs. 5,00,001 to Rs. 1,000,000
+20%
+(c)(d)
+Rs. 10,00,001 and above
+30%
+Total Income
+Tax Rates
+2.
+Securities Transaction Tax (STT)
+STT is levied on the value of taxable securities transactions as under:
+Transaction
+Payable by
+Rates
+Purchase/ Sale of equity shares (delivery based)
+Purchaser/Seller
+Purchase of units of equity oriented mutual fund
+0.1%
+NIL
+Purchaser
+Sale of units of equity oriented mutual fund
+(delivery based)
+0.001%
+Seller
+Sale of equity shares, units of business trust, units of
+equity oriented mutual fund (non-delivery based)
+0.025%
+Seller
+Sale of an option in securities
+0.0625%
+Seller
+Sale of an option in securities, where option is exercised
+0.125%
+Purchaser
+Sale of an futures in securities
+Seller
+0.0125%
+Sale of units of an equity oriented fund to the Mutual Fund
+Seller
+0.001%
+Sale of unlisted equity shares and units of business trust
+under an initial offer
+Seller
+0.2%
+3.
+Special rates for non-residents as per domestic provisions
+(1) The following incomes in the case of non-resident are taxed at
+special rates on gross basis:
+Transaction
+Rates
+(a)
+Dividend
+Interest received on loans given in foreign currency to
+Indian concern or Government of India (not being interest
+referred to in section 194LB or section 194LC)
+Income received in respect of units purchased in foreign
+currency of specified Mutual Funds / UTI
+Royalty or fees for technical services
+Interest income from a notified infrastructure debt fund,
+specified loan agreement, specified long term bonds, rupee
+denominated bonds(c) and business trust
+(b)
+Interest on FCCB, Dividend on GDRs
+20%
+20%
+10%
+5%
+10%
+20%
+- Further, the domestic companies are subject to minimum alternate tax (except for
+those who opt for lower rate of tax of 22%/15%) not specified in above tax rates.
+- Transfer of units upon consolidation of mutual fund schemes of two or more
+schemes of equity oriented fund or two or more schemes of a fund other than
+equity oriented fund in accordance with SEBI (Mutual Funds) Regulations, 1996 is
+exempt from capital gains.
+- Transfer of units upon consolidation of plans within mutual fund schemes in
+accordance with SEBI (Mutual Funds) Regulations, 1996 is exempt from capital
+gains.
+- Relaxation to non-residents from deduction of tax at higher rate (except income
+distributed by mutual fund) in the absence of PAN subject to them providing
+specified information and documents.
+- Tax to be deducted at twice the applicable rate in case of payments to specified
+person (except non-resident not having permanent establishment in India or person
+who is not required to furnish the return of income as notified by the Central
+Government) who has not furnished the return of income for the assessment
+year relevant to previous year immediately preceding the financial year in which tax
+is required to be deducted:
+• For which time limit for filing return has expired; and
+• The aggregate of tax deducted at source in his case is Rs. 50,000 or more in the
+said previous year.
+- Additionally, if provisions of section 206AA are also applicable then tax to be
+deducted at higher of the two rates provided i.e. rate as per section 206AB or
+section 206AA.
+Bonus Stripping: The loss due to sale of original units in the schemes, where bonus
+units are issued, will not be available for set off; if original units are: (A) bought
+within three months prior to the record date fixed for allotment of bonus units; and
+(B) sold within nine months after the record date fixed for allotment of bonus units.
+However, the amount of loss so ignored shall be deemed to be the cost of purchase
+or acquisition of such unsold bonus units.
+Option B (New Regime)
+For Individuals, Hindu Undivided Family, Association of Persons, Body
+of Individuals and Artificial juridical persons
+Total Income
+Tax Rates
+Up to Rs. 3,00,000
+NIL
+Rs. 3,00,001 to Rs. 6,00,000
+5%
+Rs. 6,00,001 to Rs. 9,00,000
+10%
+Rs. 9, 00,001 to Rs. 12,00,000
+15%
+20%
+30%
+Total Income
+Tax Rates
+Rs. 12,00,001 to Rs. 15,00,000
+Above Rs. 15,00,000
+a) For adopting Option B, most of the deductions/exemptions such as section 80C, 80D,
+etc. are to be foregone. However, standard deduction of Rs. 50,000 against salary income
+is proposed to be allowed under Option B. The aforesaid regime is optional. Accordingly,
+persons as mentioned above have the option to be taxed under either of the options.
+Option B once exercised can be changed in subsequent years (not applicable for business
+i ncome).
+4.
+Capital Gains
+Transaction
+Short term
+capital gains
+(a)
+15%
+Sa le transaction other than mentioned above:
+30%
+Resident companies
+Sale transactions ofequity shares/ unit
+of an equity oriented fund which attract
+STT
+Firms
+30%/25%
+(d)
+(f)
+/22% /15%
+(e)
+Overseas financial organizations
+specified in section115AB
+40% (corporate)
+30% (non corporate)
+Long term capital
+(a)(b)
+gains
+10%*
+(a) In case of a resident individual of the age of 60 years or above
+but below 80 years, the basic exemption limit is Rs. 300,000.
+(b) In case of a resident individual of age of 80 years or above, the
+basic exemption limit is Rs 500,000.
+(c) Rate of surcharge
+• 37% on base tax where specified income exceeds Rs. 5 crore;
+• 25% where specified income* exceeds Rs. 2 crore but does not exceed Rs. 5 crore
+• 15% where total income exceeds Rs. 1 crore but does not exceed Rs. 2 crore; and
+• 10% where total income exceeds Rs 50 lakhs but does not exceed
+Rs. 1 crore
+*Specified income -
+(d) Health and Education cess @ 4% on aggregate of base tax and
+surcharge.
+(e) Resident Individuals having total income not exceeding Rs. 500,000 can avail
+rebate of lower of Rs. 12,500
+In case of AOP, consisting of only companies as its members, the rate of surcharge
+not to exceed 15%.
+Marginal relief for such person is available.
+or actual tax liability whichever is lower.
+Total income excluding income by way of dividend on shares and
+short term capital gains in case of listed equity shares, equity oriented mutual fund
+units, units of business trust and long-term capital gains.
+In case of AOP, consisting of only companies as its members, the rate of surcharge not
+to exceed 15%.
+*Specified income - Total income excluding income by way of dividend on shares and
+short term capital gains in case of listed equity shares, equity oriented mutual fund
+units, units of business trust and long-term capital gains.
+(a) These rates will be further increased by applicable surcharge and health and
+education cess.
+(b) In case the non-resident has a Permanent Establishment (PE) in India and the
+royalty / fees for technical services paid is effectively connected with such PE, the
+same is taxable at 40% (plus applicable surcharge and health and education cess) on
+net basis.
+(c) Interest payable to a non-resident in respect of monies borrowed by any Indian
+company or business trust from a source outside India by way of issue of rupee
+denominated bond during the period 17 September 2018 to 31 March 2019 is exempt
+from tax.
+(2) Tax on non-resident sportsmen or sports association on specified income @20%
+plus applicable surcharge and health and education cess.
+Sale or surrender or redemption of a unit of an equity
+oriented fund to an insurance company, on maturity or
+partial withdrawal, with respect to unit linked insurance
+policy issued by such insurance company on or after the
+first day of February, 2021
+Seller
+0.001%
+Sale transactions of units of specified
+mutual fund acquired on or after
+1st April 2023
+Slab rates as
+mentioned below
+NA
+Individuals (resident and non-residents)
+Progressive slab rates
+(b)(c)
+20% / 10%
+10%
+(b) Resident individuals having total income not exceeding Rs. 7,00,000 can avail rebate
+of 25,000 or actual tax liability whichever is lower.
+(c) Rate of surcharge:
+• 25% where specified income* exceeds Rs. 2 crore
+• 15% where total income exceeds Rs. 1 crore but does not exceed Rs. 2 crore; and
+• 10% where total income exceeds Rs 50 lakhs but does not exceed Rs. 1 crore.
+30%
+FIIs
+10%
+Foreign companies other than ones
+mentioned above
+40%
+(c)
+20% / 10%
+Local authority
+30%
+20% / 10%
+Co-operative society rates
+Progressive slab or
+(g)
+22%
+(h)
+/ 15%
+Income-tax at the rate of 10% to be levied on long-term capital gains exceeding Rs. 1 lakh (without indexation benefit and foreign exchange fluctuation)
+(a) These rates will further increase by applicable surcharge & health and education cess.
+(b) Income-tax rate of 20% with indexation and 10% without indexation.
+(c) Long term capital gains arising to a non-resident from transfer of unlisted securities or shares of a company, not being a company in which the public
+are substantially interested, subject to 10 per cent tax (without benefit of indexation and foreign currency fluctuation).
+(d) If total turnover or gross receipts in the financial year 2021-22 does not exceed Rs. 400 crores.
+(e) This lower rate is optional and subject to fulfillment of certain conditions as provided in section 115BAA.
+(f) This lower rate is optional for companies engaged in manufacturing business (set-up & registered on or after 1 October 2019) subject to fulfillment of
+certain conditions as provided in section 115BAB.
+(g) Co-operative societies have the option to be taxed at progressive slab rates or 22% subject to fulfillment of certain conditions as provided in section
+115BAD.
+(h) This lower rate is optional for co-operative societies engaged in manufacturing or production business (set-up & registered on or after 1 April 2023)
+subject to fulfillment of certain conditions as provided in section 115BAE.
+5. Personal Income-tax Scenario
+Individual
+Total Income
+475,000
+675,000
+825,000
+1,000,000
+1,500,000
+5,650,000 11,150,000 21,150,000
+#
+51,150,000
+#
+Tax in FY 2023-24
+(Option A)*
+NIL***
+18,200
+49,400
+85,800
+226,200
+1,673,100
+3,722,550
+7,946,250
+21,532,290
+Tax in FY 2023-24
+(Option B) **
+NIL***
+NIL***
+39,000
+62,400
+156,000
+1,595,880
+3,641,820
+7,858,500
+19,558,500
+Additional Tax burden/
+(Savings) in Option B
+-
+(18,200)
+(10,400)
+(23,400)
+(70,200)
+(77,220)
+(80,730)
+(87,850)
+(1,973,790)
+Additional Tax burden/
+(Savings) (%) in Option B
+-
+(100%)
+(21.05%)
+(27.27%)
+(31.03%)
+(4.62%)
+(2.17%)
+(1.10%)
+(9.17%)
+Resident senior citizen
+(age of 60 years but
+below 80 years)
+Total Income
+21,150,000
+#
+51,150,000
+#
+Tax in FY
+(Option A) *
+2023-24
+NIL***
+15,600
+46,800
+83,200
+223,600
+1,670,240
+3,719,560
+7,943,000
+21,528,728
+Tax in FY
+(Option B) **
+2023-24
+NIL***
+NIL***
+39,000
+62,400
+156,000
+1,595,880
+3,641,820
+7,858,500
+19,558,500
+Additional Tax burden/
+(Savings) in Option B
+-
+(15,600)
+(7,800)
+(20,800)
+(67,600)
+(74,360)
+(77,740)
+(84,500)
+(1,970,228)
+Additional Tax burden/
+(Savings) (%) in Option B
+-
+(100%)
+(16.67%)
+(25.00%)
+(30.23%)
+(4.45%)
+(2.09%)
+(1.06%)
+(9.15%)
+Resident senior citizen
+(age 80 years and
+above)
+Total Income
+21,150,000
+#
+51,150,000
+#
+NIL***
+5,200
+36,400
+72,800
+213,200
+1,658,800
+3,707,600
+7,930,000
+21,514,480
+NIL***
+39,000
+62,400
+156,000
+1,595,880
+3,641,820
+7,858,500
+19,558,500
+-
+(5,200)
+2,600
+(10,400)
+(57,200)
+(62,920)
+(65,780)
+(71,500)
+(1,955,980)
+-
+39.29%
+7.14%
+(14.29%)
+(26.83%)
+(3.79%)
+(1.77%)
+(0.90%)
+(9.09%)
+Disclaimer: The information set out above is included for general information purposes only and does not constitute legal or tax advice. In view of the individual nature of the tax
+consequences, each investor is advised to consult his/her own tax consultant with respect to specific tax implications arising out of their participation in the Scheme. Income Tax benefits
+to the mutual fund & to unit holder is in accordance with the prevailing tax laws as certified by the mutual funds tax consultant. Any action taken by you based on the information
+contained herein is your responsibility alone. Mirae Asset Mutual Fund will not be liable in any manner for the consequences of such action taken by you. The information contained
+herein is not intended as an offer or solicitation for the purchase and sales of any schemes of Mirae Asset Mutual Fund.
+Tax in FY
+(Option A) *
+2023-24
+Tax in FY
+(Option B) **
+2023-24
+Additional Tax burden/
+(Savings) in Option B
+Additional Tax burden/
+(Savings) (%) in Option B
+* For the purpose of tax calculation under Option A, ad hoc deduction of INR 150,000 has been claimed. The ad hoc deduction is only illustrative in nature. Basis actual
+deduction, the tax amount will vary.
+** For purpose of tax calculation under Option B, no exemption/ deductions have been claimed and it has been proposed that enhanced surcharge of 37% should not
+apply.
+*** NIL tax on account of rebate under section 87A.
+# If the said taxable income includes income by way of dividend on shares and short-term capital gains in case of listed equity shares, equity oriented mutual fund units,
+units of business trust and long-term capital gains, then enhanced surcharge of 37% and 25% would not be applicable and accordingly effective tax rate would be lower.
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.
+475,000
+675,000
+825,000
+1,000,000
+1,500,000
+5,650,000 11,150,000
+475,000
+675,000
+825,000
+1,000,000
+1,500,000
+5,650,000 11,150,000
+NIL***

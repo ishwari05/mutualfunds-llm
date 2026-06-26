@@ -123,27 +123,37 @@ dmypy.json
 # Pyre type checker
 .pyre/
 
-# PyTorch
+# PyTorch / model artifacts
 *.pt
 *.pth
 *.pkl
 *.pickle
-
-# Checkpoints and model weights
 checkpoints/
 *.weights
 *.model
 *.bin
 
-# Data files
-data/raw/
-data/cleaned/
-data/chunks/
-data/processed/
+# Generated data and corpus artifacts
+/data/raw/
+/data/cleaned/
+/data/chunks/
+/data/processed/
+/data/reports/
 *.csv
-*.json
 *.xlsx
 *.xls
+
+# Keep documentation and source files tracked; ignore only generated indexes
+*.jsonl
+*.json
+
+# Local notebooks and experiments
+*.ipynb
+*.ipynb_checkpoints/
+
+# Large generated files
+*.parquet
+*.arrow
 
 # Vector database
 *.db

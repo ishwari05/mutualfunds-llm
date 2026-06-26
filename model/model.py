@@ -9,11 +9,11 @@ import torch.nn.functional as F
 @dataclass
 class GPTConfig:
     vocab_size: int = 8000
-    block_size: int = 256
-    n_embd: int = 192
+    block_size: int = 512
+    n_embd: int = 128
     n_head: int = 4
-    n_layer: int = 4
-    dropout: float = 0.1
+    n_layer: int = 2
+    dropout: float = 0.3
 
 
 class CausalSelfAttention(nn.Module):
@@ -140,6 +140,7 @@ class MiniGPT(nn.Module):
             loss = F.cross_entropy(
                 logits.view(B * T, C),
                 targets.view(B * T),
+                label_smoothing=0.1
             )
 
         return logits, loss

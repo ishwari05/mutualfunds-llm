@@ -13,7 +13,7 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 
-DATA_DIR = Path("data/cleaned")
+DATA_DIR = Path("data/final_corpus")
 TOKENIZER_PATH = Path("tokenizer/mutualfund_tokenizer.json")
 OUTPUT_DIR = Path("data/processed")
 

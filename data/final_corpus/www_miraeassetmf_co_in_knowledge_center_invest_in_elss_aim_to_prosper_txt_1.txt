@@ -1,0 +1,23 @@
+Investing in Elss | How to Invest in Elss Schemes | Mirae Asset
+Invest in ELSS. Aim to prosper
+ELSS or Equity Linked Saving Scheme is an open ended equity mutual fund that offers the dual-advantage of potential wealth creation and tax saving. These funds have a statutory lock-in
+period of 3 years and invest primarily in equity and
+equity related instruments. These funds offer tax benefit under Section 80C of Income Tax Act 1961. Investments in ELSS can be made using both
+With interest rates of traditional 80C savings scheme like PPF and NSC falling, ELSS mutual funds offers investment options for investors with moderately high to high risk appetites. ELSS has the highest wealth creation potential among all 80C
+investment schemes. With a lock-in period of just 3 years, ELSS is one of most liquid investments in the 80C universe. ELSS is also very tax friendly, with quite low effective taxation rate of the maturity corpus. These advantages make
+one of the ideal investment option for various long term financial goals like retirement planning, children’s higher education, children’s marriage
+etc. in addition to tax savings.
+(https://www.sebi.gov.in)
+under ‘Intermediaries /Market Infrastructure Institutions’. For further information on KYC, RMFs and procedure to lodge a complaint in case of any grievance, you may refer the Knowledge Centre section available on the website of Mirae Asset Mutual Fund. Investors may lodge complaints on
+https://www.scores.gov.in
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.
+Our representative will get in touch with you shortly.
+for submitting your request
+If Inflation rate is selected then
+futureValue = Future value considering the inflation rate
+Calculate on current value.
+SIPAmount = parseInt(-((Rate of interest / 12) * (-futureValue + (interest amount on loan * 0))) / ((-1 + interest amount on loan) * (1 + (rate of interest / 12))));
+Annual Return = (Last NAV of the year - Last NAV of the previous year) / Last NAV of the previous year
+For more details, please visit the AMFI website
+Thank you sharing your details.
+We will email you the cobranding collateral shortly.

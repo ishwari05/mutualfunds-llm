@@ -1,0 +1,63 @@
+Live Nifty 500 Stock/Share Price Today | Nifty 500 Index List
+The NIFTY 200 index comprises a blend of large-cap and mid-cap stocks, offering a comprehensive representation of the stock market. The index encompasses many sectors, providing a diversified portfolio to mitigate sector-specific risks. This makes it ideal for investors looking for broader market exposure and long-term growth through a mix of large and midcap stocks. Check out the list of the top 200 stocks listed on the NSE:
+Motherson Sumi Wiring India Ltd.
+Mahindra & Mahindra Financial Services Ltd.
+Samvardhana Motherson International Ltd.
+Oracle Financial Services Software Ltd.
+Vijaya Diagnostic Centre Ltd.
+Max Healthcare Institute Ltd.
+One97 Communications Ltd.
+Aditya Birla Real Estate Ltd.
+Tata Consumer Products Ltd.
+Last Updated: 25 Jun, 2026, 04:03 PM
+Consider a stock market index that provides a comprehensive view of the Indian economy. Is there one that truly reflects the current state of the market and economy? That’s where the Nifty 500 index comes in.
+The Nifty 500 is a broad-market index that includes the top 500 companies on the stock exchange, selected based on their average market capitalisation. Together, these companies account for over 90% of the total market capitalization of all listed firms in India, making it one of the most comprehensive indicators of the market’s overall health.
+The Nifty 500 includes the top 500 companies listed on the stock market, spanning across large-cap, mid-cap, and small-cap segments.
+It offers broad exposure to India’s corporate landscape by covering nearly all major sectors. The index represents companies from 21 different sectors, including:
+Information Technology (IT)
+How Are Stocks Selected in Nifty 500?
+The company must be an Indian company listed or allowed to trade on the NSE.
+The stock must have at least 10% free float, or its free float market cap should be at least 25% of the smallest company currently in the index (by full market cap).
+It should be actively traded on at least 90% of trading days in the last 6 months.
+The stock’s impact cost (a measure of liquidity) should be less than 1% on average.
+In case of new listed companies, the eligibility is assessed based on 1-month data instead of 6 months.
+The stock should be among the top 800 companies by market cap and trading volume over the past 6 months.
+How Is NIFTY 500 Value Calculated?
+The Nifty 500 is calculated using the free-float market capitalisation method. This approach reflects only the shares available for public trading, excluding those held by promoters, the government, trusts, etc.
+To calculate the Nifty 500 index value, the current free-float market capitalisation of all 500 companies is divided by the base period’s market capitalisation and multiplied by the base index value (1,000).
+Index Value = (Current Market Capitalisation / Base Market Capitalisation) × 1000
+- The current market cap is the weighted market cap calculated for the index.
+- Base market capitalisation is the weighted market cap of all 500 index companies in the base period.
+- Base Date is January 1, 1995, with an assigned index value of 1,000
+How does the Nifty 500 index work?
+The NIFTY 500 Index tracks the performance of the top 500 companies listed on the NSE, offering a broad view of the Indian equity market. These companies are selected based on specific eligibility criteria.
+The index moves up or down depending on how these companies perform. If the companies perform well, the index rises; if they underperform, the index falls.
+To keep it updated and relevant, the NIFTY 500 is reviewed semi-annually. Underperforming companies are removed, and better-performing or more eligible ones are added. This ensures the index continues to reflect current market trends accurately.
+Benefits of investing in NIFTY 500
+Broad Market Diversification: Covers over 90% of India's market capitalization and multiple sectors, reducing unsystematic risk.
+Multi-Cap Exposure: Offers exposure to large, mid, and small-cap companies in a single index.
+Better Risk-Adjusted Returns: Delivers competitive returns with lower volatility than pure small or mid-cap indices.
+Efficient Passive Investment: Invest via index funds or ETFs with low expense ratios and no active management required.
+Frequently asked questions
+The Nifty 500 index represents India’s top 500 companies based on the six-month average market capitalisation. It includes a mix of large, mid, and small-cap companies.
+Various factors influence the performance of the Nifty 500 index, including:
+Global market circumstances
+There are 500 Indian companies included under the Nifty 500.
+Nifty 500 stocks are selected based on the following criteria:
+Companies must rank within the top 800 by average daily turnover and market capitalization over the last six months.
+Companies must have traded at least 90% of days in the past six months.
+Companies ranked within the top 350 by full market capitalization are included.
+Companies must have a market capitalization 1.5 times higher than the last Nifty 500 members are included.
+Companies falling below rank 800 by market capitalization are excluded.
+The company must have been listed for at least one month as of the cutoff date.
+Investing can be done through Nifty 500 ETFs or index mutual funds that track the performance of this index.
+As of date 25 Jun 2026, Company Motherson Sumi Wiring India Ltd. (9.10%) is the top gainer in the Nifty 500 index.
+As of date 25 Jun 2026, Company MMTC Ltd. (-4.79%) is the top loser in the Nifty 500 index.
+As of date 25 Jun 2026, the top 5 largest companies in the Nifty 500 index based on market capitalization are:
+Investment in securities market are subject to market risks. Read all the related documents carefully before investing.
+Banayantree Services Limited,
+Non-Individual SEBI Registered Investment Advisers, RIA No. INA100006898, Validity January 09, 2017 - Perpetual
+Express Building, 9-10, Bahadurshah Zafar Marg, New Delhi - 110002
+Plot No. 391, Udyog Vihar, Phase-III, Gurugram, Haryana, 122016
+Email Id of Principal Officer -
+NBCC Complex, Office Tower-1, 8th Floor, Plate B, East Kidwai Nagar, New Delhi - 110023

@@ -1,0 +1,36 @@
+IAP Newsletter July to December 2025 | Mirae Asset Mutual Fund
+IAP Newsletter July to December 2025
+Small Cap Fund IAP : TVC Campaign
+DOWNLOAD THE FULL ARTICLE
+We are partnering with leading media brands to conduct high-impact, media-led
+Investor Awareness events. Such as Chennai and Indore
+In association with Mint — our 1st
+Women IAP event on Aim to Secure
+Your Tomorrow: Start Early with Smart
+Financial Planning for Women happen
+We have partnered with leading media brands such as Money Control. This
+initiative addresses fundamental questions on mutual funds and provides
+clarity on various mutual fund categories
+We are partnered with TV9
+Network. This initiative is a multilanguage educational video series
+that helps investors understand the
+Bano Apna Finance Minister
+IAP kit in five languages
+IAP kit in five languages:
+Hindi, Marathi, Gujarati,
+An Investor Education & Awareness Initiative by Mirae Asset Mutual Fund.
+on SEBI website (https://www.sebi.gov.in) under ‘Intermediaries / Market Infrastructure Institutions’. For further information on KYC, RMFs and procedure to lodge a complaint in case of any grievance, you may refer the Knowledge Centre section
+available on the website of Mirae Asset Mutual Fund. Investors may lodge complaints on
+https://www.scores.gov.in
+facilitate you to lodge your complaint online with SEBI and subsequently view its status.
+Mutual Fund investments are subject to market risks, read all scheme related documents carefully.
+Our representative will get in touch with you shortly.
+for submitting your request
+If Inflation rate is selected then
+futureValue = Future value considering the inflation rate
+Calculate on current value.
+SIPAmount = parseInt(-((Rate of interest / 12) * (-futureValue + (interest amount on loan * 0))) / ((-1 + interest amount on loan) * (1 + (rate of interest / 12))));
+Annual Return = (Last NAV of the year - Last NAV of the previous year) / Last NAV of the previous year
+For more details, please visit the AMFI website
+Thank you sharing your details.
+We will email you the cobranding collateral shortly.

@@ -1,0 +1,24 @@
+Mutual Fund Investment Plan in India
+With the objective of enhancing your investment experience, Mirae Asset offers facilities which you can avail of when investing in specific schemes. These facilities enable you to calibrate your investments in sync with market movements
+thereby helping you optimize your investment returns.
+Systematic Investment Plan
+Achieving is possible with SIP
+Goal Systematic Investment Plan
+Systematic Withdrawal Plan
+Regular flow of money from your investments
+Systematic Investment Plan Top-up
+Top-up you wealth with SIP Top-up
+New formula for smart investing
+Help your employees plan their future
+One-time Mandate – Seamless one-time process
+Initiate multiple SIPs in one go.
+Our representative will get in touch with you shortly.
+for submitting your request
+If Inflation rate is selected then
+futureValue = Future value considering the inflation rate
+Calculate on current value.
+SIPAmount = parseInt(-((Rate of interest / 12) * (-futureValue + (interest amount on loan * 0))) / ((-1 + interest amount on loan) * (1 + (rate of interest / 12))));
+Annual Return = (Last NAV of the year - Last NAV of the previous year) / Last NAV of the previous year
+For more details, please visit the AMFI website
+Thank you sharing your details.
+We will email you the cobranding collateral shortly.

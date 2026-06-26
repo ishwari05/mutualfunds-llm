@@ -1,0 +1,22 @@
+Get to Know Mirae Asset Partner Corner | Mirae Asset
+A gateway to a range of customised services to make your experience simpler and convenient at all times.
+Transact and track the investment of your clients
+Business Ready: Cobrand Collaterals
+Cobrand & download product collaterals like Videos, Leaflets, Infographics, Product Presentation & more.
+Participate in our Quiz of the Month and win exciting prizes
+New Cadre of Distributors
+Registration of New cadre of Distributors.
+Get regular updates only on Telegram
+For offline empanelment fill the form.
+Consent to provide transaction data feed in respect of investments Under “Direct Plan”
+Registration form for Direct Credit / NEFT / RTGS
+Our representative will get in touch with you shortly.
+for submitting your request
+If Inflation rate is selected then
+futureValue = Future value considering the inflation rate
+Calculate on current value.
+SIPAmount = parseInt(-((Rate of interest / 12) * (-futureValue + (interest amount on loan * 0))) / ((-1 + interest amount on loan) * (1 + (rate of interest / 12))));
+Annual Return = (Last NAV of the year - Last NAV of the previous year) / Last NAV of the previous year
+For more details, please visit the AMFI website
+Thank you sharing your details.
+We will email you the cobranding collateral shortly.
