@@ -1,11 +1,20 @@
 # Mutual Fund LLM Configuration
 
 # ============================================================================
+# PROJECT SETTINGS
+# ============================================================================
+project:
+  name: "mutualfund-llm"
+  version: "1.0.0"
+  description: "A domain-specific LLM for mutual fund and investment education"
+  seed: 42
+
+# ============================================================================
 # TOKENIZER SETTINGS
 # ============================================================================
 tokenizer:
-  type: "bpe"  # byte-pair encoding
-  vocab_size: 50000
+  type: "bpe"
+  vocab_size: 8000
   min_frequency: 2
   special_tokens:
     - "<pad>"
@@ -13,97 +22,82 @@ tokenizer:
     - "<bos>"
     - "<eos>"
     - "<mask>"
-  save_path: "tokenizer/bpe_tokenizer.json"
+  save_path: "tokenizer/mutualfund_tokenizer.json"
+  training_data_path: "data/cleaned"
 
 # ============================================================================
 # MODEL SETTINGS
 # ============================================================================
 model:
-  architecture: "transformer"
-  vocab_size: 50000
-  hidden_size: 768
-  intermediate_size: 3072
-  num_hidden_layers: 12
-  num_attention_heads: 12
-  max_position_embeddings: 2048
-  hidden_dropout_prob: 0.1
-  attention_probs_dropout_prob: 0.1
-  initializer_range: 0.02
-  layer_norm_eps: 1e-12
-  pad_token_id: 0
-  bos_token_id: 1
-  eos_token_id: 2
+  architecture: "minigpt"
+  vocab_size: 8000
+  block_size: 512
+  n_embd: 128
+  n_head: 4
+  n_layer: 2
+  dropout: 0.3
+  checkpoint_path: "checkpoints/mutualfund_gpt.pt"
 
 # ============================================================================
 # TRAINING SETTINGS
 # ============================================================================
 training:
-  epochs: 5
-  batch_size: 32
-  eval_batch_size: 64
-  learning_rate: 5e-5
-  warmup_steps: 1000
-  weight_decay: 0.01
+  batch_size: 16
+  eval_batch_size: 16
+  block_size: 512
+  max_iters: 5000
+  eval_interval: 250
+  learning_rate: 3e-4
+  min_learning_rate: 3e-5
+  warmup_iters: 200
+  weight_decay: 0.1
   max_grad_norm: 1.0
-  
-  # Optimizer
   optimizer: "adamw"
-  
-  # Learning rate scheduler
-  scheduler: "linear"
-  
-  # Training device
-  device: "cuda"  # cuda or cpu
-  
-  # Mixed precision
-  use_amp: true
-  
-  # Checkpointing
-  save_steps: 500
-  eval_steps: 500
-  save_total_limit: 3
+  scheduler: "cosine"
+  device: "auto"
+  use_amp: false
   checkpoint_dir: "checkpoints"
-  
-  # Logging
-  log_steps: 100
-  logging_dir: "logs"
-  
-  # Data
+  save_best_only: true
+  patience: 5
   seed: 42
-  num_workers: 4
-  pin_memory: true
-  
-  # Validation split
-  validation_split: 0.1
+  num_workers: 0
+  pin_memory: false
+
+# ============================================================================
+# DATA SETTINGS
+# ============================================================================
+data:
+  raw_data_path: "data/raw"
+  cleaned_data_path: "data/cleaned"
+  processed_data_path: "data/processed"
+  train_data_path: "data/processed/train.bin"
+  val_data_path: "data/processed/val.bin"
+  chunks_path: "data/chunks"
+  min_sequence_length: 50
+  max_sequence_length: 512
+  supported_formats:
+    - ".pdf"
+    - ".txt"
+    - ".csv"
+    - ".json"
 
 # ============================================================================
 # RAG SETTINGS
 # ============================================================================
 rag:
-  # Chunking strategy
   chunk_strategy: "sliding_window"
   chunk_size: 512
   chunk_overlap: 50
-  
-  # Embedding model
   embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
   embedding_dimension: 384
-  
-  # Vector database
-  vector_db_type: "chroma"  # chroma or faiss
+  vector_db_type: "chroma"
   vector_db_path: "vectordb/mf_embeddings"
-  
-  # Retrieval
   retrieval_top_k: 5
   similarity_threshold: 0.5
-  
-  # Generation
   max_tokens: 512
   temperature: 0.7
   top_p: 0.9
   top_k: 50
-  
-  # Context
   num_context_chunks: 5
   use_summary: true
 
@@ -114,36 +108,13 @@ vector_database:
   type: "chroma"
   persistence_path: "vectordb/mf_embeddings"
   collection_name: "mutual_fund_docs"
-  
-  # Chroma specific
   chroma:
     host: "localhost"
     port: 8000
     anonymized_telemetry: false
-  
-  # FAISS specific (alternative)
   faiss:
-    metric_type: "L2"  # L2 or IP (inner product)
+    metric_type: "L2"
     index_type: "IVF"
-
-# ============================================================================
-# DATA SETTINGS
-# ============================================================================
-data:
-  raw_data_path: "data/raw"
-  cleaned_data_path: "data/cleaned"
-  chunks_path: "data/chunks"
-  
-  # Preprocessing
-  min_sequence_length: 50
-  max_sequence_length: 2048
-  
-  # Supported file types
-  supported_formats:
-    - ".pdf"
-    - ".txt"
-    - ".csv"
-    - ".json"
 
 # ============================================================================
 # EVAL SETTINGS
@@ -153,22 +124,19 @@ eval:
     - "perplexity"
     - "bleu"
     - "rouge"
-  
   eval_set_size: 1000
-  eval_frequency: 100  # steps
+  eval_frequency: 250
+  benchmark_questions_path: "eval/test_questions.py"
 
 # ============================================================================
 # APP SETTINGS
 # ============================================================================
 app:
-  # Streamlit
   streamlit:
     title: "Mutual Fund LLM Assistant"
     page_icon: "📊"
     layout: "wide"
     theme: "light"
-  
-  # FastAPI
   fastapi:
     title: "Mutual Fund LLM API"
     version: "1.0.0"
@@ -183,5 +151,5 @@ logging:
   level: "INFO"
   format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
   file: "logs/app.log"
-  max_bytes: 10485760  # 10MB
+  max_bytes: 10485760
   backup_count: 5
